@@ -11,7 +11,7 @@ object Links {
         Topic.AUFTRIEB -> "schwimmen"; Topic.HEBEL -> "hebel"; Topic.MASCHINEN -> "rollen"; Topic.NEWTON -> "kraft"
         Topic.FALL -> "fallen"; Topic.SCHWINGUNG -> "pendel"; Topic.STROM -> "strom"; Topic.MAGNET -> "magnet"; Topic.ELEKTROMAGNETISMUS -> "elektromagnetismus"; Topic.ENERGIE -> "energie"; Topic.DRUCK -> "druck"
         Topic.WAERME -> "waerme"; Topic.LICHT -> "licht"; Topic.OPTIK -> "optik"; Topic.SCHALL -> "schall"
-        Topic.TRENNEN -> "trennen"; Topic.SAEURE -> "saeure"; Topic.REAKTION -> "reaktion"
+        Topic.TRENNEN -> "trennen"; Topic.SAEURE -> "saeure"; Topic.REAKTION -> "reaktion"; Topic.ATOM -> "atom"
         Topic.VERERBUNG -> "vererbung"; Topic.ZELLEN -> "zellen"; Topic.ERNAEHRUNG -> "ernaehrung"; Topic.OEKOLOGIE -> "oekologie"; Topic.KOERPER -> "koerper"
     }
     /** Angekündigte Namen für Themen, die noch gebaut werden – führen bis dahin auf das Fach */

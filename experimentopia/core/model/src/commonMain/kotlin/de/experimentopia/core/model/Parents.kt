@@ -58,7 +58,7 @@ object ParentReport {
         Topic.SCHALL -> "physik-akustik"
         Topic.TRENNEN -> "chemie-stoffe"
         Topic.SAEURE -> "chemie-saeuren-laugen"
-        Topic.REAKTION -> "chemie-reaktionen"
+        Topic.REAKTION, Topic.ATOM -> "chemie-reaktionen"
         Topic.VERERBUNG -> "biologie-genetik"
         Topic.ZELLEN -> "biologie-zellen"
         Topic.ERNAEHRUNG -> "biologie-ernaehrung"

@@ -186,6 +186,23 @@ object Theory {
             listOf("Druck" to "Kraft pro Fläche, gemessen in Pascal (Pa) oder bar", "Luftdruck" to "Druck der Lufthülle der Erde, etwa 1 bar", "Hydraulik" to "Kraftübertragung mit einer Flüssigkeit",
                 "Vakuum" to "Raum ohne Luft")),
 
+        TheoryCard(Topic.ATOM, "Jedes Atom besteht aus einem Kern mit Protonen und Neutronen und einer Hülle aus Elektronen – und die Zahl der Protonen legt fest, welches Element es ist.",
+            listOf(
+                p("🔴", "Im Kern sitzen Protonen (positiv geladen) und Neutronen (ohne Ladung). Außen kreisen Elektronen (negativ geladen) auf Schalen."),
+                p("⚖️", "Ein neutrales Atom hat gleich viele Protonen und Elektronen. Gibt es Elektronen ab, wird es zum positiven Ion; nimmt es welche auf, zum negativen Ion."),
+                p("🧬", "Atome desselben Elements mit verschieden vielen Neutronen heißen Isotope, zum Beispiel Kohlenstoff-12 und Kohlenstoff-14."),
+                p("🗂️", "Im Periodensystem steht die Periode (Zeile) für die Zahl der Schalen und die Gruppe (Spalte) für die Außenelektronen. Edelgase haben eine volle Außenschale."),
+            ),
+            listOf(
+                p("🔢", "Ordnungszahl Z = Zahl der Protonen. Massenzahl A = Z + N (N Neutronen). Beispiel: Kohlenstoff-14: Z = 6, A = 14, also N = A − Z = 14 − 6 = 8."),
+                p("⚡", "Ladung = Protonen − Elektronen (in Elementarladungen e). Beispiel Natrium: 11 Protonen, 10 Elektronen: 11 − 10 = +1, also Na⁺. Chlor: 17 Protonen, 18 Elektronen: 17 − 18 = −1, also Cl⁻."),
+                p("🐚", "Schalenmodell (Bohr): Die Schalen fassen 2, 8, 8, … Elektronen. Beispiel Chlor: 17 Elektronen = 2 + 8 + 7, also 3 Schalen und 7 Außenelektronen (Periode 3, Gruppe 17)."),
+                p("🗂️", "Periode = Zahl der Schalen, Gruppe 1, 2 und 13 bis 18 = Zahl der Außenelektronen (Gruppe 13 bis 18: Gruppennummer minus 10). Beispiel Natrium: 2 + 8 + 1 = 11 Elektronen → Periode 3, Gruppe 1 (Alkalimetall)."),
+                p("🎈", "Edelgase (Gruppe 18) haben eine volle Außenschale (He: 2; Ne, Ar: 8). Darum reagieren sie kaum; Ionen wie Na⁺ (2, 8) und Cl⁻ (2, 8, 8) haben dieselbe Elektronenanordnung wie Neon bzw. Argon."),
+            ),
+            "Das Periodensystem ordnet alle Elemente so, dass Elemente mit ähnlichen Eigenschaften untereinander stehen: Natrium und Kalium reagieren beide heftig mit Wasser.",
+            listOf("Proton" to "positiv geladenes Teilchen im Kern", "Neutron" to "ungeladenes Teilchen im Kern", "Elektron" to "negativ geladenes Teilchen in der Hülle", "Isotop" to "Atom mit anderer Neutronenzahl")),
+
         TheoryCard(Topic.ELEKTROMAGNETISMUS, "Strom und Magnetismus gehören zusammen: Strom macht Magnetfelder – und bewegte Magnetfelder machen Strom.",
             listOf(
                 p("🧲", "Fließt Strom durch einen Draht, entsteht ein Magnetfeld. Wickelt man den Draht zu einer Spule, wird das Feld stark – und es verschwindet, wenn der Strom ausgeschaltet wird (Elektromagnet)."),

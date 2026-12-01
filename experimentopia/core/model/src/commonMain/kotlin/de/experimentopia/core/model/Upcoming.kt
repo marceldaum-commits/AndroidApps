@@ -13,7 +13,6 @@ object Coming {
         Upcoming(Subject.PHYSIK, "Echo & Lautstärke", "🦇", 5..7, "Wie die Fledermaus mit Schall sieht."),
         Upcoming(Subject.PHYSIK, "Radioaktivität", "☢️", 9..10, "Geigerzähler, Abschirmung und Halbwertszeit."),
         Upcoming(Subject.PHYSIK, "Weltall & Jahreszeiten", "🌍", 5..10, "Erdachse kippen, Mondphasen und Finsternisse."),
-        Upcoming(Subject.CHEMIE, "Atom-Werkstatt & Periodensystem", "⚛️", 8..10, "Atome bauen – und das Element leuchtet im Periodensystem auf."),
         Upcoming(Subject.CHEMIE, "Salze & Ionen", "🧂", 8..10, "Kristallgitter bauen, Salzwasser leitet Strom."),
         Upcoming(Subject.CHEMIE, "Feuerwehr-Labor", "🧯", 6..8, "Brenndreieck: Nimm eine Ecke weg, und das Feuer geht aus."),
         Upcoming(Subject.CHEMIE, "Metalle & Redox", "🏆", 8..10, "Welches Metall gewinnt das Elektronen-Turnier?"),

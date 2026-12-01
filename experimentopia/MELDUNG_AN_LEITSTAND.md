@@ -794,3 +794,8 @@ Freischalt-Link `?pro=<Code>`, Vorbild `kurvenflug/pro/`. Sperren erst, wenn ihr
 - Neues Thema „Druck & Luftdruck“ (Kraftwerk-Insel, Kl. 7–9): 8 Versuche (d1–d8), Druck-Werkstatt, Theorie-Karte; alle Antworten aus `Druck.kt` berechnet, in `DruckTest` nachgerechnet. 240 Versuche in 23 Fachbereichen, 44 Geräte. Direkt-Link `#thema=druck`.
 - Gratis-Umfang: 82 von 240 Versuchen (vorher 80 von 232). Keine neuen Daten, keine neuen Netzaufrufe, keine KI.
 - Rechtsbezug: nein. Rückweg: 2.17.0 (432af4d2).
+
+## 2.19.0 vom 01.12.2026 – Atombau & Periodensystem (nur Test)
+- Neues Thema „Atombau & Periodensystem“ (Chemie-Vulkan, Kl. 8–10): 8 Versuche (a1–a8), Atom-Werkstatt, Theorie-Karte; alle Antworten aus `Atom.kt` berechnet, in `AtomTest` nachgerechnet. 248 Versuche in 24 Fachbereichen, 45 Geräte. Direkt-Link `#thema=atom`.
+- Gratis-Umfang: 84 von 248 Versuchen (vorher 82 von 240). Keine neuen Daten, keine neuen Netzaufrufe, keine KI.
+- Rechtsbezug: nein. Rückweg: 2.18.0 (f57c1e80).

@@ -22,6 +22,7 @@ enum class Topic(val title: String, val emoji: String, val subject: Subject, val
     TRENNEN("Stoffe trennen", "🧺", Subject.CHEMIE, "Gemisch Stoffgemisch trennen Filtern Sieben Eindampfen Magnet Scheidetrichter Chromatografie Farbstoffe Salz Sand"),
     SAEURE("Säuren & Laugen", "🧪", Subject.CHEMIE, "Säure Lauge Base pH-Wert Indikator Rotkohl neutralisieren Titration verdünnen"),
     REAKTION("Chemische Reaktionen", "💥", Subject.CHEMIE, "Reaktion Reaktionsgleichung Atome Moleküle ausgleichen Verbrennung Gas Oxidation Rost"),
+    ATOM("Atombau & Periodensystem", "⚛️", Subject.CHEMIE, "Atom Atombau Proton Neutron Elektron Ordnungszahl Massenzahl Isotop Ion Schalenmodell Außenelektronen Periodensystem Gruppe Periode Alkalimetalle Halogene Edelgase Element"),
     VERERBUNG("Vererbung & Genetik", "🧬", Subject.BIOLOGIE, "Genetik Vererbung Mendel Erbse Kreuzung Kreuzungsquadrat dominant rezessiv Allel Genotyp Phänotyp Blutgruppe Gene"),
     ZELLEN("Zellen, Mikroskop & Osmose", "🔬", Subject.BIOLOGIE, "Mikroskop Lupe Vergrößerung Einzeller Pantoffeltierchen Wasserfloh Bakterien Amöbe Teich Zelle Osmose Diffusion Plasmolyse Salz Kartoffel Zwiebel Mikroskop Konzentration"),
     ERNAEHRUNG("Nährstoffe & Enzyme", "🍞", Subject.BIOLOGIE, "Ernährung Nährstoffe Stärke Zucker Glukose Fett Eiweiß Nachweis Iod Enzym Amylase Verdauung Speichel"),

@@ -43,6 +43,7 @@ fun LabView(setup: Setup, free: Boolean, onGoal: () -> Unit, modifier: Modifier 
             is RefractSetup -> RefractLab(setup, free) { goal() }
             is LensSetup -> LensLab(setup, free) { goal() }
             is PressureSetup -> PressureLab(setup, free) { goal() }
+            is AtomSetup -> AtomLab(setup, free) { goal() }
             is CoasterSetup -> CoasterLab(setup, free) { goal() }
             is CoilSetup -> CoilLab(setup, free) { goal() }
             is MotorSetup -> MotorLab(setup, free) { goal() }

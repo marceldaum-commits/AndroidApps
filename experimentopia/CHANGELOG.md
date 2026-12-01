@@ -1,5 +1,12 @@
 # Changelog – Experimentopia
 
+## 2.19.0 – Atombau & Periodensystem (01.12.2026)
+
+- ⚛️ Neues Thema „Atombau & Periodensystem“ im Chemie-Vulkan (Klasse 8–10): 8 Versuche. Aus Protonen, Neutronen und Elektronen Atome bauen, Isotope wie Kohlenstoff-14 herstellen, aus Natrium und Chlor Ionen machen und im Periodensystem Edelgas, Alkalimetall und Halogen finden.
+- 🛠️ Neues Gerät „Atom-Werkstatt“: Die Elektronen kreisen auf den Schalen (2, 8, 8, …), der Kern aus roten Protonen und grauen Neutronen wächst mit, und im Periodensystem leuchtet das Element auf. Auch im Freien Labor mit eigenen Werten.
+- 📖 Neue Theorie-Karte mit Formeln, Einheiten und durchgerechneten Beispielen. Alle Antworten werden aus den Daten berechnet und in Tests nachgerechnet.
+- 248 Versuche in 24 Fachbereichen, 45 Geräte im Freien Labor.
+
 ## 2.18.0 – Druck & Luftdruck (27.11.2026)
 
 - 🤿 Neues Thema „Druck & Luftdruck“ auf der Kraftwerk-Insel (Klasse 7–9): 8 Versuche. Warum kann man auf einem Nagelbrett liegen? Wie viel drückt das Wasser beim Tauchen? Wie hebt eine kleine Kraft ein ganzes Auto? Und warum konnten 16 Pferde zwei leere Halbkugeln nicht auseinanderziehen?
