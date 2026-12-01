@@ -7362,6 +7362,502 @@
    ]
   },
   {
+   "id": "2759056c1cb67a819f74",
+   "sprache": "de",
+   "text": "Im Bauhof liegen Körper aus Kanten und Flächen. Du findest Ecken, misst Längen und rechnest Flächen und Volumen.",
+   "sprechtext": "Im Bauhof liegen Körper aus Kanten und Flächen. Du findest Ecken, misst Längen und rechnest Flächen und Volumen.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/2759056c1cb67a819f74.mp3"
+    }
+   ]
+  },
+  {
+   "id": "072c9a2d10e112f3fc90",
+   "sprache": "de",
+   "text": "Das Kreuzprodukt macht Flächen (Betrag), das Spatprodukt macht Volumen: für Dreieck, Pyramide, Tetraeder und Spat.",
+   "sprechtext": "Das Kreuzprodukt macht Flächen, Betrag, das Spatprodukt macht Volumen: für Dreieck, Pyramide, Tetraeder und Spat.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/072c9a2d10e112f3fc90.mp3"
+    }
+   ]
+  },
+  {
+   "id": "0fc64305c3fc4592d2dd",
+   "sprache": "de",
+   "text": "Raumdiagonale und Schwerpunkt brauchst du immer wieder – auch im Abi.",
+   "sprechtext": "Raumdiagonale und Schwerpunkt brauchst du immer wieder, auch im Abi.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/0fc64305c3fc4592d2dd.mp3"
+    }
+   ]
+  },
+  {
+   "id": "dbd52f4d771144abb81f",
+   "sprache": "de",
+   "text": "Ein Quader steht auf dem Boden: A(1|1|0), B(5|1|0), D(1|3|0) und E(1|1|2) sind gegeben. Wo liegt die Ecke G, die A genau gegenüberliegt (schräg oben)?",
+   "sprechtext": "Ein Quader steht auf dem Boden: A eins, eins, null, B fünf, eins, null, D eins, drei, null und E eins, eins, zwei sind gegeben. Wo liegt die Ecke G, die A genau gegenüberliegt, schräg oben?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/dbd52f4d771144abb81f.mp3"
+    }
+   ]
+  },
+  {
+   "id": "2e0da4140406b4e8dee4",
+   "sprache": "de",
+   "text": "Von A aus drei Wege nacheinander: AB⃗, AD⃗ und AE⃗. G = A + AB⃗ + AD⃗ + AE⃗.",
+   "sprechtext": "Von A aus drei Wege nacheinander: AB, AD und AE. G gleich A plus AB plus AD plus AE.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/2e0da4140406b4e8dee4.mp3"
+    }
+   ]
+  },
+  {
+   "id": "f4bc6ab15ef61763d278",
+   "sprache": "de",
+   "text": "Punktlandung bei (5|3|2)!",
+   "sprechtext": "Punktlandung bei fünf, drei, zwei!",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/f4bc6ab15ef61763d278.mp3"
+    }
+   ]
+  },
+  {
+   "id": "44aea8243125796f2590",
+   "sprache": "de",
+   "text": "Die Kanten des Quaders sind 2, 3 und 6 lang. Wie lang ist die Raumdiagonale von A nach G?",
+   "sprechtext": "Die Kanten des Quaders sind zwei, drei und sechs lang. Wie lang ist die Raumdiagonale von A nach G?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/44aea8243125796f2590.mp3"
+    }
+   ]
+  },
+  {
+   "id": "4244aae0eeb84e4fce65",
+   "sprache": "de",
+   "text": "Zwei Mal Pythagoras in einem: d = √(a² + b² + c²).",
+   "sprechtext": "Zwei Mal Pythagoras in einem: d gleich Wurzel aus a hoch zwei plus b hoch zwei plus c hoch zwei.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/4244aae0eeb84e4fce65.mp3"
+    }
+   ]
+  },
+  {
+   "id": "9af417ae8af6b5bbcd25",
+   "sprache": "de",
+   "text": "7 – eine ganze Zahl, weil 2² + 3² + 6² = 7².",
+   "sprechtext": "sieben, eine ganze Zahl, weil zwei hoch zwei plus drei hoch zwei plus sechs hoch zwei gleich sieben hoch zwei.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/9af417ae8af6b5bbcd25.mp3"
+    }
+   ]
+  },
+  {
+   "id": "a36fd459bb529ca49942",
+   "sprache": "de",
+   "text": "Die Länge ist größer. Rechne noch einmal nach.",
+   "sprechtext": "Die Länge ist größer. Rechne noch einmal nach.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/a36fd459bb529ca49942.mp3"
+    }
+   ]
+  },
+  {
+   "id": "141b9852cf3f92fae0e1",
+   "sprache": "de",
+   "text": "Die Länge ist größer. Rechne noch einmal nach. Tipp gefällig? 💡",
+   "sprechtext": "Die Länge ist größer. Rechne noch einmal nach. Tipp gefällig?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/141b9852cf3f92fae0e1.mp3"
+    }
+   ]
+  },
+  {
+   "id": "980f74b53584ba77e6e5",
+   "sprache": "de",
+   "text": "Ein Prisma hat die Grundfläche A(1|1|0), B(5|1|0), C(1|4|0) und ist 4 hoch. Wie groß ist das Volumen?",
+   "sprechtext": "Ein Prisma hat die Grundfläche A eins, eins, null, B fünf, eins, null, C eins, vier, null und ist vier hoch. Wie groß ist das Volumen?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/980f74b53584ba77e6e5.mp3"
+    }
+   ]
+  },
+  {
+   "id": "97603102e10fbc87129a",
+   "sprache": "de",
+   "text": "V = Grundfläche · Höhe. Die Grundfläche ist ein Dreieck: G = ½ · |AB⃗ × AC⃗|.",
+   "sprechtext": "V gleich Grundfläche mal Höhe. Die Grundfläche ist ein Dreieck: G gleich ein halb mal Betrag von AB Kreuz AC.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/97603102e10fbc87129a.mp3"
+    }
+   ]
+  },
+  {
+   "id": "995ac3c44284877f315f",
+   "sprache": "de",
+   "text": "24 Volumeneinheiten.",
+   "sprechtext": "vierundzwanzig Volumeneinheiten.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/995ac3c44284877f315f.mp3"
+    }
+   ]
+  },
+  {
+   "id": "54a7a27a9ac0d89c97ff",
+   "sprache": "de",
+   "text": "Eine Spitze D(1|1|3) sitzt über der Dreiecksfläche A(1|1|0), B(5|1|0), C(1|4|0). Wie groß ist das Volumen des Tetraeders ABCD?",
+   "sprechtext": "Eine Spitze D eins, eins, drei sitzt über der Dreiecksfläche A eins, eins, null, B fünf, eins, null, C eins, vier, null. Wie groß ist das Volumen des Tetraeders ABCD?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/54a7a27a9ac0d89c97ff.mp3"
+    }
+   ]
+  },
+  {
+   "id": "f1308189c5c811f1cc7f",
+   "sprache": "de",
+   "text": "V = ⅙ · |(AB⃗ × AC⃗) · AD⃗| (Spatprodukt).",
+   "sprechtext": "V gleich ein Sechstel mal Betrag von Klammer auf AB Kreuz AC Klammer zu mal AD, Spatprodukt.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/f1308189c5c811f1cc7f.mp3"
+    }
+   ]
+  },
+  {
+   "id": "ec21ee8d315dd1e736d1",
+   "sprache": "de",
+   "text": "6 – ein Sechstel des Spats.",
+   "sprechtext": "sechs, ein Sechstel des Spats.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/ec21ee8d315dd1e736d1.mp3"
+    }
+   ]
+  },
+  {
+   "id": "76d98c34d2ab9ec564d9",
+   "sprache": "de",
+   "text": "Die Kanten des Quaders sind 2, 3 und 6 lang. Wie groß ist seine Oberfläche?",
+   "sprechtext": "Die Kanten des Quaders sind zwei, drei und sechs lang. Wie groß ist seine Oberfläche?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/76d98c34d2ab9ec564d9.mp3"
+    }
+   ]
+  },
+  {
+   "id": "6d19960576e7be6874bf",
+   "sprache": "de",
+   "text": "Sechs Rechtecke, je zwei gleich: O = 2 · (ab + ac + bc).",
+   "sprechtext": "Sechs Rechtecke, je zwei gleich: O gleich zwei mal Klammer auf ab plus ac plus bc Klammer zu.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/6d19960576e7be6874bf.mp3"
+    }
+   ]
+  },
+  {
+   "id": "ddec0504a14b403fc940",
+   "sprache": "de",
+   "text": "72 Flächeneinheiten.",
+   "sprechtext": "zweiundsiebzig Flächeneinheiten.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/ddec0504a14b403fc940.mp3"
+    }
+   ]
+  },
+  {
+   "id": "b3af2d1fee343399134d",
+   "sprache": "de",
+   "text": "Die Oberfläche ist größer. Rechne noch einmal nach.",
+   "sprechtext": "Die Oberfläche ist größer. Rechne noch einmal nach.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/b3af2d1fee343399134d.mp3"
+    }
+   ]
+  },
+  {
+   "id": "3ec9fc7ea0fc9925f0dd",
+   "sprache": "de",
+   "text": "Die Oberfläche ist größer. Rechne noch einmal nach. Tipp gefällig? 💡",
+   "sprechtext": "Die Oberfläche ist größer. Rechne noch einmal nach. Tipp gefällig?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/3ec9fc7ea0fc9925f0dd.mp3"
+    }
+   ]
+  },
+  {
+   "id": "78b13f2807206aa6c541",
+   "sprache": "de",
+   "text": "Eine Pyramide hat die Spitze S(3|3|4) über A(0|0|0), B(6|0|0), C(6|6|0), D(0|6|0). Wie groß ist die Seitenfläche ABS?",
+   "sprechtext": "Eine Pyramide hat die Spitze S drei, drei, vier über A null, null, null, B sechs, null, null, C sechs, sechs, null, D null, sechs, null. Wie groß ist die Seitenfläche ABS?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/78b13f2807206aa6c541.mp3"
+    }
+   ]
+  },
+  {
+   "id": "75fc57716a5bdda12cec",
+   "sprache": "de",
+   "text": "F = ½ · |AB⃗ × AS⃗|.",
+   "sprechtext": "F gleich ein halb mal Betrag von AB Kreuz AS.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/75fc57716a5bdda12cec.mp3"
+    }
+   ]
+  },
+  {
+   "id": "9d7d3ce5e1952a539f1a",
+   "sprache": "de",
+   "text": "15 Flächeneinheiten.",
+   "sprechtext": "fünfzehn Flächeneinheiten.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/9d7d3ce5e1952a539f1a.mp3"
+    }
+   ]
+  },
+  {
+   "id": "00fbb68dafd404c17896",
+   "sprache": "de",
+   "text": "Ein Tetraeder hat die Ecken A(1|1|0), B(5|1|0), C(1|5|0), D(1|1|4). Wo liegt sein Schwerpunkt?",
+   "sprechtext": "Ein Tetraeder hat die Ecken A eins, eins, null, B fünf, eins, null, C eins, fünf, null, D eins, eins, vier. Wo liegt sein Schwerpunkt?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/00fbb68dafd404c17896.mp3"
+    }
+   ]
+  },
+  {
+   "id": "8d7435e5d9d8964328ee",
+   "sprache": "de",
+   "text": "Der Schwerpunkt ist der Mittelwert aller vier Ecken: S = ¼ · (A + B + C + D).",
+   "sprechtext": "Der Schwerpunkt ist der Mittelwert aller vier Ecken: S gleich ein Viertel mal Klammer auf A plus B plus C plus D Klammer zu.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/8d7435e5d9d8964328ee.mp3"
+    }
+   ]
+  },
+  {
+   "id": "2ea484327c45efea0f7b",
+   "sprache": "de",
+   "text": "Punktlandung bei (2|2|1)!",
+   "sprechtext": "Punktlandung bei zwei, zwei, eins!",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/2ea484327c45efea0f7b.mp3"
+    }
+   ]
+  },
+  {
+   "id": "b49f57c47ff93939a61f",
+   "sprache": "de",
+   "text": "Ein Spat (schiefer Quader) hat von A(1|1|0) aus die Kanten AB⃗ = (3|0|0), AD⃗ = (1|2|0) und AE⃗ = (0|0|2). Wie groß ist sein Volumen?",
+   "sprechtext": "Ein Spat, schiefer Quader, hat von A eins, eins, null aus die Kanten AB gleich drei, null, null, AD gleich eins, zwei, null und AE gleich null, null, zwei. Wie groß ist sein Volumen?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/b49f57c47ff93939a61f.mp3"
+    }
+   ]
+  },
+  {
+   "id": "f43f7ae83a9390258a94",
+   "sprache": "de",
+   "text": "Das Volumen eines Spats ist der Betrag des Spatprodukts: V = |(AB⃗ × AD⃗) · AE⃗|.",
+   "sprechtext": "Das Volumen eines Spats ist der Betrag des Spatprodukts: V gleich Betrag von Klammer auf AB Kreuz AD Klammer zu mal AE.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/f43f7ae83a9390258a94.mp3"
+    }
+   ]
+  },
+  {
+   "id": "232b111d432bb5317da5",
+   "sprache": "de",
+   "text": "12 Volumeneinheiten.",
+   "sprechtext": "zwölf Volumeneinheiten.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/232b111d432bb5317da5.mp3"
+    }
+   ]
+  },
+  {
    "id": "f9e1add4f7261c587f1c",
    "sprache": "de",
    "text": "Ein Zelt hat die Form einer quadratischen Pyramide mit A(1|1|0), B(5|1|0), C(5|5|0), D(1|5|0). Das Zelt ist 3 Längeneinheiten hoch.",
@@ -9794,6 +10290,454 @@
    ]
   },
   {
+   "id": "9a84d56752b5c41c46ba",
+   "sprache": "de",
+   "text": "Ein Zelt hat die Form eines Tetraeders mit A(1|1|0), B(5|1|0), C(1|5|0) und der Spitze D(1|1|3).",
+   "sprechtext": "Ein Zelt hat die Form eines Tetraeders mit A eins, eins, null, B fünf, eins, null, C eins, fünf, null und der Spitze D eins, eins, drei.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/9a84d56752b5c41c46ba.mp3"
+    }
+   ]
+  },
+  {
+   "id": "37cf0fe59479cead023b",
+   "sprache": "de",
+   "text": "Der Eingang liegt in der Mitte der Bodenkante BC. Wo?",
+   "sprechtext": "Der Eingang liegt in der Mitte der Bodenkante BC. Wo?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/37cf0fe59479cead023b.mp3"
+    }
+   ]
+  },
+  {
+   "id": "f9b11a153d5d2c5fe470",
+   "sprache": "de",
+   "text": "M = ½ · (B + C).",
+   "sprechtext": "M gleich ein halb mal Klammer auf B plus C Klammer zu.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/f9b11a153d5d2c5fe470.mp3"
+    }
+   ]
+  },
+  {
+   "id": "d16eab94d902a70bab09",
+   "sprache": "de",
+   "text": "Punktlandung bei (3|3|0)!",
+   "sprechtext": "Punktlandung bei drei, drei, null!",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/d16eab94d902a70bab09.mp3"
+    }
+   ]
+  },
+  {
+   "id": "822f1d0d219655ef5feb",
+   "sprache": "de",
+   "text": "Wie groß ist das Volumen des Zelts?",
+   "sprechtext": "Wie groß ist das Volumen des Zelts?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/822f1d0d219655ef5feb.mp3"
+    }
+   ]
+  },
+  {
+   "id": "6090ff8e3d755f4cde69",
+   "sprache": "de",
+   "text": "V = ⅙ · |(AB⃗ × AC⃗) · AD⃗|.",
+   "sprechtext": "V gleich ein Sechstel mal Betrag von Klammer auf AB Kreuz AC Klammer zu mal AD.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/6090ff8e3d755f4cde69.mp3"
+    }
+   ]
+  },
+  {
+   "id": "851cb00a4de43ccb47b7",
+   "sprache": "de",
+   "text": "8 Kubikmeter.",
+   "sprechtext": "acht Kubikmeter.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/851cb00a4de43ccb47b7.mp3"
+    }
+   ]
+  },
+  {
+   "id": "0773653212b7f5e8804d",
+   "sprache": "de",
+   "text": "Bestimme eine Koordinatengleichung der Ebene, in der die Seitenfläche BCD liegt.",
+   "sprechtext": "Bestimme eine Koordinatengleichung der Ebene, in der die Seitenfläche BCD liegt.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/0773653212b7f5e8804d.mp3"
+    }
+   ]
+  },
+  {
+   "id": "019cb1582aa589d4b0b3",
+   "sprache": "de",
+   "text": "n⃗ = BC⃗ × BD⃗ mit BC⃗ = (−4|4|0) und BD⃗ = (−4|0|3). Dann c = n⃗ · B.",
+   "sprechtext": "n gleich BC Kreuz BD mit BC gleich minus vier, vier, null und BD gleich minus vier, null, drei. Dann c gleich n mal B.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/019cb1582aa589d4b0b3.mp3"
+    }
+   ]
+  },
+  {
+   "id": "d715ab956002011939a7",
+   "sprache": "de",
+   "text": "D ✓ – B, C ✗: Setz die Punkte ein und prüfe die Gleichung.",
+   "sprechtext": "D stimmt, B, C stimmen noch nicht: Setz die Punkte ein und prüfe die Gleichung.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/d715ab956002011939a7.mp3"
+    }
+   ]
+  },
+  {
+   "id": "4dfec4255691abc0555b",
+   "sprache": "de",
+   "text": "D ✓ – B, C ✗: Setz die Punkte ein und prüfe die Gleichung. Tipp gefällig? 💡",
+   "sprechtext": "D stimmt, B, C stimmen noch nicht: Setz die Punkte ein und prüfe die Gleichung. Tipp gefällig?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/4dfec4255691abc0555b.mp3"
+    }
+   ]
+  },
+  {
+   "id": "ab54803cf62cf0467f9c",
+   "sprache": "de",
+   "text": "Wie lang ist die Kante BD?",
+   "sprechtext": "Wie lang ist die Kante BD?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/ab54803cf62cf0467f9c.mp3"
+    }
+   ]
+  },
+  {
+   "id": "70808901497ec02b6598",
+   "sprache": "de",
+   "text": "|BD⃗| mit BD⃗ = D − B.",
+   "sprechtext": "Betrag von BD mit BD gleich D minus B.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/70808901497ec02b6598.mp3"
+    }
+   ]
+  },
+  {
+   "id": "f8e9191c8ff4f2d1b8f8",
+   "sprache": "de",
+   "text": "5 Meter.",
+   "sprechtext": "fünf Meter.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/f8e9191c8ff4f2d1b8f8.mp3"
+    }
+   ]
+  },
+  {
+   "id": "0b224f4d1e7b2b2448e3",
+   "sprache": "de",
+   "text": "Eine Lagerhalle ist 6 lang, 4 breit und an den Wänden 3 hoch. Das Satteldach hat den First von R₁(0|2|5) nach R₂(6|2|5). Eine Dachfläche geht durch D′(0|4|3), C′(6|4|3) und R₁.",
+   "sprechtext": "Eine Lagerhalle ist sechs lang, vier breit und an den Wänden drei hoch. Das Satteldach hat den First von R eins null, zwei, fünf nach R zwei sechs, zwei, fünf. Eine Dachfläche geht durch D Strich null, vier, drei, C Strich sechs, vier, drei und R eins.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/0b224f4d1e7b2b2448e3.mp3"
+    }
+   ]
+  },
+  {
+   "id": "55e43b2d770f27c594a4",
+   "sprache": "de",
+   "text": "Bestimme eine Koordinatengleichung der Ebene E, in der diese Dachfläche liegt.",
+   "sprechtext": "Bestimme eine Koordinatengleichung der Ebene E, in der diese Dachfläche liegt.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/55e43b2d770f27c594a4.mp3"
+    }
+   ]
+  },
+  {
+   "id": "290881bbb942284c91ff",
+   "sprache": "de",
+   "text": "n⃗ = D′C′⃗ × D′R₁⃗ mit D′C′⃗ = (6|0|0) und D′R₁⃗ = (0|−2|2). Dann c = n⃗ · D′.",
+   "sprechtext": "n gleich D Strich C Strich Kreuz D Strich R eins mit D Strich C Strich gleich sechs, null, null und D Strich R eins gleich null, minus zwei, zwei. Dann c gleich n mal D Strich.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/290881bbb942284c91ff.mp3"
+    }
+   ]
+  },
+  {
+   "id": "c7b97510792a6b756dc9",
+   "sprache": "de",
+   "text": "D′, C′ ✓ – R₁ ✗: Setz den Punkt ein und prüfe die Gleichung.",
+   "sprechtext": "D Strich, C Strich stimmen, R eins stimmt noch nicht: Setz den Punkt ein und prüfe die Gleichung.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/c7b97510792a6b756dc9.mp3"
+    }
+   ]
+  },
+  {
+   "id": "02f4f1ddde450db3fc1d",
+   "sprache": "de",
+   "text": "D′, C′ ✓ – R₁ ✗: Setz den Punkt ein und prüfe die Gleichung. Tipp gefällig? 💡",
+   "sprechtext": "D Strich, C Strich stimmen, R eins stimmt noch nicht: Setz den Punkt ein und prüfe die Gleichung. Tipp gefällig?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/02f4f1ddde450db3fc1d.mp3"
+    }
+   ]
+  },
+  {
+   "id": "7a1b02b36ec9345a0862",
+   "sprache": "de",
+   "text": "Unter welchem Winkel ist die Dachfläche gegen den Boden (x₃ = 0) geneigt?",
+   "sprechtext": "Unter welchem Winkel ist die Dachfläche gegen den Boden, x drei gleich null, geneigt?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/7a1b02b36ec9345a0862.mp3"
+    }
+   ]
+  },
+  {
+   "id": "a09367cc0ecf63e228fa",
+   "sprache": "de",
+   "text": "Winkel zwischen den Ebenen = Winkel zwischen den Normalen: cos α = |n⃗₁ · n⃗₂| : (|n⃗₁| · |n⃗₂|).",
+   "sprechtext": "Winkel zwischen den Ebenen gleich Winkel zwischen den Normalen: Kosinus Alpha gleich Betrag von n eins mal n zwei, geteilt durch Klammer auf Betrag von n eins mal Betrag von n zwei Klammer zu.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/a09367cc0ecf63e228fa.mp3"
+    }
+   ]
+  },
+  {
+   "id": "771f39945e097bd25503",
+   "sprache": "de",
+   "text": "45° – die Dachfläche steigt auf 2 Meter Breite um 2 Meter.",
+   "sprechtext": "fünfundvierzig Grad, die Dachfläche steigt auf zwei Meter Breite um zwei Meter.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/771f39945e097bd25503.mp3"
+    }
+   ]
+  },
+  {
+   "id": "fbe2358b29458fcf3bdb",
+   "sprache": "de",
+   "text": "Wie groß ist das Volumen der Halle (Quader und Dachraum)?",
+   "sprechtext": "Wie groß ist das Volumen der Halle, Quader und Dachraum?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/fbe2358b29458fcf3bdb.mp3"
+    }
+   ]
+  },
+  {
+   "id": "62a09199d499030406ff",
+   "sprache": "de",
+   "text": "Quader 6 · 4 · 3 plus Dreiecksprisma: Dreiecksfläche (Breite 4, Dachhöhe 2) mal Länge 6.",
+   "sprechtext": "Quader sechs mal vier mal drei plus Dreiecksprisma: Dreiecksfläche, Breite vier, Dachhöhe zwei, mal Länge sechs.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/62a09199d499030406ff.mp3"
+    }
+   ]
+  },
+  {
+   "id": "060e160242108c6395ac",
+   "sprache": "de",
+   "text": "96 Kubikmeter.",
+   "sprechtext": "sechsundneunzig Kubikmeter.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/060e160242108c6395ac.mp3"
+    }
+   ]
+  },
+  {
+   "id": "2ad7f4e37faaea0d8cce",
+   "sprache": "de",
+   "text": "Wo liegt die Mitte des Firsts R₁R₂?",
+   "sprechtext": "Wo liegt die Mitte des Firsts R eins R zwei?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/2ad7f4e37faaea0d8cce.mp3"
+    }
+   ]
+  },
+  {
+   "id": "b9a8d2f947bd9eb9e4aa",
+   "sprache": "de",
+   "text": "M = ½ · (R₁ + R₂).",
+   "sprechtext": "M gleich ein halb mal Klammer auf R eins plus R zwei Klammer zu.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/b9a8d2f947bd9eb9e4aa.mp3"
+    }
+   ]
+  },
+  {
+   "id": "05135f05b5129ceefab8",
+   "sprache": "de",
+   "text": "Punktlandung bei (3|2|5)!",
+   "sprechtext": "Punktlandung bei drei, zwei, fünf!",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/05135f05b5129ceefab8.mp3"
+    }
+   ]
+  },
+  {
    "id": "2eefa436d9d922a9b401",
    "sprache": "de",
    "text": "Hallo, ich bin Lux!",
@@ -10622,6 +11566,22 @@
      "art": "normal",
      "speed": 1.0,
      "datei": "audio/server/de/17fcf1f23fb7899cb19d.mp3"
+    }
+   ]
+  },
+  {
+   "id": "61837bff0cb4c962dc6e",
+   "sprache": "de",
+   "text": "Quader, Prisma, Pyramide, Tetraeder: Alles lässt sich aus Ecken und Kantenvektoren rechnen – Längen, Flächen und Volumen.",
+   "sprechtext": "Quader, Prisma, Pyramide, Tetraeder: Alles lässt sich aus Ecken und Kantenvektoren rechnen, Längen, Flächen und Volumen.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/61837bff0cb4c962dc6e.mp3"
     }
    ]
   },
@@ -16626,6 +17586,166 @@
    ]
   },
   {
+   "id": "3ba6a5a0759b1f3bc52c",
+   "sprache": "de",
+   "text": "Die Länge ist kleiner. Rechne noch einmal nach.",
+   "sprechtext": "Die Länge ist kleiner. Rechne noch einmal nach.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/3ba6a5a0759b1f3bc52c.mp3"
+    }
+   ]
+  },
+  {
+   "id": "ef5e104c8a7ec4f5b211",
+   "sprache": "de",
+   "text": "Die Länge ist kleiner. Rechne noch einmal nach. Tipp gefällig? 💡",
+   "sprechtext": "Die Länge ist kleiner. Rechne noch einmal nach. Tipp gefällig?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/ef5e104c8a7ec4f5b211.mp3"
+    }
+   ]
+  },
+  {
+   "id": "c96c6e05f3c1a4816d0f",
+   "sprache": "de",
+   "text": "12 ist AB⃗ × AC⃗ in der Höhe. Rechne mit AD⃗ weiter und nimm dann ⅙.",
+   "sprechtext": "zwölf ist AB Kreuz AC in der Höhe. Rechne mit AD weiter und nimm dann ein Sechstel.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/c96c6e05f3c1a4816d0f.mp3"
+    }
+   ]
+  },
+  {
+   "id": "141796bd2887113df691",
+   "sprache": "de",
+   "text": "12 ist AB⃗ × AC⃗ in der Höhe. Rechne mit AD⃗ weiter und nimm dann ⅙. Tipp gefällig? 💡",
+   "sprechtext": "zwölf ist AB Kreuz AC in der Höhe. Rechne mit AD weiter und nimm dann ein Sechstel. Tipp gefällig?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/141796bd2887113df691.mp3"
+    }
+   ]
+  },
+  {
+   "id": "452ab2fa66e3e5697c27",
+   "sprache": "de",
+   "text": "Die Oberfläche ist kleiner. Rechne noch einmal nach.",
+   "sprechtext": "Die Oberfläche ist kleiner. Rechne noch einmal nach.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/452ab2fa66e3e5697c27.mp3"
+    }
+   ]
+  },
+  {
+   "id": "a1648167cd3fce2fcd67",
+   "sprache": "de",
+   "text": "Die Oberfläche ist kleiner. Rechne noch einmal nach. Tipp gefällig? 💡",
+   "sprechtext": "Die Oberfläche ist kleiner. Rechne noch einmal nach. Tipp gefällig?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/a1648167cd3fce2fcd67.mp3"
+    }
+   ]
+  },
+  {
+   "id": "f4e15f9526d7c24b31b0",
+   "sprache": "de",
+   "text": "30 ist die Fläche des Parallelogramms. Beim Dreieck kommt die Hälfte.",
+   "sprechtext": "dreißig ist die Fläche des Parallelogramms. Beim Dreieck kommt die Hälfte.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/f4e15f9526d7c24b31b0.mp3"
+    }
+   ]
+  },
+  {
+   "id": "4f3db8a0eee87cec6688",
+   "sprache": "de",
+   "text": "30 ist die Fläche des Parallelogramms. Beim Dreieck kommt die Hälfte. Tipp gefällig? 💡",
+   "sprechtext": "dreißig ist die Fläche des Parallelogramms. Beim Dreieck kommt die Hälfte. Tipp gefällig?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/4f3db8a0eee87cec6688.mp3"
+    }
+   ]
+  },
+  {
+   "id": "5b3c4d7dae1daac36565",
+   "sprache": "de",
+   "text": "6 ist nur die Grundfläche (Betrag von AB⃗ × AD⃗). Mit der Höhe 2 mal nehmen.",
+   "sprechtext": "sechs ist nur die Grundfläche, Betrag von AB Kreuz AD. Mit der Höhe zwei mal nehmen.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/5b3c4d7dae1daac36565.mp3"
+    }
+   ]
+  },
+  {
+   "id": "b9b64bfe82b4e967de68",
+   "sprache": "de",
+   "text": "6 ist nur die Grundfläche (Betrag von AB⃗ × AD⃗). Mit der Höhe 2 mal nehmen. Tipp gefällig? 💡",
+   "sprechtext": "sechs ist nur die Grundfläche, Betrag von AB Kreuz AD. Mit der Höhe zwei mal nehmen. Tipp gefällig?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/b9b64bfe82b4e967de68.mp3"
+    }
+   ]
+  },
+  {
    "id": "bb9ac385517b3cc79ff3",
    "sprache": "de",
    "text": "A, B ✓ – S ✗: Setz den Punkt ein und prüfe die Gleichung.",
@@ -17102,6 +18222,230 @@
      "art": "normal",
      "speed": 1.0,
      "datei": "audio/server/de/3fe1ead9207ddcb88bdc.mp3"
+    }
+   ]
+  },
+  {
+   "id": "9054874cd67bbdad948e",
+   "sprache": "de",
+   "text": "B, C, D ✗: Setz die Punkte ein und prüfe die Gleichung.",
+   "sprechtext": "B, C, D stimmen noch nicht: Setz die Punkte ein und prüfe die Gleichung.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/9054874cd67bbdad948e.mp3"
+    }
+   ]
+  },
+  {
+   "id": "3ad42f228818bca4d704",
+   "sprache": "de",
+   "text": "B, C, D ✗: Setz die Punkte ein und prüfe die Gleichung. Tipp gefällig? 💡",
+   "sprechtext": "B, C, D stimmen noch nicht: Setz die Punkte ein und prüfe die Gleichung. Tipp gefällig?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/3ad42f228818bca4d704.mp3"
+    }
+   ]
+  },
+  {
+   "id": "ea00ed507ca4561fe674",
+   "sprache": "de",
+   "text": "B, C ✓ – D ✗: Setz den Punkt ein und prüfe die Gleichung.",
+   "sprechtext": "B, C stimmen, D stimmt noch nicht: Setz den Punkt ein und prüfe die Gleichung.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/ea00ed507ca4561fe674.mp3"
+    }
+   ]
+  },
+  {
+   "id": "7976d85c94b22d53456a",
+   "sprache": "de",
+   "text": "B, C ✓ – D ✗: Setz den Punkt ein und prüfe die Gleichung. Tipp gefällig? 💡",
+   "sprechtext": "B, C stimmen, D stimmt noch nicht: Setz den Punkt ein und prüfe die Gleichung. Tipp gefällig?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/7976d85c94b22d53456a.mp3"
+    }
+   ]
+  },
+  {
+   "id": "8273f5a9a6b88635ca22",
+   "sprache": "de",
+   "text": "7 ist 4 + 3. Die Länge ist die Wurzel aus der Summe der Quadrate.",
+   "sprechtext": "sieben ist vier plus drei. Die Länge ist die Wurzel aus der Summe der Quadrate.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/8273f5a9a6b88635ca22.mp3"
+    }
+   ]
+  },
+  {
+   "id": "48c3eb1b53adbdf2bcc8",
+   "sprache": "de",
+   "text": "7 ist 4 + 3. Die Länge ist die Wurzel aus der Summe der Quadrate. Tipp gefällig? 💡",
+   "sprechtext": "sieben ist vier plus drei. Die Länge ist die Wurzel aus der Summe der Quadrate. Tipp gefällig?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/48c3eb1b53adbdf2bcc8.mp3"
+    }
+   ]
+  },
+  {
+   "id": "c093597846ddbcdc02de",
+   "sprache": "de",
+   "text": "D′, R₁ ✓ – C′ ✗: Setz den Punkt ein und prüfe die Gleichung.",
+   "sprechtext": "D Strich, R eins stimmen, C Strich stimmt noch nicht: Setz den Punkt ein und prüfe die Gleichung.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/c093597846ddbcdc02de.mp3"
+    }
+   ]
+  },
+  {
+   "id": "f1af96832d254aab7b85",
+   "sprache": "de",
+   "text": "D′, R₁ ✓ – C′ ✗: Setz den Punkt ein und prüfe die Gleichung. Tipp gefällig? 💡",
+   "sprechtext": "D Strich, R eins stimmen, C Strich stimmt noch nicht: Setz den Punkt ein und prüfe die Gleichung. Tipp gefällig?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/f1af96832d254aab7b85.mp3"
+    }
+   ]
+  },
+  {
+   "id": "6d20340fb2426935a00c",
+   "sprache": "de",
+   "text": "D′, C′, R₁ ✗: Setz die Punkte ein und prüfe die Gleichung.",
+   "sprechtext": "D Strich, C Strich, R eins stimmen noch nicht: Setz die Punkte ein und prüfe die Gleichung.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/6d20340fb2426935a00c.mp3"
+    }
+   ]
+  },
+  {
+   "id": "90d0cf05d6088bc43fe9",
+   "sprache": "de",
+   "text": "D′, C′, R₁ ✗: Setz die Punkte ein und prüfe die Gleichung. Tipp gefällig? 💡",
+   "sprechtext": "D Strich, C Strich, R eins stimmen noch nicht: Setz die Punkte ein und prüfe die Gleichung. Tipp gefällig?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/90d0cf05d6088bc43fe9.mp3"
+    }
+   ]
+  },
+  {
+   "id": "d449775bf90c7dfa7c44",
+   "sprache": "de",
+   "text": "D′ ✓ – C′, R₁ ✗: Setz die Punkte ein und prüfe die Gleichung.",
+   "sprechtext": "D Strich stimmt, C Strich, R eins stimmen noch nicht: Setz die Punkte ein und prüfe die Gleichung.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/d449775bf90c7dfa7c44.mp3"
+    }
+   ]
+  },
+  {
+   "id": "2a5e2febb111c32b5cd8",
+   "sprache": "de",
+   "text": "D′ ✓ – C′, R₁ ✗: Setz die Punkte ein und prüfe die Gleichung. Tipp gefällig? 💡",
+   "sprechtext": "D Strich stimmt, C Strich, R eins stimmen noch nicht: Setz die Punkte ein und prüfe die Gleichung. Tipp gefällig?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/2a5e2febb111c32b5cd8.mp3"
+    }
+   ]
+  },
+  {
+   "id": "406156818930f9c3e079",
+   "sprache": "de",
+   "text": "R₁ ✓ – D′, C′ ✗: Setz die Punkte ein und prüfe die Gleichung.",
+   "sprechtext": "R eins stimmt, D Strich, C Strich stimmen noch nicht: Setz die Punkte ein und prüfe die Gleichung.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/406156818930f9c3e079.mp3"
+    }
+   ]
+  },
+  {
+   "id": "65edde30cfd461c1c464",
+   "sprache": "de",
+   "text": "R₁ ✓ – D′, C′ ✗: Setz die Punkte ein und prüfe die Gleichung. Tipp gefällig? 💡",
+   "sprechtext": "R eins stimmt, D Strich, C Strich stimmen noch nicht: Setz die Punkte ein und prüfe die Gleichung. Tipp gefällig?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/65edde30cfd461c1c464.mp3"
     }
    ]
   }

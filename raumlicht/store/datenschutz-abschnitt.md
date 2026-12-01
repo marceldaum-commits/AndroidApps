@@ -10,6 +10,8 @@ bitte vor dem Veröffentlichen von einer Datenschutz-Fachperson prüfen lassen (
 Raumlicht kommt ohne Anmeldung, ohne Werbung und ohne Auswertung des Nutzungsverhaltens aus. Der Spielstand (gelöste Aufgaben, Sterne, Einstellungen)
 wird ausschließlich auf dem Gerät bzw. im Browser gespeichert und nicht an uns übertragen.
 
+Bist du mindestens 16 Jahre alt, kannst du in die in dieser Erklärung genannten Verarbeitungen selbst einwilligen; unter 16 willigen deine Eltern ein (Art. 8 DSGVO). *[Satz von Recht V83, 01.12.2026; Käufe und Zahlungen bleiben bei den Eltern.]*
+
 Eine Verbindung ins Internet baut die App nur in diesen Fällen auf:
 
 1. **Updates.** Die WebApp lädt ihre Dateien von unserem Server. Die Android-App aus dem Play Store wird über Google Play aktualisiert; die direkt von uns

@@ -484,7 +484,7 @@ class AppRootTest {
     /** „Kommt bald“ auf der Seite „Mehr“: sichtbar, ohne Datum, ohne Kaufhinweis – und Antippen führt nirgendwohin. */
     @Test fun kommtBald() {
         start(); nav.go(Routes.BACKSTAGE); settle()
-        rule.onNode(hasScrollToNodeAction()).performScrollToNode(hasText("Körper im Raum")); settle(); rule.onNodeWithText("KOMMT BALD").assertExists()
+        rule.onNode(hasScrollToNodeAction()).performScrollToNode(hasText("Körper schneiden")); settle(); rule.onNodeWithText("KOMMT BALD").assertExists()
         rule.onNodeWithText("Schattenwurf").assertExists().performClick(); settle(); assertEquals(Routes.BACKSTAGE, nav.top); rule.onRoot().captureRoboImage("../screenshots/88_kommt_bald.png")
     }
 
