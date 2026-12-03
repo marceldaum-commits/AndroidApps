@@ -804,3 +804,9 @@ Freischalt-Link `?pro=<Code>`, Vorbild `kurvenflug/pro/`. Sperren erst, wenn ihr
 - Neues Thema „Radioaktivität“ (Blitzinsel, Kl. 9–10): 8 Versuche (r1–r8), Strahlungs-Labor, Theorie-Karte; alle Antworten aus `Radio.kt` berechnet, in `RadioTest` nachgerechnet (Abschirm-Halbwertsdicken sind vereinfachte Modellwerte, so gekennzeichnet). 256 Versuche in 25 Fachbereichen, 46 Geräte. Direkt-Link `#thema=radioaktivitaet`.
 - Gratis-Umfang: 86 von 256 Versuchen (vorher 84 von 248). Keine neuen Daten, keine neuen Netzaufrufe, keine KI.
 - Rechtsbezug: nein. Rückweg: 2.19.0 (3e6a12d7).
+
+## 2.20.1 vom 03.12.2026 – Hinweis-Diät nach Recht V91g (nur Test)
+- Kurze Zeilen mit „Mehr dazu →“ (Link auf die Datenschutzerklärung, solange es keine Anker auf /gut-zu-wissen/ gibt): Datenschutz („Dein Spielstand bleibt auf diesem Gerät. Keine fremde Werbung.“), Zählung („Zählt anonym, wie die App genutzt wird.“), Eltern-Handy (Einleitung, Bericht, Link-Hinweis, Wiederherstellen; „Ende-zu-Ende“ ist raus), Forscher-Pass („einmal 7,99 € inkl. MwSt., kein Abo“; an der Kaufstelle bleibt „gilt in der Web-App“).
+- Tipp Klasse 9–10: in der Kinderansicht nur noch „Für Eltern: Infos zur kostenlosen Probestunde →“; der Link öffnet erst nach dem Eltern-Tor.
+- Unverändert: Pflichttext Familien-Speicher, Eltern-Tor, Preis, Kaufstelle, Kinder-Hilfesatz, Elternhinweis. Bildschirmfotos vorher: `screenshots/vorher-hinweis-diaet/`, nachher: `screenshots/` (78–81, 98).
+- Rechtsbezug: ja (V91a, V91g, V45d). Rückweg: 2.20.0 (fe71cb28).

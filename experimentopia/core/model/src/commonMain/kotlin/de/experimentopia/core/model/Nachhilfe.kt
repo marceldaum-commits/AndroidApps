@@ -5,15 +5,16 @@ package de.experimentopia.core.model
  * Alles wird NUR auf dem Gerät berechnet – keine Lerndaten gehen für Werbezwecke an einen Server.
  *  1. Elternbereich (hinter dem Tor): Hinweis bei objektiven Schwierigkeiten, höchstens 1× in 4 Wochen je Thema, wegklickbar, abschaltbar.
  *  2. Kinderansicht: nur der Hilfesatz [KIND_HILFE] mit zwei Knöpfen – kein Außenlink, kein Wort von Probestunde oder Eltern-Bereich.
- *  3. Klasse 9–10 ohne Tor: [TIPP_OBERSTUFE], höchstens 1× pro Woche, wegklickbar.
+ *  3. Klasse 9–10: nur die Zeile [TIPP_OBERSTUFE] (V91g), höchstens 1× pro Woche, wegklickbar; der Link öffnet erst nach dem Eltern-Tor.
  * Nachhilfe gibt es nur in Physik – darum zählen nur Physik-Themen.
  */
 object Nachhilfe {
     const val KIND_HILFE = "Du kommst hier gerade nicht weiter? Das ist okay. Probier eine leichtere Stufe oder schau dir die Erklärung noch einmal an. Und du kannst jederzeit deine Eltern oder deine Lehrkraft fragen."
     const val KIND_LEICHTER = "Leichter üben"
     const val KIND_ERKLAERUNG = "Erklärung ansehen"
-    const val TIPP_OBERSTUFE = "Tipp: Wenn ein Thema länger hakt, kann eine persönliche Erklärung helfen. Mit deinen Eltern könnt ihr bei uns eine kostenlose, unverbindliche Probestunde anfragen."
-    const val TIPP_KNOPF = "Mehr erfahren"
+    /** Klasse 9–10 (V91g Nr. 10): in der Kinderansicht nur noch diese eine Zeile; der Link kommt erst nach dem Eltern-Tor */
+    const val TIPP_OBERSTUFE = "Für Eltern: Infos zur kostenlosen Probestunde →"
+    const val TIPP_KNOPF = TIPP_OBERSTUFE
     const val ELTERN_ANGEBOT = "Unser Angebot – eine kostenlose, unverbindliche Probestunde Online-Nachhilfe."
     const val ELTERN_KNOPF = "Probestunde anfragen"
     const val ELTERN_AUSBLENDEN = "Solche Hinweise ausblenden"

@@ -1,5 +1,11 @@
 # Changelog – Experimentopia
 
+## 2.20.1 – Kürzere Hinweise (03.12.2026)
+
+- ✂️ Weniger Text, mehr Spiel: Die Hinweise zu Datenschutz, Zählung, Eltern-Handy und Forscher-Pass sind jetzt kurze Zeilen mit „Mehr dazu →“. Die ganze Erklärung steht in der Datenschutzerklärung.
+- 👪 Der Probestunden-Tipp für Klasse 9–10 ist jetzt eine einzige Zeile „Für Eltern: Infos zur kostenlosen Probestunde →“. Der Link öffnet erst nach der Frage für Erwachsene.
+- Preis, Eltern-Tor und die Einwilligung beim Familien-Speicher bleiben unverändert und gut sichtbar. „Keine Werbung“ heißt jetzt genauer „Keine fremde Werbung“.
+
 ## 2.20.0 – Radioaktivität (03.12.2026)
 
 - ☢️ Neues Thema „Radioaktivität“ auf der Blitzinsel (Klasse 9–10): 8 Versuche. Was ist eine Halbwertszeit? Wie lange strahlt Jod-131 im Krankenhaus, wie lange Technetium? Wie bestimmt man mit Kohlenstoff-14 das Alter eines Knochens? Wie dick muss Blei oder Beton sein? Und warum schützt Abstand?

@@ -151,8 +151,8 @@ fun ParentCard(coupling: ParentCoupling?, todayDays: Long, hasProgress: Boolean 
     var found by remember { mutableStateOf<ParentCoupling.Found?>(null) }
     Panel(Modifier.fillMaxWidth().testTag("eltern_karte"), border = E.Sky) {
         Text("👨‍👩‍👧 Eltern-Handy koppeln", style = MaterialTheme.typography.titleMedium, color = E.Sky)
-        Text("Für Eltern: Sehen Sie auf Ihrem eigenen Handy, was Ihr Kind geschafft hat und wo es hakt – ohne Konto, Ende-zu-Ende verschlüsselt. " +
-            "Ohne Kopplung verlässt nichts dieses Gerät.", color = E.Text, fontSize = 13.sp)
+        Text("Sehen Sie auf Ihrem Handy, was Ihr Kind geschafft hat.", color = E.Text, fontSize = 13.sp)
+        MehrDazu(Angebote.DATENSCHUTZ_ELTERN_URL, "mehr_eltern_handy")
         val l = link
         if (l == null) {
             GlowButton({ gate = "koppeln" }, Modifier.fillMaxWidth().testTag("eltern_koppeln"), color = E.Sky) { Text("🔗 Eltern-Handy koppeln", fontWeight = FontWeight.Bold) }
@@ -174,18 +174,17 @@ fun ParentCard(coupling: ParentCoupling?, todayDays: Long, hasProgress: Boolean 
                     OutlinedTextField(nick, { nick = it.take(20) }, Modifier.fillMaxWidth().testTag("eltern_name"), singleLine = true, label = { Text("Spitzname (freiwillig)") },
                         supportingText = { Text("Nur ein Spitzname, damit Eltern mehrere Kinder auseinanderhalten. Kein echter Name nötig.", fontSize = 11.sp) })
                     if (nick.trim() != l.nickname) TextButton({ coupling.rename(nick); report() }) { Text("Spitzname übernehmen") }
-                    Text("Der Link enthält den Schlüssel – bitte nur an Eltern geben. Wer den Link hat, kann den Bericht lesen.", color = E.Muted, fontSize = 12.sp)
+                    Text("Link nur an Eltern geben: Wer ihn hat, kann den Bericht lesen.", color = E.Muted, fontSize = 12.sp)
                 }
             }
             TextButton({ gate = "aufheben" }, Modifier.testTag("eltern_aufheben")) { Text("Kopplung aufheben", color = E.Pink) }
         }
         status?.let { Text(it, color = if (it.startsWith("✓")) E.Green else E.Muted, fontSize = 12.sp, modifier = Modifier.testTag("eltern_status")) }
-        Text("Der Bericht enthält nur Zahlen zum Lernen (Klasse, Lernzeit, Versuche, richtige Vermutungen, Themen) und – wenn gewünscht – einen Spitznamen. " +
-            "Bei gekoppeltem Eltern-Handy wird zusätzlich eine Ende-zu-Ende-verschlüsselte Sicherung des Lernstands gespeichert (siehe Datenschutzerklärung 10i) – " +
-            "so geht auf einem neuen Gerät nichts verloren. Der Server speichert nur verschlüsselten Text, den Schlüssel kennt nur der Link. Nach 90 Tagen ohne Aktualisierung wird alles gelöscht.", color = E.Muted, fontSize = 11.sp)
+        Text("Der Bericht enthält nur Lernzahlen, keinen Klarnamen.", color = E.Muted, fontSize = 11.sp)
+        MehrDazu(Angebote.DATENSCHUTZ_ELTERN_URL, "mehr_bericht")
         HorizontalDivider(color = E.Line)
         Text("💾 Fortschritt wiederherstellen", color = E.Text, fontWeight = FontWeight.Bold, fontSize = 14.sp)
-        Text("Neues Gerät oder Browser-Daten gelöscht? Mit dem Kopplungs-Link vom Eltern-Handy kommt der gesicherte Lernstand zurück.", color = E.Muted, fontSize = 12.sp)
+        Text("Neues Gerät? Mit dem Kopplungs-Link kommt der Lernstand zurück.", color = E.Muted, fontSize = 12.sp)
         if (!restoreOpen) TextButton({ gate = "wiederherstellen" }, Modifier.testTag("eltern_wiederherstellen")) { Text("Fortschritt wiederherstellen …", color = E.Sky) }
         AnimatedVisibility(restoreOpen) {
             Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {

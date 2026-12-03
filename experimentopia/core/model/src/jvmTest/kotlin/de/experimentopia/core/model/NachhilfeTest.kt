@@ -44,7 +44,7 @@ class NachhilfeTest {
         assertTrue(Nachhilfe.elternHinweis("Strom", null).contains("euer Kind"))
         // Kinder-Hilfesatz: kein Bezug auf Probestunde, Eltern-Bereich oder Außenlink
         listOf("probestunde", "elternbereich", "für eltern", "http", "kosten").forEach { assertFalse(it, Nachhilfe.KIND_HILFE.lowercase().contains(it)) }
-        assertTrue(Nachhilfe.TIPP_OBERSTUFE.contains("kostenlose, unverbindliche Probestunde"))
+        assertEquals("Für Eltern: Infos zur kostenlosen Probestunde →", Nachhilfe.TIPP_OBERSTUFE)   // V91g Nr. 10: nur diese Zeile in der Kinderansicht
         assertFalse(Nachhilfe.TIPP_OBERSTUFE.lowercase().contains("gratis"))
         listOf("€", "jetzt", "nur noch", "rabatt", "angst", "note").forEach { assertFalse(it, Nachhilfe.TIPP_OBERSTUFE.lowercase().contains(it)) }
     }

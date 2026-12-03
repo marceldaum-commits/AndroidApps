@@ -11,6 +11,7 @@ import androidx.compose.ui.unit.sp
 import de.experimentopia.app.ui.common.*
 import de.experimentopia.app.ui.fx.*
 import de.experimentopia.app.ui.theme.E
+import de.experimentopia.app.ui.settings.ParentGate
 import de.experimentopia.core.model.*
 
 /**
@@ -27,18 +28,19 @@ fun NachhilfeTipp(subject: Subject, grade: Int, prefs: Prefs?, nowMs: Long, forc
             Nachhilfe.darfZeigen(prefs?.note("nachhilfe_tipp")?.toLongOrNull(), nowMs, Nachhilfe.PAUSE_TIPP_TAGE))
     }
     var weg by remember(subject, grade) { mutableStateOf(false) }
+    var tor by remember { mutableStateOf(false) }
     if (show && !weg) {
         LaunchedEffect(Unit) { prefs?.setNote("nachhilfe_tipp", nowMs.toString()) }       // ab jetzt 1 Woche Pause
         Panel(Modifier.fillMaxWidth().testTag("nachhilfe_tipp"), border = E.Line) {
-            Text(Nachhilfe.TIPP_OBERSTUFE, color = E.Text, fontSize = 14.sp)
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
-                TextButton({
-                    counter?.count(Nachhilfe.ZAEHL_EREIGNIS, "oberstufe_tipp", null)
-                    open(Angebote.probestunde("oberstufe_tipp"))
-                }, Modifier.testTag("tipp_mehr")) { Text(Nachhilfe.TIPP_KNOPF, fontWeight = FontWeight.Bold) }
-                Spacer(Modifier.weight(1f))
+            TextButton({ tor = true }, Modifier.fillMaxWidth().testTag("tipp_mehr")) { Text(Nachhilfe.TIPP_KNOPF, fontWeight = FontWeight.Bold, fontSize = 14.sp) }
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.End) {
                 TextButton({ weg = true }, Modifier.testTag("tipp_zu")) { Text("Schließen", color = E.Muted) }
             }
         }
+    }
+    if (tor) ParentGate(onDismiss = { tor = false }) {
+        tor = false
+        counter?.count(Nachhilfe.ZAEHL_EREIGNIS, "oberstufe_tipp", null)
+        open(Angebote.probestunde("oberstufe_tipp"))
     }
 }

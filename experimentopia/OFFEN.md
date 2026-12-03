@@ -1,6 +1,6 @@
 # Experimentopia – Offene Punkte und Plan (Stand 25.11.2026)
 
-**Version:** 2.20.0 vom 03.12.2026 (nur Test, `lernen-test.mathenachhilfe-online.com/experimentopia/`). **Live:** 2.13.2 (`6c69e270`). Rückweg: 2.19.0 (`3e6a12d7`) / 2.16.2 (`2c38962e`) / live-Stand 2.13.2.
+**Version:** 2.20.1 vom 03.12.2026 (nur Test, `lernen-test.mathenachhilfe-online.com/experimentopia/`). **Live:** 2.13.2 (`6c69e270`). Rückweg: 2.20.0 (`fe71cb28`) / 2.16.2 (`2c38962e`) / live-Stand 2.13.2.
 Arbeitsregel (Marcel, 25.11.): Liste führen, selbständig der Reihe nach abarbeiten, Erledigtes mit Datum nach „Erledigt“ (nie löschen). Wartet etwas auf andere: einmal über die AppZentrale mit Frist anfragen, dann weiter; nach Fristablauf selbst nachhaken. Fragen an Marcel nur über die AppZentrale, als Auswahl mit Empfehlung.
 Alter Stand (bis 24.11.) vollständig in `docs/OFFEN-ARCHIV-bis-24-11.md`.
 
@@ -24,6 +24,7 @@ Alter Stand (bis 24.11.) vollständig in `docs/OFFEN-ARCHIV-bis-24-11.md`.
 **Live-Bedingungen (alle nötig):** Bestätigung V45c ✔ (24.11.); nova-Dateien auf dem Server weg bis 01.12. (Leitstand sperrt erst nach Live-Update); Test Familien-Speicher mit zweiter App (nur nötig, wenn er an ist; er bleibt zunächst aus); Geräte-Test; Freigabe Leitstand.
 
 ## Erledigt (mit Datum)
+- 03.12.: 2.20.1 Hinweis-Diät nach Recht V91g (Nr. 1, 2, 3–7, 10); Bildschirmfotos vorher in `screenshots/vorher-hinweis-diaet/`, nachher in `screenshots/` (78–81, 98).
 - 03.12.: 2.20.0 Radioaktivität (8 Versuche, Strahlungs-Labor, Theorie, Tests, Bildschirmfotos 160–163); Hinweis-Diät-Sammelliste (12 Stellen) an Recht.
 - 01.12.: 2.19.0 Atombau & Periodensystem (8 Versuche, Atom-Werkstatt, Theorie, Tests, Bildschirmfotos 150–153); Rückmeldung zu V83 „Ab 16 allein“ ins Postfach (Umsetzung bis 08.12. nach Rückmeldung von Recht).
 - 27.11.: 2.18.0 Druck & Luftdruck (8 Versuche, Druck-Werkstatt, Theorie, Tests, Bildschirmfotos 140–143).

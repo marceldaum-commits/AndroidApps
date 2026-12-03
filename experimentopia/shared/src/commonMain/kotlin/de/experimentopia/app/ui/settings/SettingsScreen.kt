@@ -22,9 +22,10 @@ import de.experimentopia.app.ui.theme.E
 import de.experimentopia.core.model.AudioPrefs
 import de.experimentopia.core.model.Catalog
 import de.experimentopia.core.model.Island
+import de.experimentopia.core.model.Angebote
 import de.experimentopia.core.model.Pro
 
-val DEFAULT_PRIVACY get() = "Experimentopia speichert nur den Spielstand und das Forscherbuch auf diesem Gerät. Keine Anmeldung, keine Werbung, keine Kamera, kein Mikrofon. " + "Ins Internet geht die App nur, um nach Updates zu schauen (abschaltbar)."
+val DEFAULT_PRIVACY get() = "Dein Spielstand bleibt auf diesem Gerät. Keine fremde Werbung."
 
 @Composable
 fun SettingsScreen(
@@ -73,6 +74,7 @@ fun SettingsScreen(
                     GlowButton(onPro, color = E.Sun) { Text("Was ist im Forscher-Pass?") }
                 }
                 Text(Pro.purchaseNote, color = E.Muted, fontSize = 12.sp)
+                if (Pro.ENABLED) MehrDazu(Angebote.DATENSCHUTZ_URL, "mehr_forscherpass")
                 parents()
                 Panel(Modifier.fillMaxWidth()) {
                     Text("Fortschritt", style = MaterialTheme.typography.titleMedium, color = E.Mint)
@@ -82,6 +84,7 @@ fun SettingsScreen(
             Panel(Modifier.fillMaxWidth()) {
                 Text("Für Eltern & Lehrkräfte", style = MaterialTheme.typography.titleMedium, color = E.Mint)
                 Text(privacy, fontSize = 13.sp, color = E.Text)
+                MehrDazu(Angebote.DATENSCHUTZ_URL, "mehr_datenschutz")
                 Text("So lernt Ihr Kind: Erst vermuten (mit Selbsteinschätzung), dann ausprobieren, dann Blubb erklären (Lernen durch Lehren), dann eine Knobelfrage. " +
                     "Falsche Vermutungen kosten nichts – sie werden als Aha-Moment gefeiert.", fontSize = 13.sp, color = E.Text)
                 Text("${Catalog.all.size} Versuche auf ${Island.entries.size} Inseln (Klasse 3–10): Dichte und Auftrieb, Hebel, Rollen, schiefe Ebene, Newtonsche Gesetze, Stromkreise, Ohmsches Gesetz, Magnetismus, " +

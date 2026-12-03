@@ -40,6 +40,10 @@ object Angebote {
     const val SEITE = "https://www.mathenachhilfe-online.com"
     /** Probestunden-Seite (vom Leitstand am 18.11. bestätigt: „/probestunde/“) */
     const val PROBESTUNDE_PFAD = "probestunde"
+    /** Datenschutzerklärung (Seitenanfang; Abschnitts-Anker nach Vergabe durch den Website-Raum) und Abschnitt zum Eltern-Handy */
+    const val DATENSCHUTZ_URL = "$SEITE/datenschutz/"
+    const val DATENSCHUTZ_ELTERN_URL = "$SEITE/datenschutz/#10i"
+    const val MEHR_DAZU = "Mehr dazu →"
     const val PROBESTUNDE_TEXT = "Eine kostenlose Probestunde kann vor der Arbeit helfen."
 
     /** „← Alle Apps“: zurück zur App-Auswahl auf der Website (Test-Stufe: staging) */

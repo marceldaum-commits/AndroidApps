@@ -85,8 +85,8 @@ fun ParentArea(
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Column(Modifier.weight(1f)) {
                             Text("📊 Anonyme Nutzungszählung", color = E.Text, fontWeight = FontWeight.Bold)
-                            Text("Zählt nur, wie oft die App startet und welche Elternknöpfe genutzt werden – ohne Kennung, ohne Namen, ohne Thema, ohne Lernstand. " +
-                                "Der Server speichert nur Tagessummen. Hilft uns, Experimentopia zu verbessern.", color = E.Muted, fontSize = 12.sp)
+                            Text("Zählt anonym, wie die App genutzt wird.", color = E.Muted, fontSize = 12.sp)
+                            MehrDazu(Angebote.DATENSCHUTZ_URL, "mehr_zaehlung")
                         }
                         Switch(on, { counter.setEnabled(it) }, Modifier.testTag("zaehlung_schalter"))
                     }
