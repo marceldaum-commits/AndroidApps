@@ -259,7 +259,7 @@ class PlayFlowTest {
         var count = true; var hints = true
         show { CompositionLocalProvider(de.raumlicht.app.ui.settings.LocalOffers provides de.raumlicht.app.ui.settings.OffersChoice(count, { count = it }, hints, { hints = it })) {
             de.raumlicht.app.ui.settings.SettingsScreen(true, {}, true, {}, true, {}, true, {}, "2.18.22", de.raumlicht.app.ui.settings.UpdateState.Idle, {}) } }
-        rule.onNodeWithText("📊 Anonyme Nutzungszählung").performScrollTo().assertExists(); rule.onNodeWithText("ohne deinen Namen und ohne deine Antworten", substring = true).assertExists()
+        rule.onNodeWithText("📊 Anonyme Nutzungszählung").performScrollTo().assertExists(); rule.onNodeWithText("Wir zählen anonym, wie oft etwas benutzt wird", substring = true).assertExists()
         rule.onNodeWithText("💬 Hinweise auf unsere Nachhilfe zeigen").performScrollTo().assertExists()
         rule.onNodeWithTag("geschenk").performScrollTo().assertTextContains("Lern-Geschenk verschenken", substring = true)
         rule.onRoot().captureRoboImage("../screenshots/85_schalter_zaehlung.png")

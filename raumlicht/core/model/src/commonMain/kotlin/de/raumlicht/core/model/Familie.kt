@@ -19,8 +19,7 @@ object Familie {
     /** Rechte gehören der Familie, nicht dem einzelnen Kind – sie stehen nie im Lernstand eines Kindes */
     val RIGHTS = setOf("proCode", "kiCode")
 
-    const val INTRO = "Eine Familie, alle Lern-Apps: Der Lernstand liegt verschlüsselt im Familien-Speicher. Geht ein Gerät verloren, holt ihr ihn mit dem Familien-Link zurück – " +
-        "und Geschwister lernen auf demselben Tablet, jedes mit eigenem Stand."
+    const val INTRO = "Familien-Speicher: Lernstand verschlüsselt für die Familie. Du entscheidest."
     /** Einheitlicher Eltern-Hinweis aller Lern-Apps (FAMILIEN-SPEICHER.md v1.5) – Wortlaut nicht ändern */
     const val NOTE = "Eure Lernstände werden verschlüsselt auf unserem Server in Deutschland gespeichert. Der Schlüssel liegt auf euren Geräten. " +
         "Damit wir euch helfen können, falls ihr den Familien-Zugang verliert, hinterlegen wir zusätzlich eine verschlüsselte Notfall-Kopie. " +

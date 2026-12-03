@@ -57,7 +57,7 @@ class NachhilfeTest {
         for (d in listOf(986L, 990L, 997L)) assertNotNull("Tag $d", Nachhilfe.exam(plan, d, "", true, url))
         for (d in listOf(900L, 985L, 998L, 999L, 1000L, 1001L)) assertNull("Tag $d", Nachhilfe.exam(plan, d, "", true, url))
         val h = Nachhilfe.exam(plan, 990, "", true, url)!!
-        assertEquals(10, h.days); assertEquals("$url?src=raumlicht-klassenarbeit&thema=vektoren", h.link); assertEquals("In 10 Tagen ist deine Klausur. Eine kostenlose Probestunde kann vor der Arbeit helfen.", h.text)
+        assertEquals(10, h.days); assertEquals("$url?src=raumlicht-klassenarbeit&thema=vektoren", h.link); assertEquals("In 10 Tagen ist deine Klausur. Infos zur kostenlosen Probestunde →", h.text)
         for (bad in listOf("€", "Euro", "jetzt", "Lux", "!", "Crashkurs")) assertFalse(bad, h.text.contains(bad))
         assertNull(Nachhilfe.exam(plan, 990, Nachhilfe.hide("", h.key), true, url)); assertNotNull("eine andere Klausur zeigt ihn wieder", Nachhilfe.exam(Plan(1001, geo), 990, Nachhilfe.hide("", h.key), true, url))
         assertNull(Nachhilfe.exam(plan, 990, "", false, url)); assertNull(Nachhilfe.exam(null, 990, "", true, url))

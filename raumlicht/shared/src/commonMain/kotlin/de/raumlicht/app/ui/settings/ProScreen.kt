@@ -100,8 +100,8 @@ fun ProScreen(what: String?, active: Boolean, offered: Boolean, onCode: (String)
                 if (offered) {
                     val gate = LocalElternTor.current
                     NeonButton({ gate { count("pro_kasse", place, null); runCatching { uri.openUri(de.raumlicht.core.model.Zaehler.link(Pro.CHECKOUT_URL, place)) } } }, Modifier.fillMaxWidth().testTag("pro-kaufen"), color = Q.Yellow) { Text("Zum Shop: Raumlicht Pro · ${Pro.PRICE}", fontWeight = FontWeight.Bold) }
-                    Text("Einmalig ${Pro.PRICE} (inkl. MwSt.), kein Abo, kein Ablauf. Gekauft wird im Shop auf mathenachhilfe-online.com. Wer unter 18 ist, kauft nicht selbst – das machen die Eltern. " +
-                        "Danach kommt eine E-Mail mit Link und Code. Raumlicht Pro gilt in der Web-App.", Modifier.testTag("pro-status"), color = Q.Muted, fontSize = 13.sp)
+                    Text(Pro.BUY_NOTE, Modifier.testTag("pro-status"), color = Q.Muted, fontSize = 13.sp)
+                    MehrDazu(de.raumlicht.core.model.Hinweis.KAUF_URL, "pro")
                 } else Text("Raumlicht Pro ist noch nicht erhältlich.", Modifier.testTag("pro-status"), color = Q.Muted, fontSize = 13.sp)
                 Column(Modifier.fillMaxWidth().background(Q.Deep, RoundedCornerShape(18.dp)).border(1.dp, Q.Cyan.copy(alpha = 0.6f), RoundedCornerShape(18.dp)).padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     Text("Du hast schon einen Code?", color = Q.Cyan, fontWeight = FontWeight.Black, fontSize = 15.sp)

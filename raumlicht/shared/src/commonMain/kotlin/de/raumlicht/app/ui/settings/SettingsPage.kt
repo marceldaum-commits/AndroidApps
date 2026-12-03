@@ -103,7 +103,7 @@ fun SettingsPage(
                 ElevatedCard(Modifier.fillMaxWidth().testTag("angebote")) {
                     Column(Modifier.padding(16.dp)) {
                         Text("Mithelfen & Angebote", style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.primary)
-                        Toggle("📊 " + de.raumlicht.core.model.Zaehler.SWITCH, de.raumlicht.core.model.Zaehler.SWITCH_NOTE, o.count, o.setCount)
+                        ToggleMore("📊 " + de.raumlicht.core.model.Zaehler.SWITCH, de.raumlicht.core.model.Zaehler.SWITCH_NOTE, o.count, de.raumlicht.core.model.Hinweis.DSE_URL, "zaehlung", o.setCount)
                         Toggle("💬 " + de.raumlicht.core.model.Nachhilfe.SWITCH, de.raumlicht.core.model.Nachhilfe.SWITCH_NOTE, o.hints, o.setHints)
                         TextButton({ count("geschenk_klick", "einstellungen", null); runCatching { uri.openUri(de.raumlicht.core.model.Zaehler.link(de.raumlicht.core.model.Nachhilfe.GIFT_URL, "geschenk")) } },
                             Modifier.testTag("geschenk")) { Text("🎁 Lern-Geschenk verschenken") }
@@ -169,11 +169,15 @@ fun SettingsPage(
 }
 
 @Composable
-private fun Toggle(title: String, sub: String, on: Boolean, onChange: (Boolean) -> Unit) {
+private fun Toggle(title: String, sub: String, on: Boolean, onChange: (Boolean) -> Unit) = ToggleMore(title, sub, on, null, "", onChange)
+
+@Composable
+private fun ToggleMore(title: String, sub: String, on: Boolean, more: String?, moreTag: String, onChange: (Boolean) -> Unit) {
     Row(Modifier.fillMaxWidth().padding(vertical = 6.dp), verticalAlignment = Alignment.CenterVertically) {
         Column(Modifier.weight(1f)) {
             Text(title, style = MaterialTheme.typography.bodyLarge)
             Text(sub, style = MaterialTheme.typography.bodySmall, color = Q.Muted)
+            if (more != null) MehrDazu(more, moreTag)
         }
         Switch(on, onChange)
     }

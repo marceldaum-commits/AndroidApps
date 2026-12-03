@@ -88,9 +88,10 @@ fun ElternScreen(pairing: Eltern.Pairing?, page: String, status: String?, onPair
                 Modifier.testTag("eltern-text"), style = MaterialTheme.typography.bodyLarge, color = Q.Text)
             Column(Modifier.fillMaxWidth().background(Q.Deep, RoundedCornerShape(18.dp)).border(1.dp, Q.Cyan.copy(alpha = 0.6f), RoundedCornerShape(18.dp)).padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 Text("Was deine Eltern sehen", color = Q.Cyan, fontWeight = FontWeight.Black, fontSize = 15.sp)
-                Text(Eltern.CONTENT, Modifier.testTag("eltern-inhalt"), color = Q.Text, fontSize = 13.sp, lineHeight = 18.sp)
-                Text("🔒 " + Eltern.NOTE, Modifier.testTag("eltern-hinweis"), color = Q.Muted, fontSize = 12.sp, lineHeight = 16.sp)
-                if (backup != null) Text("💾 " + Eltern.BACKUP_NOTE, Modifier.testTag("eltern-sicherung-hinweis"), color = Q.Muted, fontSize = 12.sp, lineHeight = 16.sp)
+                Text(Eltern.CONTENT_SHORT, Modifier.testTag("eltern-inhalt"), color = Q.Text, fontSize = 13.sp, lineHeight = 18.sp)
+                Text("🔒 " + Eltern.NOTE_SHORT, Modifier.testTag("eltern-hinweis"), color = Q.Muted, fontSize = 12.sp, lineHeight = 16.sp)
+                if (backup != null) Text("💾 " + Eltern.BACKUP_SHORT, Modifier.testTag("eltern-sicherung-hinweis"), color = Q.Muted, fontSize = 12.sp, lineHeight = 16.sp)
+                MehrDazu(de.raumlicht.core.model.Hinweis.ELTERN_URL, "eltern")
             }
             if (pairing == null) {
                 OutlinedTextField(name, { name = it.take(Eltern.MAX_NAME) }, Modifier.fillMaxWidth().testTag("eltern-name"), label = { Text("Spitzname (freiwillig)") }, singleLine = true,

@@ -38,6 +38,10 @@ object Ki {
     const val APP_ORIGIN = "https://lernen.mathenachhilfe-online.com"
     /** Steht klein unter jeder KI-Antwort (KI-Verordnung Art. 50) – Wortlaut für alle Lern-Apps gleich */
     const val LABEL = "Antwort einer KI – sie kann Fehler enthalten."
+    /** Kauftext des KI-Abi-Passes (Recht V91h: Laufzeit steht beim Preis) */
+    const val BUY_NOTE = "Einmalig $PRICE inkl. MwSt., gilt bis 31. Juli deines Abi-Jahres, kein Abo. Kauf im Shop, bei unter 18 durch die Eltern."
+    /** Kurzhinweis zum Datenschutz (Recht V91h); die volle Fassung steht in der Datenschutzerklärung */
+    const val PRIVACY_SHORT = "Antworten kommen von einer KI. Deine Frage geht an unseren Server und unseren KI-Anbieter."
     const val PRIVACY = "KI-Tutor (nur wenn du ihn benutzt): Die Aufgabe, deine Eingabe und deine Frage gehen an unseren Server trainer.mathenachhilfe-online.com; " +
         "er lässt sie von einer KI (Anthropic) beantworten. Mitgesendet werden dein KI-Code, falls du einen hast, und eine zufällige Geräte-Kennung zum Zählen der Proben – keine Namen, keine Lernstände."
 

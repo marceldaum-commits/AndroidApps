@@ -81,9 +81,8 @@ fun KiScreen(lastDay: Long?, today: Long, onCode: (String) -> Boolean, onBack: (
                 if (checkout.isNotEmpty()) {
                     val gate = LocalElternTor.current
                     NeonButton({ gate { runCatching { uri.openUri(de.raumlicht.core.model.Zaehler.link(checkout, "einstellungen")) } } }, Modifier.fillMaxWidth().testTag("ki-kaufen"), color = Q.Yellow) { Text("Zum Shop: KI-Abi-Pass · ${Ki.PRICE}", fontWeight = FontWeight.Bold) }
-                    Text("Einmalig ${Ki.PRICE} (inkl. MwSt.), kein Abo – der Pass endet von selbst am 31. Juli deines Abi-Jahres (2027, 2028 oder 2029, wählst du im Shop). " +
-                        "Gekauft wird im Shop auf mathenachhilfe-online.com. Wer unter 18 ist, kauft nicht selbst – das machen die Eltern. Danach kommt eine E-Mail mit Link und Code. " +
-                        "Raumlicht Pro brauchst du dafür nicht. Der Pass gilt in der Web-App.", Modifier.testTag("ki-status"), color = Q.Muted, fontSize = 13.sp)
+                    Text(Ki.BUY_NOTE, Modifier.testTag("ki-status"), color = Q.Muted, fontSize = 13.sp)
+                    MehrDazu(de.raumlicht.core.model.Hinweis.KAUF_URL, "ki-kauf")
                 } else Text("Den KI-Abi-Pass gibt es bald im Shop. Bis dahin kannst du den KI-Tutor mit den Proben ausprobieren. Der Pass gilt in der Web-App.", Modifier.testTag("ki-status"), color = Q.Muted, fontSize = 13.sp)
                 Column(Modifier.fillMaxWidth().background(Q.Deep, RoundedCornerShape(18.dp)).border(1.dp, Q.Cyan.copy(alpha = 0.6f), RoundedCornerShape(18.dp)).padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     Text("Du hast schon einen Code?", color = Q.Cyan, fontWeight = FontWeight.Black, fontSize = 15.sp)
@@ -94,7 +93,8 @@ fun KiScreen(lastDay: Long?, today: Long, onCode: (String) -> Boolean, onBack: (
                     }, Modifier.fillMaxWidth().testTag("ki-freischalten"), color = Q.Cyan, enabled = input.isNotBlank()) { Text("Freischalten", fontWeight = FontWeight.Bold) }
                 }
             }
-            Text("🔒 " + Ki.PRIVACY, Modifier.testTag("ki-datenschutz"), color = Q.Muted, fontSize = 12.sp, lineHeight = 16.sp)
+            Text("🔒 " + Ki.PRIVACY_SHORT, Modifier.testTag("ki-datenschutz"), color = Q.Muted, fontSize = 12.sp, lineHeight = 16.sp)
+            MehrDazu(de.raumlicht.core.model.Hinweis.DSE_URL, "ki-daten")
             NeonButton(onBack, Modifier.fillMaxWidth().testTag("ki-zurueck"), color = if (active) Q.Green else Q.Cyan) { Text(if (active) "Los geht’s" else "Zurück", fontWeight = FontWeight.Bold) }
         }
     }

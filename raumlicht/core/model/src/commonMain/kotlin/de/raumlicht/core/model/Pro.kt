@@ -59,6 +59,8 @@ object Pro {
             else -> areas[p[0]] ?: "Dieser Bereich"
         } }
     /** Was Raumlicht Pro bringt (für die Hinweis-Seite) */
+    /** Kauftext unter dem Kaufknopf (Recht V91h: Preis bleibt sichtbar; der Rest steht unter „Mehr dazu“) */
+    const val BUY_NOTE = "Einmalig $PRICE inkl. MwSt., kein Abo. Kauf im Shop, bei unter 18 durch die Eltern."
     val benefits = listOf("📚 alle ${Levels.all.size} Aufgaben in ${Levels.chapters.size} Kapiteln", "🎓 alle ${Exams.all.size} Prüfungsaufgaben im Abi-Stil, auch auf Zeit",
         "🔥 Üben in den Stufen „Abi“ und „Profi“", "🏗️ Baumeister, Geisterfahrt, Ringflug und Binomial-Labor", "📅 Klausur-Planer, Fehler-Tagebuch und Lernstand")
     /** Was auch ohne Pro bleibt */

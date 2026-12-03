@@ -17,7 +17,7 @@ object Zaehler {
     val TOPICS = setOf("vektoren", "analysis", "stochastik")
     const val SWITCH = "Anonyme Nutzungszählung"
     /** Wortlaut von „Recht“ (V26) */
-    const val SWITCH_NOTE = "Wir zählen anonym, wie oft etwas in Raumlicht benutzt wird – ohne deinen Namen und ohne deine Antworten. Du oder deine Eltern können das Zählen hier ausschalten."
+    const val SWITCH_NOTE = "Wir zählen anonym, wie oft etwas benutzt wird. Hier ausschaltbar."
 
     /** Der Zählaufruf als Text – oder null, wenn etwas nicht auf den Listen steht (dann wird nichts gesendet) */
     fun body(event: String, place: String?, topic: String?, version: String): String? {
@@ -45,7 +45,7 @@ object Nachhilfe {
     const val APPS_LABEL = "← Alle Apps"
     const val FOOTER = "Ein Angebot von Nachhilfe – online"
     const val SWITCH = "Hinweise auf unsere Nachhilfe zeigen"
-    const val SWITCH_NOTE = "Im Lernstand, wenn ein Gebiet noch hakt: ein kurzer Hinweis auf eine kostenlose Probestunde. Nie in den Aufgaben."
+    const val SWITCH_NOTE = "Hinweis auf eine kostenlose Probestunde im Lernstand. Ausschaltbar."
     const val PAUSE_DAYS = 14
     /** So viele gespielte Aufgaben braucht ein Gebiet, bevor es als „hakt“ gelten kann */
     const val MIN_PLAYED = 6
@@ -79,7 +79,7 @@ object Nachhilfe {
     }
     /** Hinweis im Klausur-Planer: 3 bis 14 Tage vor dem eingetragenen Termin, je Klausur einmal ausblendbar. Seit 2.18.30 führt er zur kostenlosen Probestunde (der Crashkurs ist nur für Kunden). */
     class ExamHint(val days: Int, val topic: String?, val key: String, base: String) {
-        val text get() = "In $days Tagen ist deine Klausur. Eine kostenlose Probestunde kann vor der Arbeit helfen."
+        val text get() = "In $days Tagen ist deine Klausur. Infos zur kostenlosen Probestunde →"
         val link = Zaehler.link(base, "klassenarbeit", topic)
     }
     fun exam(plan: Plan?, today: Long, state: String, enabled: Boolean, url: String = TRIAL_URL): ExamHint? {

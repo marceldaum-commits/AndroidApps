@@ -151,7 +151,7 @@ class AppRootTest {
         rule.onNodeWithTag("ki-dazubuchen").assertDoesNotExist(); rule.onNodeWithText("KI-Abi-Pass", substring = true).assertDoesNotExist()
         // die KI-Seite bleibt über die Einstellungen erreichbar
         org.robolectric.shadows.ShadowSystemClock.advanceBy(java.time.Duration.ofMillis(1000)); nav.go(Routes.KI); settle(); assertEquals(Routes.KI, nav.top)
-        rule.onNodeWithTag("ki-kaufen").assertTextContains("Zum Shop: KI-Abi-Pass · 14,99 €", substring = true); rule.onNodeWithTag("ki-status").assertTextContains("kein Abo", substring = true).assertTextContains("gilt in der Web-App", substring = true); rule.onNodeWithTag("ki-datenschutz").assertExists()
+        rule.onNodeWithTag("ki-kaufen").assertTextContains("Zum Shop: KI-Abi-Pass · 14,99 €", substring = true); rule.onNodeWithTag("ki-status").assertTextContains("kein Abo", substring = true).assertTextContains("gilt bis 31. Juli deines Abi-Jahres", substring = true); rule.onNodeWithTag("ki-datenschutz").assertExists()
         // abgelaufener Pass, falscher Code, gültiger Pass (mitten aus der E-Mail)
         rule.onNodeWithTag("ki-code").performScrollTo().performTextInput(KI_ALT); rule.onNodeWithTag("ki-freischalten").performScrollTo().performClick(); settle()
         rule.onNodeWithTag("ki-aktiv").assertTextContains("abgelaufen am 31.07.2026", substring = true)
@@ -317,7 +317,7 @@ class AppRootTest {
         fun tippe(ziffern: String) { ziffern.forEach { rule.onNodeWithTag("eltern-tor-taste-$it").performClick() }; rule.onNodeWithTag("eltern-tor-taste-OK").performClick(); settle() }
         start(pro = true); nav.go(Routes.PRO); settle()
         // Preis und sachliche Info bleiben sichtbar, der Weg zum Shop führt übers Tor
-        rule.onNodeWithTag("pro-kaufen").performScrollTo().assertTextContains("7,99 €", substring = true); rule.onNodeWithTag("pro-status").assertTextContains("Wer unter 18 ist, kauft nicht selbst", substring = true)
+        rule.onNodeWithTag("pro-kaufen").performScrollTo().assertTextContains("7,99 €", substring = true); rule.onNodeWithTag("pro-status").assertTextContains("bei unter 18 durch die Eltern", substring = true); rule.onNodeWithTag("mehr-dazu-pro").assertExists()
         rule.onNodeWithTag("eltern-tor").assertDoesNotExist(); rule.onNodeWithTag("pro-kaufen").performClick(); settle()
         rule.onNodeWithTag("eltern-tor").assertExists(); rule.onNodeWithTag("eltern-tor-hinweis").assertTextContains("Wer unter 18 ist, kauft nicht selbst", substring = true)
         val erste = aufgabe(); assertTrue(erste, Regex("Wie viel ist (dreizehn|vierzehn|fünfzehn|sechzehn|siebzehn|achtzehn|neunzehn) mal (sechs|sieben|acht|neun)\\?").matches(erste)); assertFalse("keine Ziffern in der Aufgabe", erste.any { it.isDigit() })
