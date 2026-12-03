@@ -11,7 +11,7 @@ import kotlin.io.encoding.Base64
 
 /**
  * „Eltern-Handy koppeln“: Eltern sehen auf dem eigenen Handy Fortschritt und Problemstellen ihres Kindes –
- * ohne Konto, Ende-zu-Ende verschlüsselt (AES-GCM-256). Der Schlüssel steht nur im Link nach dem „#“ und geht nie an einen Server.
+ * ohne Konto, verschlüsselt (AES-GCM-256). Der Schlüssel steht nur im Link nach dem „#“ und geht nie an einen Server.
  *
  * Gekoppelt wird nur hinter dem Eltern-Tor. Ohne Kopplung wird nichts gesendet. „Kopplung aufheben“ löscht den Bericht auf dem Server.
  * Der Bericht enthält keine Personendaten außer dem (optionalen) Spitznamen, den Eltern selbst eintragen.

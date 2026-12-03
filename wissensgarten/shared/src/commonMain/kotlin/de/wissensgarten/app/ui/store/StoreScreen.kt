@@ -237,8 +237,7 @@ private fun PlusTab(plusPacks: List<Pack>, onOpenPacks: () -> Unit) {
                         }
                     }
                 }
-                Text("Bald gibt es hier zusätzliche Wissenspakete – für Prüfungen, Abitur und noch mehr Fächer. " +
-                    "Bis dahin sind alle Plus-Pakete gratis. Probier sie aus! 🎁",
+                Text("Bald: mehr Wissenspakete. Bis dahin sind alle Plus-Pakete gratis. 🎁",
                     style = MaterialTheme.typography.bodyMedium, color = Color(0xFF4E3B00))
                 Text("Alle Grundpakete bleiben kostenlos – versprochen.", style = MaterialTheme.typography.bodySmall, color = Color(0xFF4E3B00))
             }
@@ -270,11 +269,11 @@ private fun PlusTab(plusPacks: List<Pack>, onOpenPacks: () -> Unit) {
         onDismissRequest = { parentInfo = false },
         title = { Text("Wissensgarten Plus – für Eltern") },
         text = {
-            Text("• Plus ist ein freiwilliger Zusatz mit weiteren Wissenspaketen, vor allem für die Oberstufe und Experten.\n" +
-                "• Alle Grundpakete bleiben kostenlos.\n" +
-                "• Kaufen geht nur im Elternbereich hinter der Eltern-Aufgabe, über den Shop auf mathenachhilfe-online.com. Der Freischalt-Code kommt per E-Mail.\n" +
-                "• Keine Werbung, keine Lockangebote, kein Kaufdruck auf Kinder. Brummi bettelt nie.\n" +
-                "• Ein Kauf gilt für die ganze Familie auf allen Geräten in der Web-App – kein Konto nötig.")
+            androidx.compose.foundation.layout.Column(verticalArrangement = androidx.compose.foundation.layout.Arrangement.spacedBy(8.dp)) {
+                Text("Plus ist freiwillig. Kaufen nur im Elternbereich, über unseren Shop.")
+                Text("Alle Grundpakete bleiben kostenlos – ohne fremde Werbung, ohne Kaufdruck auf Kinder.")
+                de.wissensgarten.app.ui.common.HinweisZeile("", de.wissensgarten.app.ui.common.MehrDazuZiel.GUT_ZU_WISSEN)
+            }
         },
         confirmButton = { TextButton(onClick = { parentInfo = false }) { Text("Verstanden") } },
     )

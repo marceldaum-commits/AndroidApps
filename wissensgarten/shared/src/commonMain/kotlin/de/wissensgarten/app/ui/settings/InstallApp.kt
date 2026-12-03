@@ -69,8 +69,7 @@ fun InstallAppCardContent(
         infiniteRepeatable(tween(1100, easing = FastOutSlowInEasing), RepeatMode.Reverse), label = "hop")
     val title = "Hol den Garten auf den Startbildschirm!"
     val text = if (compact) "Dann startet er wie eine echte App – auch ohne Internet. 🐝"
-    else "Brummi summt: „Mit eigenem Symbol findest du mich sofort!“ Der Garten startet dann wie eine echte App, " +
-        "im ganzen Bildschirm und auch ohne Internet. Dein Fortschritt bleibt, wo er ist."
+    else "Mit eigenem Symbol findest du mich sofort! Startet wie eine echte App – auch ohne Internet. 🐝"
     val label = if (offer.mode == InstallMode.IOS_GUIDE) "So geht's" else "App installieren"
     Card(modifier.fillMaxWidth(), colors = CardDefaults.cardColors(containerColor = Sky), shape = RoundedCornerShape(20.dp)) {
         Box {

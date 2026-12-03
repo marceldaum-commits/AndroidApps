@@ -3,6 +3,13 @@
 Kurz und verständlich für Eltern und Kinder. Der Abschnitt der aktuellen Version erscheint automatisch
 im GitHub-Release und in der App unter „App-Update“.
 
+## 2.4.1 – Weniger Text, mehr Garten (03.12.2026)
+- **Kürzere Hinweise:** Die langen Erklärtexte in den Einstellungen, im Laden und auf der Plus-Seite sind jetzt kurze Zeilen. Wer mehr wissen möchte, tippt auf „Mehr dazu →“ und liest den ganzen Text auf unserer Webseite.
+- **Plus-Seite:** Preise, Laufzeit und Kaufknöpfe bleiben genau wie vorher sichtbar. Der 7-Tage-Test endet von allein und kostet nichts.
+- **Eltern-Handy koppeln:** Kürzere Erklärung. Der Wissensgarten benutzt das Wort „Ende-zu-Ende“ nicht mehr.
+- **Eltern-Aufgabe:** Bei einer falschen Antwort steht jetzt „Leider falsch – hier ist eine neue Aufgabe.“
+- **Ehrlicher formuliert:** „keine fremde Werbung“ statt „keine Werbung“.
+
 ## 2.4.0 – Eigene Stimme, aufgeräumte Knöpfe, neuer Start (24.11.2026)
 - **Neuer Start:** Beim Öffnen steht kurz ein schwarzer Bildschirm mit dem atmenden Logo. Ist der Garten bereit, zieht es sich zusammen und zoomt weg. Wer am Gerät „Bewegung reduzieren“ eingestellt hat, sieht nur eine kurze Überblendung.
 - **Schönerer Vorlese-Knopf:** Statt des großen, wackelnden Knopfs gibt es einen kleinen runden Lautsprecher 🔊. Steht Vorlesen in den Einstellungen auf „Nie“, ist der Knopf ganz weg.
