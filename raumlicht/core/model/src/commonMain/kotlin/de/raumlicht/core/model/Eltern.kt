@@ -28,6 +28,10 @@ object Eltern {
     const val MAX_NAME = 20
     const val NOTE = "Du entscheidest, ob deine Eltern mitlesen. Der Bericht wird auf deinem Gerät verschlüsselt; unser Server kann ihn nicht lesen. " +
         "Lesen kann ihn, wer den Link oder QR-Code hat – gib ihn nur an deine Eltern. „Kopplung aufheben“ löscht alles wieder – löst du als Jugendliche oder Jugendlicher ab 16 selbst, bleibt für deine Eltern nur der Hinweis „vom Kind gelöst“ (ohne Lerndaten) 14 Tage sichtbar. Ohne neuen Bericht löscht der Server ihn nach 90 Tagen."
+    /** Kurzfassungen (Recht V91h); die volle Fassung steht auf der Seite für Eltern und in der Datenschutzerklärung */
+    const val NOTE_SHORT = "Du entscheidest, ob deine Eltern mitlesen. Der Bericht ist verschlüsselt."
+    const val CONTENT_SHORT = "Im Bericht stehen zum Beispiel Lernzeit, Fortschritt und dein Klausurtermin."
+    const val BACKUP_SHORT = "Gekoppelt: Dein Lernstand wird zusätzlich verschlüsselt gesichert."
     const val CONTENT = "Im Bericht stehen: Lernzeit und aktive Tage der letzten zwei Wochen, wie viele Aufgaben du gelöst hast und wie viele davon beim ersten Versuch, " +
         "dein Fortschritt je Gebiet, was gut sitzt und was noch hakt, die Summen der letzten Monate – und dein Klausurtermin, falls du einen eingetragen hast. Sonst nichts."
 

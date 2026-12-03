@@ -2,6 +2,12 @@
 
 Jede Version steht hier mit ihrem Datum.
 
+## 2.18.46 – Kürzere Hinweise, dafür „Mehr dazu →“ (03.12.2026)
+- **Weniger Text, derselbe Schutz:** Lange Hinweise in der App sind jetzt kurze Zeilen mit „Mehr dazu →“. Wer mehr wissen will, tippt darauf und liest den Rest auf der Website (Gut zu wissen, Datenschutz, Seite für Eltern).
+- **Geändert:** das Eltern-Tor („Nur für Erwachsene: Wer unter 18 ist, kauft nicht selbst.“), die Kauftexte bei Raumlicht Pro und beim KI-Abi-Pass (Preis und Laufzeit stehen weiter direkt dabei), der KI-Tutor-Hinweis (jetzt mit „und unseren KI-Anbieter“), die Hinweise beim Eltern-Handy-Koppeln, bei der Sicherung, bei der Zählung und bei den Nachhilfe-Hinweisen, der Klausur-Hinweis („Infos zur kostenlosen Probestunde →“) und die Einleitung des Familien-Speichers (nur Teststufe).
+- **Bleibt immer sichtbar:** Preis, Kaufknopf, Eltern-Sperre und der Hinweis „Antwort einer KI – sie kann Fehler enthalten.“ unter jeder KI-Antwort.
+- Vorher/nachher-Bildschirmfotos: `screenshots/104_hinweis_diaet_vorher_nachher.png`.
+
 ## 2.18.45 – Körper im Raum & zwei weitere Abi-Prüfungen (01.12.2026)
 - **Neues Kapitel 19 „Körper im Raum“:** Quader, Prisma, Pyramide, Tetraeder und Spat. 8 Aufgaben: die fehlende Ecke finden, Raumdiagonale, Volumen von Prisma, Tetraeder und Spat, Oberfläche, Fläche einer Seitenfläche, Schwerpunkt und ein Abi-Check. Dazu eine neue Theorie-Karte mit Formelkasten. Die ersten 2 Aufgaben sind frei, der Rest gehört zu Raumlicht Pro (wie bei den anderen Kapiteln).
 - **Zwei neue Abi-Prüfungen** mit je vier Teilen und 12 Punkten: **Tetraeder-Zelt** (Eingang, Volumen, Seitenfläche, Kantenlänge) und **Lagerhalle** (Dachebene, Neigung, Volumen, Firstmitte). Damit gibt es jetzt 13 Prüfungsaufgaben; die erste ist frei.

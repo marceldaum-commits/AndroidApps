@@ -2,6 +2,12 @@
 
 Neueste oben.
 
+## 03.12.2026 – 2.18.46: Hinweis-Diät (Recht V91a/V91h, Freigabe über die AppZentrale)
+
+- Umgesetzt nach der freigegebenen Liste (11 Stellen) mit den Änderungen aus V91h: Kauftext KI-Abi-Pass mit Laufzeit beim Preis, KI-Hinweis „… unseren Server und unseren KI-Anbieter“, Berichtsinhalt „zum Beispiel“ statt „nur“, Klausur-Hinweis „In N Tagen ist deine Klausur. Infos zur kostenlosen Probestunde →“. „Mehr dazu →“ (`MehrDazu`, Texte in `Hinweis`/`Pro.BUY_NOTE`/`Ki.BUY_NOTE`/`Eltern.*_SHORT`) führt bis zum Bestehen der Anker auf `/gut-zu-wissen/`, die Datenschutzerklärung bzw. die Seite für Eltern (Seitenanfang).
+- Preis, Kaufknopf, Eltern-Sperre, KI-Kennzeichnung unverändert sichtbar. Bildschirmfotos vorher/nachher: `screenshots/104_hinweis_diaet_vorher_nachher.png`.
+- Tests: Logik, Oberfläche, Lint, Web-Build, Browser-Prüfungen grün (Texte in Tests angepasst, „Mehr dazu“ geprüft). **Rechtsbezug: ja (V91a/V91h)** – Wortlaute von Recht freigegeben.
+
 ## 01.12.2026 – 2.18.45: Inhalt – Kapitel „Körper im Raum“ und zwei neue Abi-Prüfungen (2.18.44 vom 28.11.: Zählung am eigenen Host)
 
 - **Neues Kapitel** (angezeigt 19, intern 29, `TourTwelve.kt`): 8 Aufgaben (fehlende Ecke des Quaders, Raumdiagonale, Prisma, Tetraeder, Oberfläche, Seitenfläche der Pyramide, Schwerpunkt, Abi-Check Spat) mit neuer Theorie-Karte `koerper` samt Formelkasten. Ab Kapitel 7 sind die ersten 2 Aufgaben frei. Kachel „Körper im Raum“ aus „Kommt bald“ entfernt, neu: „Körper schneiden“.

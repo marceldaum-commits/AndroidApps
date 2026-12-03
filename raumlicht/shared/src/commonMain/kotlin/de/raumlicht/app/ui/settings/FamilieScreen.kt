@@ -66,6 +66,7 @@ fun FamilieScreen(state: Familie.State?, base: String, test: Boolean, status: St
         Bar("Familie", onBack)
         Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).padding(horizontal = 16.dp, vertical = 8.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
             Text(Familie.INTRO, Modifier.testTag("familie-text"), style = MaterialTheme.typography.bodyLarge, color = Q.Text)
+            MehrDazu(Familie.PRIVACY_URL, "familie")
             Card(Q.Cyan) {
                 Text("🔒 " + Familie.NOTE, Modifier.testTag("familie-hinweis"), color = Q.Text, fontSize = 13.sp, lineHeight = 18.sp)
                 Text(Familie.PRIVACY_LINK + " ›", Modifier.testTag("familie-datenschutz").clickable { try { uri.openUri(Familie.PRIVACY_URL) } catch (e: Exception) { } }.padding(vertical = 6.dp), color = Q.Cyan, fontWeight = FontWeight.Bold, fontSize = 13.sp)
