@@ -4,6 +4,7 @@ package de.experimentopia.core.model
 enum class Lab(val title: String, val emoji: String, val island: Island, val blurb: String) {
     DRUCK("Druck-Werkstatt", "🤿", Island.KRAFT, "Nagelbrett, Tiefsee, Hebebühne und Halbkugeln: Druck = Kraft ÷ Fläche."),
     ATOM("Atom-Werkstatt", "⚛️", Island.CHEMIE, "Atome bauen: Protonen, Neutronen, Elektronen – und das Element im Periodensystem finden."),
+    RADIO("Strahlungs-Labor", "☢️", Island.STROM, "Zerfall, Abschirmung und Abstand: Wie lange und wie weit strahlt es?"),
     SCHWIMMEN("Wasserbecken", "🛁", Island.WASSER, "Schwimmt es oder sinkt es? Auch mit eigener Masse und eigenem Volumen."),
     DICHTETURM("Dichteturm", "🌈", Island.WASSER, "Flüssigkeiten schichten sich nach ihrer Dichte."),
     WIPPE("Wippe", "⚖️", Island.KRAFT, "Hebelgesetz: Masse mal Abstand."),
@@ -124,6 +125,7 @@ object FreeLab {
         Lab.ACHTERBAHN -> CoasterSetup(CoasterMode.SPEED, 20.0, adjustMass = true, adjustFriction = true)
         Lab.DRUCK -> PressureSetup(PressureMode.DIVE, targetBar = null)
         Lab.ATOM -> AtomSetup(AtomMode.BUILD, p = 6, n = 6, e = 6)
+        Lab.RADIO -> RadioSetup(RadioMode.DECAY)
         Lab.SPULE -> CoilSetup(200, 3.0, false, adjustWindings = true, adjustVolts = true, adjustCore = true)
         Lab.MOTOR -> MotorSetup(MotorMode.FORCE)
         Lab.DYNAMO -> DynamoSetup(DynamoMode.MAGNET, 500, adjustWindings = true)

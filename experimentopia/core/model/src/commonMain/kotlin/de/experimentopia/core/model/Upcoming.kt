@@ -11,7 +11,6 @@ object Coming {
         Upcoming(Subject.PHYSIK, "Wärme wandert", "🏠", 5..9, "Haus dämmen, Tee warm halten, Treibhauseffekt."),
         Upcoming(Subject.PHYSIK, "Ladung & Elektrostatik", "🎈", 7..8, "Luftballon-Haare und fliegende Papierschnipsel."),
         Upcoming(Subject.PHYSIK, "Echo & Lautstärke", "🦇", 5..7, "Wie die Fledermaus mit Schall sieht."),
-        Upcoming(Subject.PHYSIK, "Radioaktivität", "☢️", 9..10, "Geigerzähler, Abschirmung und Halbwertszeit."),
         Upcoming(Subject.PHYSIK, "Weltall & Jahreszeiten", "🌍", 5..10, "Erdachse kippen, Mondphasen und Finsternisse."),
         Upcoming(Subject.CHEMIE, "Salze & Ionen", "🧂", 8..10, "Kristallgitter bauen, Salzwasser leitet Strom."),
         Upcoming(Subject.CHEMIE, "Feuerwehr-Labor", "🧯", 6..8, "Brenndreieck: Nimm eine Ecke weg, und das Feuer geht aus."),

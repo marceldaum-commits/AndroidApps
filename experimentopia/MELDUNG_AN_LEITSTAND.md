@@ -799,3 +799,8 @@ Freischalt-Link `?pro=<Code>`, Vorbild `kurvenflug/pro/`. Sperren erst, wenn ihr
 - Neues Thema „Atombau & Periodensystem“ (Chemie-Vulkan, Kl. 8–10): 8 Versuche (a1–a8), Atom-Werkstatt, Theorie-Karte; alle Antworten aus `Atom.kt` berechnet, in `AtomTest` nachgerechnet. 248 Versuche in 24 Fachbereichen, 45 Geräte. Direkt-Link `#thema=atom`.
 - Gratis-Umfang: 84 von 248 Versuchen (vorher 82 von 240). Keine neuen Daten, keine neuen Netzaufrufe, keine KI.
 - Rechtsbezug: nein. Rückweg: 2.18.0 (f57c1e80).
+
+## 2.20.0 vom 03.12.2026 – Radioaktivität (nur Test)
+- Neues Thema „Radioaktivität“ (Blitzinsel, Kl. 9–10): 8 Versuche (r1–r8), Strahlungs-Labor, Theorie-Karte; alle Antworten aus `Radio.kt` berechnet, in `RadioTest` nachgerechnet (Abschirm-Halbwertsdicken sind vereinfachte Modellwerte, so gekennzeichnet). 256 Versuche in 25 Fachbereichen, 46 Geräte. Direkt-Link `#thema=radioaktivitaet`.
+- Gratis-Umfang: 86 von 256 Versuchen (vorher 84 von 248). Keine neuen Daten, keine neuen Netzaufrufe, keine KI.
+- Rechtsbezug: nein. Rückweg: 2.19.0 (3e6a12d7).

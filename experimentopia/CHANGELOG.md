@@ -1,5 +1,12 @@
 # Changelog – Experimentopia
 
+## 2.20.0 – Radioaktivität (03.12.2026)
+
+- ☢️ Neues Thema „Radioaktivität“ auf der Blitzinsel (Klasse 9–10): 8 Versuche. Was ist eine Halbwertszeit? Wie lange strahlt Jod-131 im Krankenhaus, wie lange Technetium? Wie bestimmt man mit Kohlenstoff-14 das Alter eines Knochens? Wie dick muss Blei oder Beton sein? Und warum schützt Abstand?
+- 🛠️ Neues Gerät „Strahlungs-Labor“ mit drei Spielarten (Zerfall, Abschirmung, Abstand). Im Freien Labor mit eigenen Werten und Wechsel der Spielart.
+- 📖 Neue Theorie-Karte mit Formeln, Einheiten und durchgerechneten Beispielen. Alle Antworten werden aus den Formeln berechnet und in Tests nachgerechnet. Die Abschirm-Werte sind vereinfachte Modellwerte.
+- 256 Versuche in 25 Fachbereichen, 46 Geräte im Freien Labor.
+
 ## 2.19.0 – Atombau & Periodensystem (01.12.2026)
 
 - ⚛️ Neues Thema „Atombau & Periodensystem“ im Chemie-Vulkan (Klasse 8–10): 8 Versuche. Aus Protonen, Neutronen und Elektronen Atome bauen, Isotope wie Kohlenstoff-14 herstellen, aus Natrium und Chlor Ionen machen und im Periodensystem Edelgas, Alkalimetall und Halogen finden.

@@ -4,7 +4,7 @@ Viele Versuche kann man zu Hause nicht machen: Säure und Lauge mischen, Knallga
 ein Klavier mit dem Flaschenzug heben. In Experimentopia geht das – auf acht Inseln, mit **Blubb**, einem neugierigen Laborkolben,
 dessen Flüssigkeit mit seiner Laune die Farbe wechselt (Recherche: `../docs/RECHERCHE.md`).
 
-**Version 2.19.0 vom 01.12.2026** · WebApp (installierbar als App, auch offline) – https://lernen.mathenachhilfe-online.com/experimentopia/ (die alte Adresse experimentopia.mathenachhilfe-online.com leitet mit Lernstand dorthin um) · 248 Versuche in 24 Fachbereichen (Physik, Chemie, Biologie) · 45 Geräte im Freien Labor · 19 Reaktionsgleichungen · 13 Abzeichen
+**Version 2.20.0 vom 03.12.2026** · WebApp (installierbar als App, auch offline) – https://lernen.mathenachhilfe-online.com/experimentopia/ (die alte Adresse experimentopia.mathenachhilfe-online.com leitet mit Lernstand dorthin um) · 256 Versuche in 25 Fachbereichen (Physik, Chemie, Biologie) · 46 Geräte im Freien Labor · 19 Reaktionsgleichungen · 13 Abzeichen
 
 ## So forscht man in Experimentopia
 
@@ -168,6 +168,14 @@ Neues Thema auf der Blitzinsel mit 13 Versuchen und vier Laboren; alle Formeln s
 | Induktion | Generator | Trafo | Fernleitung |
 |---|---|---|---|
 | ![](screenshots/114_induktion.png) | ![](screenshots/115_generator.png) | ![](screenshots/116_trafo.png) | ![](screenshots/117_fernleitung.png) |
+
+## Radioaktivität (seit 2.20.0)
+
+Neues Thema auf der Blitzinsel mit 8 Versuchen (Kl. 9–10) und dem Strahlungs-Labor (Zerfall und Halbwertszeit, Abschirmung, Abstand); alle Formeln stehen in `Radio.kt` und sind in `RadioTest` gegen Buchwerte geprüft. Die Halbwertsdicken der Abschirmung sind vereinfachte Modellwerte.
+
+| Zerfall | Altersuhr | Abschirmung | Abstand |
+|---|---|---|---|
+| ![](screenshots/160_radio_zerfall.png) | ![](screenshots/161_radio_altersuhr.png) | ![](screenshots/162_radio_abschirmung.png) | ![](screenshots/163_radio_abstand.png) |
 
 ## Atombau & Periodensystem (seit 2.19.0)
 

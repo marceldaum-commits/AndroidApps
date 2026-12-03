@@ -198,6 +198,7 @@ Fehlende Themen erscheinen in der App als „Kommt bald“ (ohne Datum, ohne Kau
 | 3 | Energie-Achterbahn (Energieformen, Erhaltung) | ✅ gebaut in 2.17.0 (26.11.2026): 8 Versuche (z1–z8), Achterbahn-Werkstatt (Lageenergie, Tempo, Looping, Hügel, Reibung, Energieerhaltung); Leistung und Wirkungsgrad folgen |
 | 4 | Tier-Safari, Blüten & Bestäubung, Atmung, Skelett (Bio 5/6) | Kommt bald |
 | 5 | Atom-Werkstatt & Periodensystem, Salze & Ionen | Kommt bald |
+| 6c | Radioaktivität | ✅ gebaut in 2.20.0 (03.12.2026): 8 Versuche (r1–r8), Strahlungs-Labor (Halbwertszeit, Altersbestimmung, Abschirmung, Abstandsgesetz) |
 | 6b | Atombau & Periodensystem | ✅ gebaut in 2.19.0 (01.12.2026): 8 Versuche (a1–a8), Atom-Werkstatt (Atombau, Isotope, Ionen, Schalenmodell, Gruppen und Perioden der Elemente 1–20) |
 | 6a | Druck & Luftdruck | ✅ gebaut in 2.18.0 (27.11.2026): 8 Versuche (d1–d8), Druck-Werkstatt (Nagelbrett, Schweredruck, Hydraulik, Magdeburger Halbkugeln) |
 | 6 | Wärme wandert, Ladung, Echo | Kommt bald („Bewegung & Diagramme“ → KurvenFlug weg-zeit/beschleunigung, Wochenrunde 18.11.) |

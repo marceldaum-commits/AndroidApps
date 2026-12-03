@@ -203,6 +203,22 @@ object Theory {
             "Das Periodensystem ordnet alle Elemente so, dass Elemente mit ähnlichen Eigenschaften untereinander stehen: Natrium und Kalium reagieren beide heftig mit Wasser.",
             listOf("Proton" to "positiv geladenes Teilchen im Kern", "Neutron" to "ungeladenes Teilchen im Kern", "Elektron" to "negativ geladenes Teilchen in der Hülle", "Isotop" to "Atom mit anderer Neutronenzahl")),
 
+        TheoryCard(Topic.RADIOAKTIVITAET, "Radioaktive Atomkerne zerfallen von allein und senden Strahlung aus – und von sehr vielen Kernen ist nach der Halbwertszeit immer genau die Hälfte übrig.",
+            listOf(
+                p("⏳", "Die Halbwertszeit ist die Zeit, nach der von einer radioaktiven Probe nur noch die Hälfte der Kerne übrig ist. Nach der doppelten Zeit ist es ein Viertel, nach der dreifachen ein Achtel."),
+                p("🛡️", "Strahlung lässt sich schwächen: Gammastrahlung durch dicke Schichten aus Blei oder Beton. Jede Schicht der Halbwertsdicke halbiert sie."),
+                p("📏", "Abstand schützt: Doppelter Abstand zur Quelle, nur noch ein Viertel der Strahlung."),
+                p("🦴", "Archäologen bestimmen das Alter von Knochen und Holz mit Kohlenstoff-14, weil es mit einer festen Halbwertszeit zerfällt."),
+            ),
+            listOf(
+                p("⏳", "Zerfallsgesetz: N(t) ÷ N₀ = (1 ÷ 2)^(t ÷ T) (T Halbwertszeit, t Zeit in derselben Einheit). Beispiel Jod-131, T = 8 Tage, t = 24 Tage: (1 ÷ 2)^(24 ÷ 8) = (1 ÷ 2)³ = 0,125 = 12,5 %."),
+                p("🕰️", "Zeit aus dem Rest: t = T · log₂(1 ÷ Anteil). Beispiel Kohlenstoff-14, Rest 25 %: t = 5 730 Jahre · log₂(4) = 5 730 · 2 = 11 460 Jahre."),
+                p("🛡️", "Abschirmung: I ÷ I₀ = (1 ÷ 2)^(d ÷ D) (d Dicke, D Halbwertsdicke, in cm). Beispiel Blei, D = 1 cm, d = 3,5 cm: (1 ÷ 2)^3,5 ≈ 0,088 = 8,8 %. Für 10 %: d = D · log₂(10) = 1 cm · 3,32 = 3,32 cm. Die Halbwertsdicken im Labor sind vereinfachte Modellwerte."),
+                p("📏", "Abstandsgesetz: I ÷ I₀ = (r₀ ÷ r)². Beispiel: r₀ = 1 m, r = 4 m: (1 ÷ 4)² = 1 ÷ 16 = 6,25 %."),
+            ),
+            "Ärzte nutzen kurzlebige Strahler wie Technetium-99m (T = 6 Stunden) für Untersuchungen: Sie strahlen nur kurz. Atomkraftwerke schirmen mit meterdickem Beton ab.",
+            listOf("Halbwertszeit" to "Zeit, nach der die Hälfte der radioaktiven Kerne zerfallen ist", "Gammastrahlung" to "sehr durchdringende Strahlung aus dem Atomkern", "Halbwertsdicke" to "Dicke, die die Strahlung halbiert", "Isotop" to "Atom mit anderer Neutronenzahl")),
+
         TheoryCard(Topic.ELEKTROMAGNETISMUS, "Strom und Magnetismus gehören zusammen: Strom macht Magnetfelder – und bewegte Magnetfelder machen Strom.",
             listOf(
                 p("🧲", "Fließt Strom durch einen Draht, entsteht ein Magnetfeld. Wickelt man den Draht zu einer Spule, wird das Feld stark – und es verschwindet, wenn der Strom ausgeschaltet wird (Elektromagnet)."),
