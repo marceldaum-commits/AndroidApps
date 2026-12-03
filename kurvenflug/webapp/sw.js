@@ -1,5 +1,5 @@
-// Kurvenflug 2.8.0 – Service Worker (automatisch erzeugt). Macht die WebApp offline spielbar.
-const CACHE = "kurvenflug-2.8.0";
+// Kurvenflug 2.8.1 – Service Worker (automatisch erzeugt). Macht die WebApp offline spielbar.
+const CACHE = "kurvenflug-2.8.1";
 const SHARED = [
   "./",
   "bccfa839aa4b38489c76.wasm",
@@ -18,7 +18,7 @@ const SHARED = [
   "manifest.webmanifest"
 ];
 const ONLY = {
-  wasm: ["e7620e09de8a2b500d34.wasm",
+  wasm: ["a0abf8faaf87fe3a28f3.wasm",
   "kurvenflug.js"],
   js: ["kurvenflug-compat.js"]
 };
