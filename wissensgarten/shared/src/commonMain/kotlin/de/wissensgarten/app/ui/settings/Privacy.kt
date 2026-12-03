@@ -53,7 +53,7 @@ object PrivacyText {
             "Klassenstufe, Lernzeit, aktive Tage, Anzahl und Anteil richtiger Antworten, Themen, die gut sitzen oder schwerfallen, Fortschritt je Beet, die nächste eingetragene Klassenarbeit und – nur wenn ihr ihn eintragt – einen Spitznamen. " +
             "Der Bericht wird auf diesem Gerät mit AES-256 verschlüsselt; den Schlüssel enthält nur euer Link (der Teil nach „#“ wird nie an einen Server gesendet). Unser Server kann den Bericht daher nicht lesen. " +
             "„Kopplung aufheben“ löscht ihn sofort; ohne Aktualisierung wird er nach 90 Tagen gelöscht. Ohne Kopplung wird nichts gesendet. " +
-            "Bei gekoppeltem Eltern-Handy wird zusätzlich eine Ende-zu-Ende-verschlüsselte Sicherung des Lernstands gespeichert (siehe Datenschutzerklärung 10i). " +
+            "Bei gekoppeltem Eltern-Handy wird zusätzlich eine verschlüsselte Sicherung des Lernstands gespeichert (siehe Datenschutzerklärung 10i). " +
             "Mit dem Kopplungs-Link lässt sie sich auf einem neuen Gerät wiederherstellen („Fortschritt wiederherstellen“).",
         "Umzug auf die gemeinsame Adresse (einmalig)" to
             "Alle unsere Lern-Apps liegen jetzt unter lernen.mathenachhilfe-online.com. Wer den Wissensgarten noch unter der alten Adresse öffnet, " +
@@ -81,7 +81,7 @@ object PrivacyText {
             "Auch das Löschen der Website-Daten im Browser (bzw. das Entfernen der installierten Web-App) löscht alles auf dem Gerät.",
         "Für Kinder gemacht" to
             "Der Wissensgarten richtet sich an Kinder und ihre Eltern. Bereiche, in denen Daten das Gerät verlassen könnten (Teilen, Käufe), " +
-            "sind durch eine Eltern-Aufgabe geschützt. Es gibt keine Werbung und keine Links zu sozialen Netzwerken.",
+            "sind durch eine Eltern-Aufgabe geschützt. Es gibt keine fremde Werbung und keine Links zu sozialen Netzwerken.",
         "Käufe (Wissensgarten Plus)" to
             "Alle Pakete bis Klasse 10 und alle Spielarten sind frei. „Wissensgarten Plus“ ist freiwillig und wird nur im Eltern-Bereich nach der Eltern-Aufgabe gekauft. " +
             "Der Kauf läuft über den Shop auf mathenachhilfe-online.com (WooCommerce). Dort gebt ihr die für Kauf und Rechnung nötigen Daten an; " +

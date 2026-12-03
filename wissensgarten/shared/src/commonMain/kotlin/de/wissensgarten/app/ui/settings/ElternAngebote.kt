@@ -38,21 +38,20 @@ fun ElternAngeboteContent(
     OutlinedButton(onClick = { onGift(); runCatching { uri.openUri(Angebote.geschenk) } }, modifier = Modifier.fillMaxWidth()) {
         Text("🎁 Lern-Geschenk verschenken")
     }
-    Text("Zu Weihnachten oder zum Geburtstag: Wissensgarten Plus oder Nachhilfe als Karte zum Ausdrucken. Die App bleibt kostenlos nutzbar.",
+    Text("Plus oder Nachhilfe als Karte zum Ausdrucken.",
         style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
     Spacer(Modifier.height(4.dp))
     Row(verticalAlignment = Alignment.CenterVertically) {
         Column(Modifier.weight(1f)) {
             Text("Anonyme Nutzungszählung")
-            Text("Hilft uns, die App zu verbessern. Gezählt wird nur, dass etwas geöffnet oder angetippt wurde – ohne Namen, ohne Kennung, ohne Lernstand.",
-                style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            de.wissensgarten.app.ui.common.HinweisZeile("Wir zählen nur anonym, z. B. „App geöffnet“ – ohne Namen. Hier ausschalten.", de.wissensgarten.app.ui.common.MehrDazuZiel.DSE_WISSENSGARTEN, farbe = MaterialTheme.colorScheme.onSurfaceVariant)
         }
         Switch(checked = countUsage, onCheckedChange = onCountUsage)
     }
     Row(verticalAlignment = Alignment.CenterVertically) {
         Column(Modifier.weight(1f)) {
             Text("Hinweise auf Nachhilfe ausblenden")
-            Text("Nur im Elternbericht, nie in der Kinderansicht: Wenn ein Thema länger schwerfällt oder eine Klassenarbeit ansteht. Höchstens einmal in vier Wochen je Thema. Berechnet nur auf diesem Gerät.",
+            Text("Nachhilfe-Hinweise in der App ausblenden.",
                 style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
         }
         Switch(checked = !tutorHints, onCheckedChange = { onTutorHints(!it) })

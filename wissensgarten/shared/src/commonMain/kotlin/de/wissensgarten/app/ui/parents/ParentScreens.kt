@@ -51,7 +51,7 @@ fun WeekReportScreen(
                 profiles.forEach { pr -> FilterChip(selected = pr.id == sel, onClick = { sel = pr.id }, label = { Text("${pr.avatar} ${pr.name}") }) }
             }
             if (p == null || r == null) { Text("Noch kein Profil."); return@Column }
-            Text("Die letzten 7 Tage von ${p.name}. Berechnet nur auf diesem Gerät – nichts wird verschickt.",
+            Text("Die letzten 7 Tage von ${p.name} – nur auf diesem Gerät.",
                 style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             Card("Gelernt an ${r.activeDays} von 7 Tagen") {
                 Row(horizontalArrangement = Arrangement.SpaceBetween, modifier = Modifier.fillMaxWidth()) {

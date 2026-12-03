@@ -646,7 +646,7 @@ open class ScreenshotTest {
 
     @Test fun parentSettings() = shot("57_eltern_einstellungen") {
         de.wissensgarten.app.ui.settings.SettingsScreen(profile, true, ThemeMode.LIGHT, true, {}, packCount = 47, cardCount = 1607,
-            version = "2.4.0", onTheme = {}, onUpdateProfile = {}, onDeleteProfile = {}, onTutorial = {},
+            version = "2.4.1", onTheme = {}, onUpdateProfile = {}, onDeleteProfile = {}, onTutorial = {},
             dailyLimit = 20, holiday = true)
     }
 
@@ -654,7 +654,7 @@ open class ScreenshotTest {
     @Test fun parentSettingsOffen() = shot("57b_einstellungen_offen") {
         de.wissensgarten.app.ui.common.ParentGate.open()
         de.wissensgarten.app.ui.settings.SettingsScreen(profile, true, ThemeMode.LIGHT, true, {}, packCount = 47, cardCount = 1607,
-            version = "2.4.0", onTheme = {}, onUpdateProfile = {}, onDeleteProfile = {}, onTutorial = {},
+            version = "2.4.1", onTheme = {}, onUpdateProfile = {}, onDeleteProfile = {}, onTutorial = {},
             dailyLimit = 20, holiday = true)
     }
 

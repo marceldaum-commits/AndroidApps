@@ -87,7 +87,7 @@ fun SettingsScreen(
         if (unlocked) syncCard()
 
         if (!unlocked) Section("🔒 Für Eltern") {
-            Text("Hier liegen Plus, Updates, Sync, Erinnerung, Profile und „Alle Daten löschen“. Ton, Musik, Vorlesen und Aussehen darf jeder einstellen.",
+            Text("Hier stellen Eltern alles Weitere ein.",
                 style = MaterialTheme.typography.bodySmall)
             Button(onClick = { gate("Der Elternbereich der Einstellungen: Plus, Updates, Sync, Daten löschen.") { unlocked = true } }, modifier = Modifier.fillMaxWidth()) {
                 Text("👨‍👩‍👧 Elternbereich öffnen")
@@ -130,13 +130,13 @@ fun SettingsScreen(
                 }
             }
             Text(
-                "Ist die Zeit um, verabschiedet sich Brummi freundlich: „Der Garten ruht sich aus 🌙“. Eine laufende Runde darf noch zu Ende gespielt werden.",
+                "Ist die Zeit um, sagt Brummi freundlich gute Nacht 🌙.",
                 style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
             Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.padding(top = 8.dp)) {
                 Column(Modifier.weight(1f)) {
                     Text("🏖️ Ferien-Modus")
-                    Text("Die Pflanzen welken viermal langsamer, Erinnerungen pausieren. Lernen geht trotzdem – nichts geht verloren.",
+                    Text("Pflanzen welken langsamer, Erinnerungen pausieren.",
                         style = MaterialTheme.typography.bodySmall)
                 }
                 Switch(checked = holiday, onCheckedChange = onHoliday)
@@ -147,7 +147,7 @@ fun SettingsScreen(
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Column(Modifier.weight(1f)) {
                     Text("Antwort selbst eintippen")
-                    Text("Ab Klasse 5 manchmal: die Antwort ganz aus dem Kopf schreiben. Kleine Tippfehler zählen als „fast“ (außer in Deutsch).",
+                    Text("Ab Klasse 5: Antwort aus dem Kopf schreiben.",
                         style = MaterialTheme.typography.bodySmall)
                 }
                 Switch(checked = typing, onCheckedChange = onTyping)
@@ -158,7 +158,7 @@ fun SettingsScreen(
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Column(Modifier.weight(1f)) {
                     Text("Automatisch nachladen")
-                    Text("Brummi holt neue und verbesserte Pakete (nur Fragen und Texte) – ohne App-Update. Dein Fortschritt bleibt erhalten.",
+                    Text("Neue Pakete kommen ohne App-Update.",
                         style = MaterialTheme.typography.bodySmall)
                 }
                 Switch(checked = packUpdates, onCheckedChange = onPackUpdates)
@@ -197,8 +197,7 @@ fun SettingsScreen(
             FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 de.wissensgarten.core.data.ReadAloud.entries.forEach { r -> FilterChip(selected = r == readAloud, onClick = { onReadAloud(r) }, label = { Text(r.label) }) }
             }
-            Text("Automatisch: für Grundschulkinder an. Mit dem kleinen Lautsprecher-Knopf 🔊 an jeder Karte geht's immer. Bei „Nie“ gibt es den Knopf nicht. Englisch, Französisch und Spanisch werden in der richtigen Sprache gesprochen.",
-                style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            de.wissensgarten.app.ui.common.HinweisZeile("Brummi liest Fragen vor. Die Stimme ist KI-erzeugt.", de.wissensgarten.app.ui.common.MehrDazuZiel.DSE_VORLESEN, farbe = MaterialTheme.colorScheme.onSurfaceVariant)
             voiceExtras()
         }
 
@@ -206,7 +205,7 @@ fun SettingsScreen(
             FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 de.wissensgarten.core.data.ReadAloud.entries.forEach { r -> FilterChip(selected = r == syllables, onClick = { onSyllables(r) }, label = { Text(r.label) }) }
             }
-            Text(de.wissensgarten.app.ui.fx.silbenString("Lesehilfe wie in der Fibel: Silben abwechselnd blau und rot. Automatisch für Klasse 1 und 2."),
+            Text(de.wissensgarten.app.ui.fx.silbenString("Silben abwechselnd blau und rot – Lesehilfe für Klasse 1 und 2."),
                 style = MaterialTheme.typography.bodySmall)
         }
 
@@ -222,7 +221,7 @@ fun SettingsScreen(
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Column(Modifier.weight(1f)) {
                     Text("Musik")
-                    Text("Leise Melodien – tagsüber fröhlich, abends ein Schlaflied. Läuft schon andere Musik auf dem Handy, bleibt sie aus.",
+                    Text("Leise Melodien, abends ein Schlaflied.",
                         style = MaterialTheme.typography.bodySmall)
                 }
                 Switch(checked = music, onCheckedChange = onMusic)
@@ -239,8 +238,7 @@ fun SettingsScreen(
         Section("Hilfe") {
             OutlinedButton(onClick = onTutorial, modifier = Modifier.fillMaxWidth()) { Text("Anleitung noch mal ansehen") }
             Text(
-                "So funktioniert's: Jede Karte ist eine Pflanze. Sie welkt so, wie man vergisst (Vergessenskurve). " +
-                    "Wer gießt, wenn sie Durst hat, wiederholt zum besten Zeitpunkt – so bleibt Wissen mit wenig Aufwand dauerhaft.",
+                "So geht's: Jede Karte ist eine Pflanze – gieß sie, wenn sie Durst hat.",
                 style = MaterialTheme.typography.bodySmall,
             )
         }
@@ -248,7 +246,7 @@ fun SettingsScreen(
         if (unlocked) Section("Für Eltern") { parentExtras() }
 
         if (unlocked) Section("Datenschutz & Daten") {
-            Text("Keine Werbung, kein Konto nötig, keine Kennung. Ohne Sync bleibt der Lernstand auf diesem Gerät.", style = MaterialTheme.typography.bodySmall)
+            de.wissensgarten.app.ui.common.HinweisZeile("Kein Konto nötig, keine fremde Werbung.", de.wissensgarten.app.ui.common.MehrDazuZiel.DSE_WISSENSGARTEN)
             OutlinedButton(onClick = onPrivacy, modifier = Modifier.fillMaxWidth()) { Text("🔒 Datenschutzerklärung") }
             OutlinedButton(onClick = { wipeStep = 1 }, modifier = Modifier.fillMaxWidth(),
                 colors = ButtonDefaults.outlinedButtonColors(contentColor = MaterialTheme.colorScheme.error)) { Text("🗑️ Alle Daten löschen") }

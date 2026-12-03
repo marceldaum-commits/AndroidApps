@@ -49,7 +49,7 @@ fun VoiceSettingsPanel(settings: Settings, voice: Voice, offline: NovaOfflineSte
         Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
             Text("🎙️ Stimme: ${Stimme.NAME}", fontWeight = FontWeight.Bold, color = Color(0xFF4E3B00))
             Text(
-                "Brummi liest mit einer KI-generierten Stimme vor (🤖 synthetische Stimme von unserem eigenen Server). Ohne Internet liest die Stimme des Geräts.",
+                "🤖 KI-generierte Stimme. Ohne Internet liest die Stimme des Geräts.",
                 style = MaterialTheme.typography.bodySmall, color = Color(0xFF4E3B00),
             )
         }

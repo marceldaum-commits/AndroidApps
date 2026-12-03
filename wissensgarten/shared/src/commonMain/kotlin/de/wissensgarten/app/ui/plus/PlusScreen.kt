@@ -1,5 +1,7 @@
 package de.wissensgarten.app.ui.plus
 
+import de.wissensgarten.app.ui.common.HinweisZeile
+import de.wissensgarten.app.ui.common.MehrDazuZiel
 import androidx.compose.animation.core.*
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
@@ -67,7 +69,7 @@ fun PlusScreen(
                         status.active -> "🌟 Plus-Test läuft noch ${(status.trialUntil!! - today + 1).coerceAtLeast(1)} Tag(e)"
                         else -> "Wissensgarten (frei)"
                     }, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
-                    Text("Frei für immer: alle Wissenspakete von Klasse 1 bis 10 und alle Spielarten – ohne Werbung.", style = MaterialTheme.typography.bodySmall)
+                    Text("Frei für immer: alle Wissenspakete von Klasse 1 bis 10 und alle Spielarten – ohne fremde Werbung.", style = MaterialTheme.typography.bodySmall)
                     if (!status.enforced) Text("Im Moment ist noch alles frei nutzbar.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.primary)
                 }
             }
@@ -81,9 +83,10 @@ fun PlusScreen(
             ).forEach { (e, t) -> Row(verticalAlignment = Alignment.Top) { Text(e, fontSize = 22.sp); Spacer(Modifier.width(10.dp)); Text(t, style = MaterialTheme.typography.bodyMedium) } }
 
             if (!status.active && !status.trialUsed) OutlinedButton(
-                onClick = { message = if (onTrial()) "🎉 7 Tage Plus: bis zu 6 Profile und der Wochenbericht sind frei. Die Abi- und Experten-Pakete kommen nach dem Kauf mit dem Code. Der Test endet von allein." else null },
+                onClick = { message = if (onTrial()) "🎉 7 Tage Plus gratis – endet von allein." else null },
                 modifier = Modifier.fillMaxWidth(),
             ) { Text("🎁 7 Tage gratis testen (Profile + Wochenbericht)") }
+            if (!status.active && !status.trialUsed) HinweisZeile("7 Tage Plus gratis testen – endet von allein.", MehrDazuZiel.GUT_ZU_WISSEN)
 
             if (purchaseAllowed && status.product != License.PRODUCT_FOREVER) {
                 if (checkoutYear.isNotBlank()) Button(onClick = { onCheckout(); uri.openUri(checkoutYear) }, modifier = Modifier.fillMaxWidth()) {
@@ -99,8 +102,7 @@ fun PlusScreen(
             if (purchaseAllowed) {
                 HorizontalDivider()
                 Text("Code eingeben", style = MaterialTheme.typography.titleMedium)
-                Text("Nach dem Kauf kommt der Code per E-Mail (dazu die Rechnung). Er gilt auf allen Geräten der Familie in der Web-App – einfach den Link in der E-Mail öffnen oder hier einfügen.",
-                    style = MaterialTheme.typography.bodySmall)
+                HinweisZeile("Der Code kommt per E-Mail und gilt in der Web-App.", MehrDazuZiel.GUT_ZU_WISSEN)
                 val hostForToast = de.wissensgarten.app.ui.fx.LocalHost.current
                 val focus = androidx.compose.ui.platform.LocalFocusManager.current
                 val freischalten: () -> Unit = {

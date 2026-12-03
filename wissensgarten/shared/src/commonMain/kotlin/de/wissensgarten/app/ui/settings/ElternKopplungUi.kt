@@ -29,8 +29,7 @@ fun ElternKopplungKnopf(
     OutlinedButton(onClick = { open = true }, modifier = Modifier.fillMaxWidth()) {
         Text(if (link == null) "📱 Eltern-Handy koppeln" else "📱 Eltern-Handy gekoppelt ✓")
     }
-    Text("Seht auf eurem eigenen Handy, wie es bei $name läuft – ohne Konto, Ende-zu-Ende verschlüsselt.",
-        style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+    de.wissensgarten.app.ui.common.HinweisZeile("Eltern sehen den Fortschritt auf ihrem eigenen Handy – ohne Konto.", de.wissensgarten.app.ui.common.MehrDazuZiel.DSE_WISSENSGARTEN, farbe = MaterialTheme.colorScheme.onSurfaceVariant)
     if (open) ElternKopplungDialog(name, link, letzterUpload, onKoppeln, onAktualisieren, onTeilen, onAufheben) { open = false }
 }
 
@@ -54,17 +53,14 @@ fun ElternKopplungDialog(
         text = {
             Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 if (link == null) {
-                    Text("Nach jeder Lernrunde legt der Wissensgarten einen kurzen Bericht für euch bereit: Lernzeit, was gut sitzt, wo es hakt, die nächste Klassenarbeit. " +
-                        "Ihr öffnet ihn mit einem Link auf eurem Handy.")
-                    Text("Der Bericht wird auf diesem Gerät verschlüsselt. Den Schlüssel kennt nur euer Link – unser Server kann ihn nicht lesen. " +
-                        "Ohne Kopplung wird nichts gesendet. Nach 90 Tagen ohne Aktualisierung wird er gelöscht.",
-                        style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    Text("Nach jeder Lernrunde liegt ein kurzer Bericht für euch bereit – per Link auf eurem Handy.")
+                    de.wissensgarten.app.ui.common.HinweisZeile("Ohne Kopplung wird nichts gesendet.", de.wissensgarten.app.ui.common.MehrDazuZiel.DSE_WISSENSGARTEN, farbe = MaterialTheme.colorScheme.onSurfaceVariant)
                     OutlinedTextField(spitzname, { spitzname = it.take(20) }, singleLine = true, modifier = Modifier.fillMaxWidth(),
                         label = { Text("Spitzname im Bericht (freiwillig)") }, placeholder = { Text("z. B. $name") })
                     Text("Lasst das Feld leer, steht im Bericht kein Name.", style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant)
                 } else {
-                    Text("Scannt den Code mit eurem Handy oder schickt euch den Link. Wer den Link hat, kann den Bericht lesen – teilt ihn nur mit euch selbst.",
+                    Text("Scannt den Code oder schickt euch den Link. Wer den Link hat, kann den Bericht lesen.",
                         style = MaterialTheme.typography.bodyMedium)
                     Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
                         de.wissensgarten.app.ui.klasse.QrBloom(link, Modifier.widthIn(max = 220.dp).fillMaxWidth())
@@ -117,8 +113,7 @@ fun WiederherstellenKnopf(
             Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 val f = fund
                 if (f == null) {
-                    Text("Neues Gerät oder Browserdaten gelöscht? Ist ein Eltern-Handy gekoppelt, gibt es eine verschlüsselte Sicherung. " +
-                        "Fügt hier den Kopplungs-Link ein – auf der Eltern-Seite gibt es dafür „Neues Gerät des Kindes? Fortschritt übertragen“.")
+                    Text("Neues Gerät? Fügt hier den Kopplungs-Link vom Eltern-Handy ein.")
                     OutlinedTextField(link, { link = it.trim(); fehler = null }, singleLine = true, modifier = Modifier.fillMaxWidth(),
                         label = { Text("Kopplungs-Link einfügen") }, placeholder = { Text("https://…/eltern-bericht/#…") })
                 } else {
