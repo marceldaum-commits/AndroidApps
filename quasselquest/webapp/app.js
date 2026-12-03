@@ -853,7 +853,7 @@
         <div class="set"><span>🙂 Name</span><span class="row"><b>${esc(state.name || '–')}</b><button class="btn small white" data-name>Ändern</button></span></div>
       </div>
       <div class="card" style="margin-top:14px"><h3 style="margin-bottom:4px">🎙️ Welche Stimme?</h3>
-        <label class="radio"><input type="radio" name="stimme" value="frei" ${A.voiceMode() === 'frei' ? 'checked' : ''}><span><b>Unsere KI-Stimmen (Standard)</b><br><span class="muted">Vorab aufgenommen, mit KI erzeugt, funktionieren auch ohne Internet.</span></span></label>
+        <label class="radio"><input type="radio" name="stimme" value="frei" ${A.voiceMode() === 'frei' ? 'checked' : ''}><span><b>Unsere KI-Stimmen (Standard)</b><br><span class="muted">KI-Stimme, vorab aufgenommen, auch ohne Internet.</span></span></label>
         <label class="radio"><input type="radio" name="stimme" value="geraet" ${A.voiceMode() === 'geraet' ? 'checked' : ''}><span><b>Stimme des Geräts</b><br><span class="muted">${A.canSpeak() ? 'Die englische Stimme deines Geräts.' : 'Auf diesem Gerät gibt es keine englische Stimme.'}</span></span></label>
       </div>
       <div class="card" style="margin-top:14px">
@@ -1055,7 +1055,7 @@
     const st = F.status();
     if (!st.gekoppelt) {
       let gemerkt = ''; try { gemerkt = sessionStorage.getItem('qq-famlink') || ''; } catch (e) {}
-      box.innerHTML = `<p class="muted">Mit dem Familien-Speicher übt euer Kind auf mehreren Geräten mit demselben Stand weiter – und nichts geht verloren, wenn ein Gerät kaputtgeht. Ohne Kopplung bleibt alles wie bisher nur auf diesem Gerät.</p>
+      box.innerHTML = `<p class="muted">Lernstand sichern und auf mehreren Geräten nutzen. <a href="datenschutz.html">Mehr dazu →</a></p>
         <div class="row"><button class="btn small blue" data-neu>Familie anlegen</button><button class="btn small white" data-beitritt>Familie beitreten</button></div><div data-fbereich></div><p class="muted" data-fmeld aria-live="polite"></p>`;
       const zone = box.querySelector('[data-fbereich]');
       const einwilligung = (knopf, inhalt) => `<div class="card" style="margin-top:10px"><p class="muted" data-fpflicht>${FAM_TEXT}</p><p class="muted">Eure eigenen Wörterlisten („Mein Schulbuch“) werden dabei auch verschlüsselt mitgesichert.</p><p class="muted"><a href="${FAM_DSE}" target="_blank" rel="noopener">Mehr dazu in der Datenschutzerklärung (Abschnitt 10m)</a></p>${inhalt || ''}<div class="row"><button class="btn small blue" data-ok>${knopf}</button><button class="btn small white" data-abbruch>Abbrechen</button></div></div>`;
@@ -1143,8 +1143,7 @@
         <div class="row"><a class="btn small blue" data-probe-ka href="${probestundeUrl('klassenarbeit', ka.thema)}" target="_blank" rel="noopener">Kostenlose Probestunde anfragen</a><button class="btn small white" data-hide-ka>Ausblenden</button></div></div>` : ''}
       <div class="card"><h2 style="font-size:20px">Lernstand</h2><p class="muted">Klasse ${state.klasse || '–'} · diese Woche ${weekCount()} Runden (Wochenziel ${WEEK_GOAL})</p>${lernstandHtml()}</div>
       <div class="card" style="margin-top:14px"><h3>Mikrofon und Spracherkennung</h3>
-        <p class="muted">Das Mikrofon geht nur an, wenn euer Kind auf 🎤 tippt. Beim Nachsprechen (Papagei-Echo) bleibt die Aufnahme auf dem Gerät und wird sofort wieder gelöscht.
-        In der Sprech-Mission kann eine Spracherkennung prüfen, ob der Satz verstanden wurde. <b>Standard: nur auf dem Gerät</b> – die Stimme eures Kindes verlässt das Gerät nicht.</p>
+        <p class="muted">Mikrofon nur auf Tipp. Aufnahme bleibt im Gerät. <a href="datenschutz.html">Mehr dazu →</a></p>
         ${r('device', 'Nur auf dem Gerät (empfohlen)', 'Erkennung nur, wenn der Browser sie auf dem Gerät kann (z. B. Chrome ab Version 139). Sonst wird nur geprüft, ob laut genug gesprochen wurde.')}
         ${r('off', 'Aus', 'Keine Spracherkennung; nur Aufnahme und Lautstärke auf dem Gerät.')}
         ${r('browser', 'Auch Online-Erkennung des Browsers erlauben', 'Nur mit eurer Zustimmung: Je nach Browser wird die Aufnahme des gesprochenen Satzes an den Sprachdienst des Browser-Herstellers gesendet (z. B. Google bei Chrome, Apple bei Safari). Wir selbst erhalten nichts.')}
@@ -1159,14 +1158,14 @@
       ${window.PRO_AKTIV ? '<div class="card" style="margin-top:14px" data-pro-karte><h3>⭐ Quasselquest Pro</h3><div data-pro></div></div>' : ''}
       ${window.FAMILIE_AKTIV ? '<div class="card" style="margin-top:14px" data-familie-karte><h3>👪 Familie – Lernstand sichern</h3><div data-fam></div></div>' : ''}
       <div class="card" style="margin-top:14px"><h3>📥 Offline lernen</h3>
-        <p class="muted">Ohne Internet üben: Ihr könnt eine Sprache einmalig auf dieses Gerät laden – <b>am besten im WLAN</b>, denn es sind einige Megabyte. Englisch ist immer offline. Geladene Sprachen aktualisieren sich bei neuen Vertonungen von selbst, und ihr könnt sie jederzeit wieder löschen.</p>
+        <p class="muted">Sprachen zum Üben ohne Internet laden, am besten im WLAN.</p>
         <div data-offline></div></div>
       <div class="card" style="margin-top:14px"><h3>Einstellungen für Eltern</h3>
-        ${sw('nachhilfe', 'Hinweise auf unsere Nachhilfe zeigen', 'Nur hier im Elternbereich, wenn eine Sprache länger schwerfällt – höchstens alle 14 Tage, ausblendbar.')}
-        ${sw('zaehlung', 'Anonyme Nutzungszählung', 'Hilft uns, die App zu verbessern: Gezählt wird nur, dass die App oder der Elternbereich geöffnet bzw. ein Link angetippt wurde – ohne Namen, Kennung, Cookies oder Lernstand.')}</div>
+        ${sw('nachhilfe', 'Hinweise auf unsere Nachhilfe zeigen', 'Hinweis auf Nachhilfe, nur hier, höchstens alle 14 Tage.')}
+        ${sw('zaehlung', 'Anonyme Nutzungszählung', 'Zählt anonym, wie oft etwas geöffnet wird. <a href="datenschutz.html">Mehr dazu →</a>')}</div>
       <div class="card" style="margin-top:14px"><h3>Kommt bald</h3>
         <p class="muted">Eltern-Handy koppeln mit verschlüsselter Sicherung (immer kostenlos).</p></div>
-      <div class="card" style="margin-top:14px"><h3>Daten</h3><p class="muted">Alles wird nur in diesem Browser gespeichert. Kein Konto, keine Werbung, kein Tracking.</p>
+      <div class="card" style="margin-top:14px"><h3>Daten</h3><p class="muted">Alles bleibt in diesem Browser. Kein Konto, keine fremde Werbung. <a href="datenschutz.html">Mehr dazu →</a></p>
         <div class="row"><a class="btn small white" href="datenschutz.html">Datenschutz</a><a class="btn small white" href="datenblatt-schule.html">Datenblatt für Schulen</a><button class="btn small white" data-reset>🗑️ Alle Daten löschen</button></div></div>
       <div class="foot">Version ${esc(window.APP_VERSION)} vom ${esc(window.APP_VERSION_DATE)}</div>
     </div>`);
@@ -1914,7 +1913,7 @@
       <div class="worlds">${lists.map((l) => `<div class="wtile ptile"><span class="e">📒</span><b>${esc(l.name)}</b><small>${l.words.length} Wörter · ${packMastered('eigen-' + l.id)} sitzen</small>
         <span class="row" style="margin-top:6px"><button class="btn small blue" data-play="${l.id}">▶ Üben</button><button class="btn small white" data-edit="${l.id}">✏️</button></span></div>`).join('')}
         <button class="wtile ptile" data-new><span class="e">➕</span><b>Neue Liste</b><small>z. B. „Lektion 3“</small></button></div>
-      <p class="muted" style="font-size:14px;margin-top:12px">Deine Listen bleiben nur auf diesem Gerät. Bitte nur eigene Wörter eintippen, keine ganzen Seiten aus dem Buch abfotografieren oder kopieren.</p>
+      <p class="muted" style="font-size:14px;margin-top:12px">Deine Listen bleiben auf diesem Gerät. Bitte nur eigene Wörter eintippen.</p>
     </div>`);
     el.querySelector('[data-back]').onclick = () => { A.sfx('tap'); home(); };
     el.querySelector('[data-new]').onclick = () => { A.sfx('tap'); listEditor(null); };
