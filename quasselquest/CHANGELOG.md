@@ -1,5 +1,9 @@
 # Änderungen – Quasselquest (Sprachen mit Ruby)
 
+## 0.5.8 – Kürzere Hinweise im Elternbereich (03.12.2026)
+- Die Hinweise im Elternbereich und in den Einstellungen sind kürzer geworden: eine Zeile, dazu „Mehr dazu →“ zur Datenschutzseite. Betroffen sind Mikrofon, Offline lernen, Daten, Zählung, Nachhilfe-Hinweis, Stimmen-Auswahl, Familien-Speicher (noch aus) und „Mein Schulbuch“.
+- Unverändert und immer sichtbar: die Kennzeichnung der KI-Stimmen, das Eltern-Tor, die Einwilligungstexte und der Hinweis „Bitte keine Namen oder Adressen als Wörter eintragen.“
+
 ## 0.5.7 – Ukrainisch wieder entfernt (27.11.2026)
 - Auf Wunsch von Marcel ist alles zu Ukrainisch aus der App entfernt (war nie sichtbar). Für euch ändert sich nichts.
 
