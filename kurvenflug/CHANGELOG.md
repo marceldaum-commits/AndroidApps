@@ -3,6 +3,12 @@
 Kurz und verständlich für Schüler und Eltern. Der Abschnitt der aktuellen Version erscheint automatisch
 im GitHub-Release und in der App unter „App-Update“.
 
+## 2.8.1 – Weniger Text, mehr Spielen
+- **Kürzere Hinweise**: Lange Erklärtexte sind jetzt kurze Sätze mit „Mehr dazu“ – für Kinder und Eltern schneller zu lesen.
+- **Hilfe-Karte im Level** ist kürzer: leichtere Stufe üben, Erklärung ansehen oder Eltern und Lehrkraft fragen.
+- **Eltern-Infos zur kostenlosen Probestunde** stehen für Kinder nur noch als „Für Eltern“-Hinweis und öffnen sich erst nach der Rechenaufgabe für Erwachsene.
+- Eltern-Bericht, Kopplung und Nutzungszählung: kürzere Texte, gleiche Datenschutz-Regeln (anonym, ausschaltbar).
+
 ## 2.8.0 – Zwei neue Planeten und mehr Ruhe für Eltern
 - **Neuer Planet „Terme & Gleichungen“ (Klasse 7–8)**: Gleichungen lösen wie mit einer Waage ⚖️ – 10 Level, von „x + 3 = 8“ bis zur
   Gleichung mit Klammern und x auf beiden Seiten. Zu jedem Level gibt es den kompletten Rechenweg Schritt für Schritt.

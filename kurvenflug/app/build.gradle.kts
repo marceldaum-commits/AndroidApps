@@ -26,8 +26,8 @@ android {
         applicationId = "de.kurvenflug.app"
         minSdk = 26
         targetSdk = 36
-        versionCode = 85
-        versionName = "2.8.0"
+        versionCode = 86
+        versionName = "2.8.1"
     }
 
     // Zwei Varianten aus demselben Code:
