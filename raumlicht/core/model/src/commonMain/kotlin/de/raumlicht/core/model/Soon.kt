@@ -8,7 +8,7 @@ object Soon {
     class Topic(val emoji: String, val title: String, val sub: String)
     val topics = listOf(
         Topic("💡", "Schattenwurf", "Licht, Körper, Schatten – auf Boden und Wand"),
-        Topic("🧊", "Körper im Raum", "Pyramide, Prisma, Zelt: Kanten, Flächen, Volumen"),
+        Topic("✂️", "Körper schneiden", "Schnitt einer Ebene mit Würfel, Pyramide und Kugel"),
         Topic("🎛️", "Geraden- und Ebenenscharen", "ein Parameter, viele Geraden: welche trifft den Punkt?"),
     )
 }

@@ -15,8 +15,8 @@ internal object ExamsTen {
     /** Eine Zahl einstellen (Abstand, Radius, Winkel …) – [check] gibt die Rückmeldung */
     internal fun number(id: String, title: String, mission: String, name: String, range: IntRange, solution: Int, start: Int, tip: String, way: List<String>,
                        given: List<List<Part>>, objects: List<Obj>, ok: String, mistakes: Map<Int, String> = emptyMap(),
-                       step: Int = 1, suffix: String = "", color: String = "pink", what: String = "Der Wert", beam: ((Int) -> Beam)? = null) =
-        Families.scalar(id, 0, title, mission, name, range, solution, start, tip, way, color, step, suffix,
+                       step: Int = 1, suffix: String = "", color: String = "pink", what: String = "Der Wert", beam: ((Int) -> Beam)? = null, chapter: Int = 0, abi: Boolean = false) =
+        Families.scalar(id, chapter, title, mission, name, range, solution, start, tip, way, color, step, suffix, abi = abi,
             formula = { a -> given + listOf(listOf(Txt("$name = "), Num(if (suffix.isEmpty()) Geo.num(a * step) else "${a * step}$suffix", "a"))) },
             objects = { _, _ -> objects },
             check = { a -> Families.compare(a * step, solution * step, what, ok, mistakes) { hit -> beam?.let { listOf(it(a)) } ?: emptyList() } })

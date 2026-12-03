@@ -1,3 +1,30 @@
+diff --git a/quasselquest/CHANGELOG.md b/quasselquest/CHANGELOG.md
+index 6592adee..7484af54 100644
+--- a/quasselquest/CHANGELOG.md
++++ b/quasselquest/CHANGELOG.md
+@@ -1,5 +1,9 @@
+ # Änderungen – Quasselquest (Sprachen mit Ruby)
+ 
++## 0.4.7 – Ton vorübergehend aus (02.12.2026)
++- Die vorab aufgenommenen Stimmen sind vorübergehend abgeschaltet, weil sie noch erneuert werden. Bis dahin liest die Stimme eures Geräts vor (nur Stimmen, die auf dem Gerät selbst sprechen). Es werden keine Daten an uns gesendet.
++- Die Datenschutz-Seite beschreibt das jetzt genau so.
++
+ ## 0.4.6 – Sprachauswahl bleibt stehen (19.11.2026)
+ - Wer eine Sprache antippt, sieht sie jetzt weiter – die Sprachleiste springt nicht mehr an den Anfang zurück, die gewählte Sprache rückt in die Mitte.
+ - „← Alle Apps“ führt (wie schon seit 0.4.0) nur über das Eltern-Tor auf die Website; das Tor sagt jetzt dazu: „Hier geht es zur Website.“
+diff --git a/quasselquest/tools/test-inhalt.mjs b/quasselquest/tools/test-inhalt.mjs
+index afc72992..b5a628bc 100644
+--- a/quasselquest/tools/test-inhalt.mjs
++++ b/quasselquest/tools/test-inhalt.mjs
+@@ -186,7 +186,7 @@ test('Unsichere Aufnahmen sind markiert und bleiben die Ausnahme (unter 15 %)',
+   const idx = JSON.parse(readFileSync(new URL('audio/index.json', dir), 'utf8')).saetze;
+   const all = Object.values(idx); const uns = all.filter((e) => e.unsicher);
+   assert.ok(uns.length / all.length < 0.15, `${uns.length} von ${all.length} unsicher`);
+-  assert.match(readFileSync(new URL('audio.js', dir), 'utf8'), /!e\.unsicher/);
++  assert.match(readFileSync(new URL('audio.js', dir), 'utf8'), /HOTFIX 0\.4\.7/);   // 0.4.7: vorab vertonte Dateien abgeschaltet
+ });
+ 
+ test('„Warum?“: Fehlerstelle wird genau markiert, Regel passt zur Art des Fehlers', () => {
 diff --git a/quasselquest/webapp/app.js b/quasselquest/webapp/app.js
 index e10c93f9..a9aa5187 100644
 --- a/quasselquest/webapp/app.js
@@ -84,7 +111,7 @@ index 8d390567..ecc36ae2 100644
    }).catch(() => (req.mode === 'navigate' ? c.match('index.html') : Response.error())))));
  });
 diff --git a/quasselquest/webapp/version.js b/quasselquest/webapp/version.js
-index bbfc0d15..cb782ff9 100644
+index bbfc0d15..c86597c7 100644
 --- a/quasselquest/webapp/version.js
 +++ b/quasselquest/webapp/version.js
 @@ -1,6 +1,6 @@
@@ -92,12 +119,12 @@ index bbfc0d15..cb782ff9 100644
 -window.APP_VERSION = '0.4.6';
 -window.APP_VERSION_DATE = '19.11.2026';
 +window.APP_VERSION = '0.4.7';
-+window.APP_VERSION_DATE = '01.12.2026';
++window.APP_VERSION_DATE = '02.12.2026';
  // Kennung für Links und Zählung (Name entschieden von Marcel am 19.11.2026).
  window.APP_ID = 'quasselquest';
  window.APP_NAME = 'Quasselquest';
 diff --git a/quasselquest/webapp/version.json b/quasselquest/webapp/version.json
-index 0c9c1414..d24077e5 100644
+index 0c9c1414..6faea112 100644
 --- a/quasselquest/webapp/version.json
 +++ b/quasselquest/webapp/version.json
 @@ -1,4 +1,4 @@
@@ -105,5 +132,5 @@ index 0c9c1414..d24077e5 100644
 -  "version": "0.4.6",
 -  "datum": "19.11.2026"
 +  "version": "0.4.7",
-+  "datum": "01.12.2026"
++  "datum": "02.12.2026"
  }

@@ -2,6 +2,15 @@
 
 Neueste oben.
 
+## 01.12.2026 – 2.18.45: Inhalt – Kapitel „Körper im Raum“ und zwei neue Abi-Prüfungen (2.18.44 vom 28.11.: Zählung am eigenen Host)
+
+- **Neues Kapitel** (angezeigt 19, intern 29, `TourTwelve.kt`): 8 Aufgaben (fehlende Ecke des Quaders, Raumdiagonale, Prisma, Tetraeder, Oberfläche, Seitenfläche der Pyramide, Schwerpunkt, Abi-Check Spat) mit neuer Theorie-Karte `koerper` samt Formelkasten. Ab Kapitel 7 sind die ersten 2 Aufgaben frei. Kachel „Körper im Raum“ aus „Kommt bald“ entfernt, neu: „Körper schneiden“.
+- **Zwei neue Abi-Prüfungen** (`ExamsTwelve.kt`): Tetraeder-Zelt und Lagerhalle, je 4 Teile à 12 BE; damit 13 Prüfungen (1 frei).
+- **Rechenprüfung:** `TourTwelveTest`/`ExamsTwelveTest` mit zweitem Rechenweg (Volumen auf zwei Wegen, Dreiecksfläche mit Kreuzprodukt und Heron, Winkel zwischen Ebenen). Jetzt 115 Aufgaben in 19 Kapiteln. Keine Aufgabe musste draußen bleiben.
+- **Datenschutz-Entwurf:** Satz von Recht V83 („Bist du mindestens 16 Jahre alt … Art. 8 DSGVO“) in `store/datenschutz-abschnitt.md` aufgenommen; Rückmeldung zu V83 steht in postfach/leitstand.md. Zählhost: seit 2.18.44 eigener Host (Marcel 27.11.).
+- **Geprüft:** Logik- und Oberflächen-Tests, Lint, Web-Build, Browser-Prüfungen grün; Bildschirmfotos angesehen (zwei Spoiler behoben: Quader und Pyramide zeigen die gesuchte Ecke nicht mehr).
+- **Rechtsbezug: nein** für 2.18.45 (reiner Lerninhalt); der DSE-Satz V83 ist ein Entwurf für Recht.
+
 ## 27.11.2026 – 2.18.43: Inhalt – Kapitel „Lage von Gerade und Ebene“ und drei neue Abi-Prüfungen
 
 - **Neues Kapitel** (angezeigt 18, intern 28, `TourEleven.kt`): 8 Aufgaben (Gerade–Ebene: parallel/schneidet/liegt in; Parameter a; zwei Ebenen: identisch/parallel; Parameter k; Abi-Check Schnittgerade) mit neuer Theorie-Karte `lage-ebene` samt Formelkasten; Kachel „Lage von Gerade und Ebene“ aus „Kommt bald“ entfernt, neu: „Geraden- und Ebenenscharen“. Ab Kapitel 7 sind die ersten 2 Aufgaben frei.

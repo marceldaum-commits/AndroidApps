@@ -10,6 +10,8 @@ bitte vor dem Veröffentlichen von einer Datenschutz-Fachperson prüfen lassen (
 Raumlicht kommt ohne Anmeldung, ohne Werbung und ohne Auswertung des Nutzungsverhaltens aus. Der Spielstand (gelöste Aufgaben, Sterne, Einstellungen)
 wird ausschließlich auf dem Gerät bzw. im Browser gespeichert und nicht an uns übertragen.
 
+Bist du mindestens 16 Jahre alt, kannst du in die in dieser Erklärung genannten Verarbeitungen selbst einwilligen; unter 16 willigen deine Eltern ein (Art. 8 DSGVO). *[Satz von Recht V83, 01.12.2026; Käufe und Zahlungen bleiben bei den Eltern.]*
+
 Eine Verbindung ins Internet baut die App nur in diesen Fällen auf:
 
 1. **Updates.** Die WebApp lädt ihre Dateien von unserem Server. Die Android-App aus dem Play Store wird über Google Play aktualisiert; die direkt von uns
@@ -41,8 +43,7 @@ Angaben zum Browser bzw. zur App) in seinen Protokollen. *[Speicherdauer und Rec
    *Alter:* Der Tutor läuft ohne Konto und ohne Namen; der Kauf des KI-Abi-Passes liegt hinter dem Eltern-Tor („Für Erwachsene“). Keine Altersabfrage (Recht V46a).
    *Kein OpenAI:* Seit 2.18.39 gibt es in Raumlicht keine Anbindung an OpenAI mehr.
    Der KI-Abi-Pass wird wie Raumlicht Pro im Shop gekauft; die Fassung aus dem Google Play Store enthält den KI-Tutor nicht.
-5. **Anonyme Nutzungszählung (ab 2.18.22, abschaltbar in den Einstellungen).** Um zu sehen, welche Teile der App genutzt werden, meldet die WebApp unserem Server
-   `trainer.mathenachhilfe-online.com` einzelne Ereignisse: dass die App geöffnet wurde, dass eine Aufgabe gestartet oder geschafft oder eine Theorie-Karte geöffnet wurde (jeweils nur mit dem Themengebiet, nicht mit der Aufgabe), dass die Seite zu Raumlicht Pro angesehen oder der Link zum Shop angetippt wurde, dass ein Code eingelöst wurde,
+5. **Anonyme Nutzungszählung (ab 2.18.22, abschaltbar in den Einstellungen).** Um zu sehen, welche Teile der App genutzt werden, meldet die WebApp ihrem eigenen Server (derselben Adresse, von der sie geladen wurde: `lernen.mathenachhilfe-online.com`, auf der Testseite `lernen-test.mathenachhilfe-online.com`; seit 2.18.44) einzelne Ereignisse: dass die App geöffnet wurde, dass eine Aufgabe gestartet oder geschafft oder eine Theorie-Karte geöffnet wurde (jeweils nur mit dem Themengebiet, nicht mit der Aufgabe), dass die Seite zu Raumlicht Pro angesehen oder der Link zum Shop angetippt wurde, dass ein Code eingelöst wurde,
    dass ein Hinweis auf unsere Nachhilfe angezeigt oder der Link zur Probestunde bzw. zu den Lern-Geschenken angetippt wurde. Übertragen werden nur der Name der App, ihre Version, die Art des Ereignisses,
    der Ort in der App und gegebenenfalls das Themengebiet (z. B. „Vektoren“) – **keine Kennung, kein Cookie, keine Gerätedaten, kein Lernstand.** Der Server führt daraus nur Tageszähler und speichert für diese
    Aufrufe keine IP-Adressen. *[Rechtsgrundlage eintragen; bestätigen, dass das Zugriffsprotokoll für diesen Pfad abgeschaltet ist.]*

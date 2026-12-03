@@ -2,6 +2,16 @@
 
 Neueste oben. Vorschläge; verbindlich wird erst der Plan des Leitstands.
 
+## 01.12.2026 (Wochenrunde, Beitrag bis 17 Uhr Berlin)
+
+**Stand:** live 2.18.34; test 2.18.44 (28.11.2026): 107 Aufgaben in 18 Kapiteln, 11 Abi-Prüfungen; KI-Kennzeichnung maschinenlesbar (K4), DSE 10e Fassung 0.3 freigegeben, Zählung am eigenen Host (Marcel 27.11.), Nova/OpenAI raus.
+**Vorschlag Di 01.12.:** Kapitel „Körper im Raum“ (8 Aufgaben mit Theorie) und 2 weitere Abi-Prüfungen (dann 13).
+**Vorschlag Fr 04.12.:** Kapitel „Geraden- und Ebenenscharen“ (8 Aufgaben), 2 Abi-Prüfungen (dann 15), Familien-Speicher auf „ab 16 allein“ umstellen (V83, nur test), Korrekturen.
+**Ideen:** Schrittweises Gauß-Verfahren zum Zuschauen; Körper-Baukasten zum Zusammenstecken.
+**Überschneidungen:** LGS (Mathe-Trainer 2×2, Raumlicht 3×3 räumlich); „Körper im Raum“ wurde von Mathe-Trainer/KurvenFlug übernommen, nur Raumlicht baut es als Kapitel.
+**Abgeben:** nichts. **Übernehmen:** V83 „Ab 16 allein“ (Familien-Speicher), Tonstudio-Anbindung sobald Stimmen/Hörprobe stehen.
+**V83 (Recht, 01.12.):** Käufe bleiben hinter dem Eltern-Tor für alle unter 18; Einwilligungen ab 16 allein, darunter Eltern. Rückmeldung steht in postfach/leitstand.md.
+
 ## 24.11.2026 (Wochenrunde, Beitrag bis 17 Uhr)
 
 **Stand:** Live (Leitstand) 2.18.34. Auf test: 2.18.39 (24.11.) – neue Startanimation mit dem gemeinsamen Logo, PC-Ansicht, Kopplung lösen mit Altersfrage und Vermerk (V26), Zählpunkt „umzug“, alles zu „Nova“/OpenAI entfernt, Datenschutz-Link; Recht hat mit Auflagen freigegeben (V46). 2.18.40 (24.11.) wird gerade auf test gebracht: neues Kapitel „Gleichungssysteme & Gauß“ (7 Aufgaben, drei Ebenen im Raum) und 4 neue Abi-Prüfungen (Dachfläche, Baukran, Heißluftballon, Wasserrutsche; jetzt 8). Alle Ergebnisse unabhängig nachgerechnet getestet. Vorlesen bleibt AUS bis die Stimmen aus dem eigenen Tonstudio da sind.
