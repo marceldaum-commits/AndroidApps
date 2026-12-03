@@ -9,6 +9,14 @@
 
 
 
+## 2.4.1 – Hinweis-Diät (Recht V91l frei), 03.12.2026, test
+- Umgesetzt wie von Recht freigegeben (Liste 19 Stellen): kurze Zeilen + „Mehr dazu →“ auf Plus-Seite, Laden, Einstellungen, Zählung, Eltern-Kopplung, Vorlesen/Ton, Install-Karte, Quasselquest-Hinweis. Ziele: /gut-zu-wissen/ (Seitenanfang, bis die Anker live sind) und DSE #wissensgarten / #vorlesen.
+- Unverändert: Preise inkl. MwSt. + Laufzeit, Kaufknöpfe, Eltern-Tor, „🤖 KI-generierte Stimme“, V15-Hinweis, V6/10k-Pflichttext.
+- „Ende-zu-Ende“ entfernt (Eltern-Kopplung, in-App-DSE-Text, Web-DSE-Kopie, Code-Kommentar). „keine fremde Werbung“ statt „keine Werbung“.
+- Eltern-Tor-Fehlertext nach Standard. Quasselquest-Hinweis ohne Preis/Pro.
+- Bildschirmfotos nachher in screenshots/ (vorher = Stand 2.4.0 im Git-Verlauf). Tests grün.
+- Rechtsbezug: ja (V91l, V45d)
+
 ## 2.4.0 – Eigene KI-Stimme, V15, flüssiger Garten (24./25.11.2026, test)
 - **Rechtsbezug: ja** (10g, V10 neu, V13/V36 Kennzeichnung, V15 Probestunde).
 - **OpenAI/Nova raus:** `/jetzt` wird nie mehr angefragt (Web und Android liefern 404 → still die Gerätestimme); alle sichtbaren Texte, Datenschutzerklärung (web/datenschutz), Lizenzliste, Kennzeichnung heißen jetzt „🤖 KI-generierte Stimme“ (Wortlaut V13 steht noch aus). Die App lädt weiter die alten Dateien unter `/nova/`, bis das Tonstudio liefert; Umstellung am Fr 27.11. oder Abschalten der Server-Dateien am 01.12. (Leitstand einverstanden).
