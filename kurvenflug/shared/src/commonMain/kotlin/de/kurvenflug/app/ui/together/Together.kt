@@ -169,13 +169,11 @@ fun ParentScreen(player: Profile, w: WeekSummary, dayLabels: List<String>, onBac
                 Section("📚 Geübte Themen", if (w.topics.isEmpty()) listOf("Diese Woche noch nichts – vielleicht gemeinsam die Tagesmission spielen?")
                     else w.topics.map { (c, n) -> "${c.emoji} ${c.title} (${c.grades}) – $n× gespielt" }, Q.Cyan)
                 Section("🤝 Hier täte Hilfe gut", if (w.needsHelp.isEmpty()) listOf("Nichts – alles, woran es gehangen hat, wurde inzwischen geschafft. 👍")
-                    else w.needsHelp.map { "${it.emoji} ${it.title}: mehrere Versuche, noch nicht geschafft. Am besten lässt man sich die Aufgabe vom Kind erklären – " +
-                        "laut erklären hilft oft schon. Nach 3 Versuchen bietet Volt einen Rechenweg an." }, Q.Orange)
+                    else w.needsHelp.map { "${it.emoji} ${it.title}: Vom Kind erklären lassen hilft. Nach 3 Versuchen bietet Volt einen Rechenweg an." }, Q.Orange)
                 Section("🌟 Läuft richtig gut", if (w.strong.isEmpty()) listOf("Noch zu wenig gespielt für eine Aussage.")
                     else w.strong.map { "${it.emoji} ${it.title} – meist beim ersten Versuch richtig gerechnet" }, Q.Green)
                 parent?.let { ParentExtras(it, w, player.name) }
-                Text("Hinweis: Die Übersicht bleibt auf diesem Gerät. Kurvenflug zählt nur Level, Versuche und Dauer – keine Standorte. " +
-                    "Pausen sind völlig in Ordnung; es gibt keine Serien, die verfallen.",
+                Text("Die Übersicht bleibt auf diesem Gerät. Pausen sind in Ordnung. Mehr dazu in der Datenschutzerklärung.",
                     color = Q.Muted, style = MaterialTheme.typography.bodySmall)
                 if (parent != null) Footer(parent.onOpen)
             }
@@ -292,13 +290,12 @@ private fun ParentExtras(p: ParentArea, w: WeekSummary, nick: String) {
             .clip(RoundedCornerShape(16.dp)).background(Q.Panel).border(1.5.dp, Q.Cyan.copy(alpha = 0.5f), RoundedCornerShape(16.dp)).padding(14.dp),
             verticalArrangement = Arrangement.spacedBy(8.dp)) {
             Text(when (reason) {
-                de.kurvenflug.core.model.ParentOffers.Reason.EXAM -> "Hinweis: Bei euch steht eine Klassenarbeit an. Wenn ihr persönliche Unterstützung möchtet: " +
-                    "Unser Angebot – eine kostenlose, unverbindliche Probestunde Online-Nachhilfe."
+                de.kurvenflug.core.model.ParentOffers.Reason.EXAM -> de.kurvenflug.core.model.ParentOffers.EXAM_HINT_TEXT
                 else -> de.kurvenflug.core.model.ParentOffers.parentHintText("„${topicCh?.title}“", nick)
             }, color = Q.Text, style = MaterialTheme.typography.bodySmall)
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
                 Button(onClick = { sfx?.play(Sound.TAP); p.onCountAt("probestunde_klick", hintPlace, null); p.onOpen(de.kurvenflug.core.model.ParentOffers.trialLesson(reason)) },
-                    colors = ButtonDefaults.buttonColors(containerColor = Q.Cyan, contentColor = Q.Space)) { Text("Probestunde anfragen", fontWeight = FontWeight.Bold) }
+                    colors = ButtonDefaults.buttonColors(containerColor = Q.Cyan, contentColor = Q.Space)) { Text("Mehr dazu →", fontWeight = FontWeight.Bold) }
                 TextButton(onClick = { sfx?.play(Sound.TICK); p.onHideHint() }) { Text("Solche Hinweise ausblenden", color = Q.Muted) }
             }
         }
@@ -349,8 +346,7 @@ private fun ParentExtras(p: ParentArea, w: WeekSummary, nick: String) {
     Row(Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)).background(Q.Panel).padding(14.dp), verticalAlignment = Alignment.CenterVertically) {
         Column(Modifier.weight(1f)) {
             Text("📊 Anonyme Nutzungszählung (hilft uns, die App zu verbessern)", fontWeight = FontWeight.Bold, color = Q.Text)
-            Text("Gezählt wird nur, wie oft etwas passiert (z. B. Start, Level geschafft, Theorie geöffnet) – ohne Kennung, ohne IP, ohne Namen " +
-                "oder Spielstand. Auf dem Gerät wird dafür nichts gespeichert außer diesem Schalter.", color = Q.Muted, style = MaterialTheme.typography.labelSmall)
+            Text("Nur anonyme Zahlen wie „App geöffnet“, kein Name; jederzeit ausschaltbar. Mehr dazu in der Datenschutzerklärung (10h).", color = Q.Muted, style = MaterialTheme.typography.labelSmall)
         }
         Switch(p.counting, { sfx?.play(Sound.TICK); p.onCounting(it) })
     }
@@ -374,8 +370,7 @@ private fun PairCard(p: ParentArea) {
     Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)).background(Q.Panel).border(1.5.dp, Q.Violet.copy(alpha = 0.5f), RoundedCornerShape(16.dp)).padding(14.dp),
         verticalArrangement = Arrangement.spacedBy(8.dp)) {
         Text("📱 Eltern-Handy koppeln", fontWeight = FontWeight.Bold, color = Q.Violet)
-        Text("Auf deinem eigenen Handy siehst du Lernzeit, Stärken und wo es hakt – ohne Konto. Der Bericht ist Ende-zu-Ende " +
-            "verschlüsselt: Der Schlüssel steckt nur im Link bzw. QR-Code und geht nie an unseren Server.", color = Q.Muted, style = MaterialTheme.typography.labelSmall)
+        Text("Eltern sehen den Fortschritt auf ihrem Handy – ohne Konto, verschlüsselt. Link nur an Eltern geben: Wer ihn hat, kann den Bericht lesen.", color = Q.Muted, style = MaterialTheme.typography.labelSmall)
         if (link.isEmpty()) {
             OutlinedTextField(nick, { nick = it.take(30) }, label = { Text("Spitzname für den Bericht (freiwillig)") }, singleLine = true, modifier = Modifier.fillMaxWidth())
             Button(onClick = { sfx?.play(Sound.TAP); p.onPair(nick.trim()) },
@@ -388,8 +383,7 @@ private fun PairCard(p: ParentArea) {
                     Text("Link teilen", fontWeight = FontWeight.Bold) }
                 TextButton(onClick = { sfx?.play(Sound.TICK); confirmOff = true }) { Text("Kopplung aufheben", color = Q.Muted) }
             }
-            Text("Der Bericht wird nach dem Üben aktualisiert (höchstens alle 10 Minuten). Bei gekoppeltem Eltern-Handy wird zusätzlich eine " +
-                "Ende-zu-Ende-verschlüsselte Sicherung des Lernstands gespeichert (siehe Datenschutzerklärung 10i) – so geht auf einem neuen Gerät nichts verloren.",
+            Text("Dein Lernstand wird zusätzlich verschlüsselt gesichert. Mehr dazu in der Datenschutzerklärung (10i).",
                 color = Q.Muted, style = MaterialTheme.typography.labelSmall)
         }
     }
@@ -424,8 +418,7 @@ private fun RestoreCard(p: ParentArea) {
     Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)).background(Q.Panel).clickable(enabled = !open) { sfx?.play(Sound.TICK); open = true }.padding(14.dp),
         verticalArrangement = Arrangement.spacedBy(8.dp)) {
         Text("♻️ Fortschritt wiederherstellen", fontWeight = FontWeight.Bold, color = Q.Text)
-        Text("Neues Gerät oder Browserdaten gelöscht? Mit dem Kopplungs-Link (auf der Eltern-Seite: „Neues Gerät des Kindes? Fortschritt übertragen“) " +
-            "holst du den gesicherten Lernstand zurück.", color = Q.Muted, style = MaterialTheme.typography.labelSmall)
+        Text("Neues Gerät? Mit dem Kopplungs-Link holst du den Lernstand zurück.", color = Q.Muted, style = MaterialTheme.typography.labelSmall)
         androidx.compose.animation.AnimatedVisibility(open) {
             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 OutlinedTextField(link, { link = it; result = null }, label = { Text("Kopplungs-Link einfügen") }, singleLine = true, modifier = Modifier.fillMaxWidth())

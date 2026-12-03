@@ -80,24 +80,13 @@ fun SettingsScreen(
                 Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                     Text("Für Eltern & Lehrkräfte", style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.primary)
                     val shop = de.kurvenflug.app.LocalPro.current.locking
-                    if (shop) Text("KurvenFlug ist kostenlos (alle Kapitel, Klasse 5–10). Optional gibt es „Kurvenflug Pro“ als Einmalkauf ohne Abo " +
-                        "(Extrem-Stufen, Andromeda, mehr Spieler). Kaufen kann man nur nach einer Frage für Erwachsene.", style = MaterialTheme.typography.bodySmall)
-                    val nova = readAloudAvailable
-                    Text(if (platform.isWeb) "Kurvenflug speichert den Spielstand nur hier in diesem Browser. Keine Anmeldung, keine Werbung, " +
-                        "keine Spieldaten an einen Server." + (if (nova) " Nur das Vorlesen (abschaltbar) lädt Audiodateien von unserem Server." else "") +
-                        " Bei gekoppeltem Eltern-Handy wird zusätzlich eine Ende-zu-Ende-verschlüsselte Sicherung des Lernstands gespeichert (siehe Datenschutzerklärung 10i)." +
-                        " Neue Versionen lädt die Seite von selbst."
-                        else if (!platform.selfUpdate) "Kurvenflug speichert nur den Spielstand auf diesem Gerät. Keine Anmeldung, keine Werbung. " +
-                        (if (nova) "Ins Internet geht die App nur für die Vorlese-Stimme (abschaltbar). " else "Es gehen keine Spieldaten ins Internet. ") +
-                        "Neue Versionen kommen über Google Play."
-                        else "Kurvenflug speichert nur den Spielstand auf diesem Gerät. Keine Anmeldung, keine Werbung. " +
-                        (if (nova) "Ins Internet geht die App nur, um nach Updates zu schauen und für die Vorlese-Stimme (beides abschaltbar)."
-                        else "Ins Internet geht die App nur, um nach Updates zu schauen (abschaltbar)."), style = MaterialTheme.typography.bodySmall)
-                    Text("Inhalte: Koordinaten, Brüche und Kommazahlen, Winkel, Maßstab (Kl. 5/6), Zuordnungen, Prozent und Zinseszins (Kl. 6–8), " +
-                        "lineare Funktionen und Gleichungssysteme (Kl. 7/8), Pythagoras (Kl. 8/9), quadratische Funktionen und Nullstellen (Kl. 9), " +
-                        "Trigonometrie, Potenzfunktionen, Sinus, Exponential- und Logarithmusfunktionen (Kl. 9/10). " +
-                        "Oberstufe: im Mathe-Trainer und in Raumlicht (siehe „Wie geht's weiter?“ in der Galaxie). Physik: gleichförmige und beschleunigte Bewegung, Reflexion, " +
-                        "Lichtbrechung, Energieerhaltung, schräger und waagerechter Wurf, Gravitation.", style = MaterialTheme.typography.bodySmall)
+                    if (shop) Text("Kostenlos für Klasse 5–10. Optional: Pro, Einmalkauf ohne Abo. Kauf nur nach der Frage für Erwachsene.", style = MaterialTheme.typography.bodySmall)
+                    Text(if (platform.isWeb) "Spielstand nur in diesem Browser, keine Anmeldung, keine fremde Werbung. Mehr dazu in der Datenschutzerklärung." +
+                        (if (readAloudAvailable) " Nur das Vorlesen (abschaltbar) lädt Audiodateien von unserem Server." else "")
+                        else "Spielstand nur auf diesem Gerät, keine Anmeldung, keine fremde Werbung. Mehr dazu in der Datenschutzerklärung." +
+                        (if (platform.selfUpdate) " Die App schaut nach Updates (abschaltbar)." else " Neue Versionen kommen über Google Play."),
+                        style = MaterialTheme.typography.bodySmall)
+                    Text("Mathe Klasse 5–10 und Physik, sehen und fliegen. Die Kapitelliste steht auf der Startseite.", style = MaterialTheme.typography.bodySmall)
                 }
             }
             if (onReset != null) ResetCard(onReset)

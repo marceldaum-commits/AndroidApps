@@ -39,18 +39,20 @@ object ParentOffers {
     /** Probestunde anfragen (Recht V15: nur die Seite und die Quelle – kein Thema, keine Klasse) */
     fun trialLesson(reason: Reason = Reason.STUCK): String =
         "$PROBESTUNDE?src=kurvenflug-" + (if (reason == Reason.EXAM) "klassenarbeit" else "elternbericht")
-    /** Link des Tipps für Kl. 9–10 (ohne Tor) */
+    /** Link des Tipps für Kl. 9–10 (hinter dem Eltern-Tor, Recht V91k) */
     const val KID_TIP_LINK = "$PROBESTUNDE?src=kurvenflug-tipp"
 
     /** Kinder-Tipp nur in Klasse 9–10, höchstens 1× pro Woche, wegklickbar */
     fun kidTip(grade: Int?, today: Long, lastShown: Long, dismissedToday: Boolean = false): Boolean =
         grade != null && grade in 9..10 && !dismissedToday && (lastShown == 0L || lastShown == today || today - lastShown >= KID_TIP_PAUSE_DAYS)
-    const val KID_TIP_TEXT = "Tipp: Wenn ein Thema länger hakt, kann eine persönliche Erklärung helfen. Mit deinen Eltern könnt ihr bei uns eine kostenlose, unverbindliche Probestunde anfragen."
-    const val KID_HELP_TEXT = "Du kommst hier gerade nicht weiter? Das ist okay. Probier eine leichtere Stufe oder schau dir die Erklärung noch einmal an. Und du kannst jederzeit deine Eltern oder deine Lehrkraft fragen."
+    const val KID_TIP_TEXT = "Für Eltern: Infos zur kostenlosen Probestunde →"
+    const val KID_HELP_TEXT = "Hakt es? Probier eine leichtere Stufe oder die Erklärung. Du kannst auch Eltern oder Lehrkraft fragen."
     /** Hinweis für Eltern (Recht V15, Wortlaut genau so) */
     fun parentHintText(topic: String, nick: String) =
-        "Hinweis: In $topic hat $nick in den letzten Wochen öfter Schwierigkeiten. Das ist normal und lässt sich üben – die App zeigt dazu passende Übungen. " +
-            "Wenn ihr persönliche Unterstützung möchtet: Unser Angebot – eine kostenlose, unverbindliche Probestunde Online-Nachhilfe."
+        "$nick hakt bei $topic. Das ist normal und lässt sich üben. Persönliche Hilfe: eine kostenlose Probestunde."
+
+    /** Hinweis „Klassenarbeit bald“ (gekürzt, Recht V91k) */
+    const val EXAM_HINT_TEXT = "Klassenarbeit in Sicht? Persönliche Hilfe: eine kostenlose Probestunde."
 
     /** Warum der Hinweis kommt */
     enum class Reason { STUCK, EXAM }
