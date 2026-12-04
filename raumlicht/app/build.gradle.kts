@@ -22,10 +22,10 @@ android {
         applicationId = "de.raumlicht.app"
         minSdk = 26
         targetSdk = 36
-        versionCode = 105
-        versionName = "2.18.46"
+        versionCode = 106
+        versionName = "2.18.47"
         // Datum dieser Version – bei jeder Auslieferung zusammen mit versionName anpassen (steht auch im CHANGELOG)
-        buildConfigField("String", "VERSION_DATE", "\"03.12.2026\"")
+        buildConfigField("String", "VERSION_DATE", "\"04.12.2026\"")
     }
 
     // Zwei Fassungen derselben App (gleicher Paketname, gleicher Schlüssel):

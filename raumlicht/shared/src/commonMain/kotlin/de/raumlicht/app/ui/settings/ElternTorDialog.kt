@@ -67,3 +67,22 @@ fun ElternTorDialog(onSolved: () -> Unit, onCancel: () -> Unit, random: Random =
         }
     }
 }
+
+/** Altersfrage vor dem Familien-Speicher (V83): „Ja“ geht direkt weiter, „Nein“ führt zum Eltern-Tor. Beide Knöpfe gleich gestaltet, keine Vorauswahl; die Antwort wird nicht gespeichert. */
+@Composable
+fun FamilieAlterDialog(onYes: () -> Unit, onNo: () -> Unit, onCancel: () -> Unit) {
+    val sfx = LocalSfx.current
+    Box(Modifier.fillMaxSize().background(Color.Black.copy(alpha = 0.72f)).pointerInput(Unit) { detectTapGestures { } }.systemBarsPadding().testTag("familie-alter"), contentAlignment = Alignment.Center) {
+        Column(Modifier.widthIn(max = 380.dp).fillMaxWidth().padding(16.dp).clip(RoundedCornerShape(22.dp)).background(Q.Deep).border(1.5.dp, Q.Cyan.copy(alpha = 0.7f), RoundedCornerShape(22.dp)).padding(18.dp),
+            horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            Text(de.raumlicht.core.model.Familie.AGE_ASK, Modifier.testTag("familie-alter-frage"), color = Q.Text, fontWeight = FontWeight.Bold, fontSize = 16.sp, lineHeight = 21.sp)
+            Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                Box(Modifier.weight(1f).heightIn(min = 48.dp).testTag("familie-alter-ja").clip(RoundedCornerShape(14.dp)).background(Q.Panel).border(1.dp, Q.Cyan, RoundedCornerShape(14.dp))
+                    .clickable { sfx?.play(Sound.TAP); onYes() }.padding(10.dp), contentAlignment = Alignment.Center) { Text(de.raumlicht.core.model.Familie.AGE_YES, color = Q.Text, fontSize = 14.sp, fontWeight = FontWeight.Bold) }
+                Box(Modifier.weight(1f).heightIn(min = 48.dp).testTag("familie-alter-nein").clip(RoundedCornerShape(14.dp)).background(Q.Panel).border(1.dp, Q.Cyan, RoundedCornerShape(14.dp))
+                    .clickable { sfx?.play(Sound.TAP); onNo() }.padding(10.dp), contentAlignment = Alignment.Center) { Text(de.raumlicht.core.model.Familie.AGE_NO, color = Q.Text, fontSize = 14.sp, fontWeight = FontWeight.Bold) }
+            }
+            Text("Abbrechen", Modifier.testTag("familie-alter-abbrechen").clip(RoundedCornerShape(10.dp)).clickable(onClick = onCancel).padding(12.dp), color = Q.Muted, fontSize = 13.sp)
+        }
+    }
+}

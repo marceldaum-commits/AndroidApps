@@ -7858,6 +7858,470 @@
    ]
   },
   {
+   "id": "0fada21c86ee0601b38c",
+   "sprache": "de",
+   "text": "In der Lichtorgel hängt eine ganze Schar von Strahlen und Scheiben. Ein Regler a verändert sie – du findest den Wert, der passt.",
+   "sprechtext": "In der Lichtorgel hängt eine ganze Schar von Strahlen und Scheiben. Ein Regler a verändert sie, du findest den Wert, der passt.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/0fada21c86ee0601b38c.mp3"
+    }
+   ]
+  },
+  {
+   "id": "ebda0a4a468715c6736e",
+   "sprache": "de",
+   "text": "Immer dasselbe Verfahren: die gewünschte Eigenschaft als Gleichung mit a aufschreiben (Skalarprodukt null, Punktprobe, Vielfaches) und nach a lösen.",
+   "sprechtext": "Immer dasselbe Verfahren: die gewünschte Eigenschaft als Gleichung mit a aufschreiben, Skalarprodukt null, Punktprobe, Vielfaches, und nach a lösen.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/ebda0a4a468715c6736e.mp3"
+    }
+   ]
+  },
+  {
+   "id": "9014f8ad22d53407d1cb",
+   "sprache": "de",
+   "text": "Danach die Probe: Passt a wirklich in allen Zeilen?",
+   "sprechtext": "Danach die Probe: Passt a wirklich in allen Zeilen?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/9014f8ad22d53407d1cb.mp3"
+    }
+   ]
+  },
+  {
+   "id": "48925783058854295d7a",
+   "sprache": "de",
+   "text": "Alle Strahlen g_a starten im Ursprung, nur die zweite Richtungszahl a ist frei. Für welches a läuft g_a parallel zur Scheibe E (und nicht in ihr)?",
+   "sprechtext": "Alle Strahlen ga starten im Ursprung, nur die zweite Richtungszahl a ist frei. Für welches a läuft ga parallel zur Scheibe E, und nicht in ihr?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/48925783058854295d7a.mp3"
+    }
+   ]
+  },
+  {
+   "id": "539c90e7c1baf90efad1",
+   "sprache": "de",
+   "text": "Parallel heißt n⃗ · d⃗ = 0. Setze n⃗ = (1|2|−1) und d⃗ = (3|a|1) ein und löse nach a.",
+   "sprechtext": "Parallel heißt n mal d gleich null. Setze n gleich eins, zwei, minus eins und d gleich drei, a, eins ein und löse nach a.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/539c90e7c1baf90efad1.mp3"
+    }
+   ]
+  },
+  {
+   "id": "0556e1224a49f0416300",
+   "sprache": "de",
+   "text": "a = −1 – dann steht d⃗ senkrecht auf n⃗, und der Ursprung liegt nicht in E: echt parallel.",
+   "sprechtext": "a gleich minus eins, dann steht d senkrecht auf n, und der Ursprung liegt nicht in E: echt parallel.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/0556e1224a49f0416300.mp3"
+    }
+   ]
+  },
+  {
+   "id": "cf5ecbb7e5c9a583c927",
+   "sprache": "de",
+   "text": "Die Strahlen g_a starten im Ursprung. Für welches a trifft g_a den Punkt P(4|2|4)?",
+   "sprechtext": "Die Strahlen ga starten im Ursprung. Für welches a trifft ga den Punkt P vier, zwei, vier?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/cf5ecbb7e5c9a583c927.mp3"
+    }
+   ]
+  },
+  {
+   "id": "a68134993357f8960321",
+   "sprache": "de",
+   "text": "P auf g_a heißt: (a·t | t | 2t) = (4|2|4). Die zweite Zeile verrät t.",
+   "sprechtext": "P auf ga heißt: a mal t, t, zwei t gleich vier, zwei, vier. Die zweite Zeile verrät t.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/a68134993357f8960321.mp3"
+    }
+   ]
+  },
+  {
+   "id": "b00185d19c0a017a013b",
+   "sprache": "de",
+   "text": "a = 2 – t = 2 passt in allen drei Zeilen.",
+   "sprechtext": "a gleich zwei, t gleich zwei passt in allen drei Zeilen.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/b00185d19c0a017a013b.mp3"
+    }
+   ]
+  },
+  {
+   "id": "aac3f9ea5cb20d94ec0b",
+   "sprache": "de",
+   "text": "Die Zahl a ist größer. Rechne noch einmal nach.",
+   "sprechtext": "Die Zahl a ist größer. Rechne noch einmal nach.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/aac3f9ea5cb20d94ec0b.mp3"
+    }
+   ]
+  },
+  {
+   "id": "77a8c40bbced04b2bfef",
+   "sprache": "de",
+   "text": "Die Zahl a ist größer. Rechne noch einmal nach. Tipp gefällig? 💡",
+   "sprechtext": "Die Zahl a ist größer. Rechne noch einmal nach. Tipp gefällig?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/77a8c40bbced04b2bfef.mp3"
+    }
+   ]
+  },
+  {
+   "id": "2c0f61967a9ef4f8d1d6",
+   "sprache": "de",
+   "text": "Die Strahlen g_a starten in (1|1|1). Für welches a steht g_a senkrecht auf dem Mast mit Richtung w⃗ = (1|1|−5)?",
+   "sprechtext": "Die Strahlen ga starten in eins, eins, eins. Für welches a steht ga senkrecht auf dem Mast mit Richtung w gleich eins, eins, minus fünf?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/2c0f61967a9ef4f8d1d6.mp3"
+    }
+   ]
+  },
+  {
+   "id": "a6bdade990633186b266",
+   "sprache": "de",
+   "text": "Senkrecht heißt: Skalarprodukt der Richtungen ist null. d⃗ · w⃗ = 0.",
+   "sprechtext": "Senkrecht heißt: Skalarprodukt der Richtungen ist null. d mal w gleich null.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/a6bdade990633186b266.mp3"
+    }
+   ]
+  },
+  {
+   "id": "5a0ae71c1bcd4f8c2af3",
+   "sprache": "de",
+   "text": "a = 3 – das Skalarprodukt ist null: senkrecht.",
+   "sprechtext": "a gleich drei, das Skalarprodukt ist null: senkrecht.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/5a0ae71c1bcd4f8c2af3.mp3"
+    }
+   ]
+  },
+  {
+   "id": "9fc562465f178121e4b3",
+   "sprache": "de",
+   "text": "Die Scheiben E_a unterscheiden sich in der Zahl vor x₂. Für welches a geht E_a durch den Punkt P(1|2|2)?",
+   "sprechtext": "Die Scheiben Ea unterscheiden sich in der Zahl vor x zwei. Für welches a geht Ea durch den Punkt P eins, zwei, zwei?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/9fc562465f178121e4b3.mp3"
+    }
+   ]
+  },
+  {
+   "id": "2f5cc64f917db043d080",
+   "sprache": "de",
+   "text": "P einsetzen: 1 + a · 2 + 2 = 11. Dann nach a lösen.",
+   "sprechtext": "P einsetzen: eins plus a mal zwei plus zwei gleich elf. Dann nach a lösen.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/2f5cc64f917db043d080.mp3"
+    }
+   ]
+  },
+  {
+   "id": "57ffb5f2461ec4c51548",
+   "sprache": "de",
+   "text": "a = 4 – P liegt in der Scheibe.",
+   "sprechtext": "a gleich vier, P liegt in der Scheibe.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/57ffb5f2461ec4c51548.mp3"
+    }
+   ]
+  },
+  {
+   "id": "1bfcdf407b9e57036b3e",
+   "sprache": "de",
+   "text": "Für welches a ist E_a parallel zur festen Scheibe F (und nicht dieselbe)?",
+   "sprechtext": "Für welches a ist Ea parallel zur festen Scheibe F, und nicht dieselbe?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/1bfcdf407b9e57036b3e.mp3"
+    }
+   ]
+  },
+  {
+   "id": "6b7638753d807b1b587a",
+   "sprache": "de",
+   "text": "Parallel heißt: n⃗_a ist ein Vielfaches von n⃗_F. Die Zahlen 2 und 1 stimmen schon überein – also muss auch a gleich der ersten Zahl von F sein.",
+   "sprechtext": "Parallel heißt: na ist ein Vielfaches von nF. Die Zahlen zwei und eins stimmen schon überein, also muss auch a gleich der ersten Zahl von F sein.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/6b7638753d807b1b587a.mp3"
+    }
+   ]
+  },
+  {
+   "id": "8dfe85de267aba8316eb",
+   "sprache": "de",
+   "text": "a = 6 – gleiche Richtung, verschobene Scheibe.",
+   "sprechtext": "a gleich sechs, gleiche Richtung, verschobene Scheibe.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/8dfe85de267aba8316eb.mp3"
+    }
+   ]
+  },
+  {
+   "id": "fe2beb4706025d42fafb",
+   "sprache": "de",
+   "text": "Für welches a stehen E_a und F senkrecht aufeinander?",
+   "sprechtext": "Für welches a stehen Ea und F senkrecht aufeinander?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/fe2beb4706025d42fafb.mp3"
+    }
+   ]
+  },
+  {
+   "id": "f9895c12d41646449159",
+   "sprache": "de",
+   "text": "Zwei Ebenen stehen senkrecht, wenn ihre Normalenvektoren senkrecht stehen: n⃗_a · n⃗_F = 0.",
+   "sprechtext": "Zwei Ebenen stehen senkrecht, wenn ihre Normalenvektoren senkrecht stehen: na mal nF gleich null.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/f9895c12d41646449159.mp3"
+    }
+   ]
+  },
+  {
+   "id": "361440da9bd5c6b6d2fd",
+   "sprache": "de",
+   "text": "a = 5 – die Normalenvektoren stehen senkrecht, also auch die Scheiben.",
+   "sprechtext": "a gleich fünf, die Normalenvektoren stehen senkrecht, also auch die Scheiben.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/361440da9bd5c6b6d2fd.mp3"
+    }
+   ]
+  },
+  {
+   "id": "31be1eeb75a910fb3746",
+   "sprache": "de",
+   "text": "Der Strahl g_a startet in A(2|1|0), und A liegt schon in der Scheibe E. Für welches a liegt ganz g_a in E?",
+   "sprechtext": "Der Strahl ga startet in A zwei, eins, null, und A liegt schon in der Scheibe E. Für welches a liegt ganz ga in E?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/31be1eeb75a910fb3746.mp3"
+    }
+   ]
+  },
+  {
+   "id": "057142043a62259e66b0",
+   "sprache": "de",
+   "text": "A liegt in E (Punktprobe). Dann liegt g_a in E genau dann, wenn n⃗ · d⃗ = 0.",
+   "sprechtext": "A liegt in E, Punktprobe. Dann liegt ga in E genau dann, wenn n mal d gleich null.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/057142043a62259e66b0.mp3"
+    }
+   ]
+  },
+  {
+   "id": "d2eba5b21b746d80fb1e",
+   "sprache": "de",
+   "text": "a = −2 – der Strahl bleibt in der Scheibe.",
+   "sprechtext": "a gleich minus zwei, der Strahl bleibt in der Scheibe.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/d2eba5b21b746d80fb1e.mp3"
+    }
+   ]
+  },
+  {
+   "id": "4732a627d8909bf05faa",
+   "sprache": "de",
+   "text": "Die Scheiben E_a hängen im Raum. Für welches a > 0 ist E_a genau 4 Einheiten vom Ursprung entfernt?",
+   "sprechtext": "Die Scheiben Ea hängen im Raum. Für welches a größer als null ist Ea genau vier Einheiten vom Ursprung entfernt?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/4732a627d8909bf05faa.mp3"
+    }
+   ]
+  },
+  {
+   "id": "f6f043662f992d7dbe58",
+   "sprache": "de",
+   "text": "Hessesche Normalform: d = |c| : |n⃗| mit |n⃗| = √(a² + 4 + 4). Setze d = 4.",
+   "sprechtext": "Hessesche Normalform: d gleich Betrag von c durch Betrag von n mit Betrag von n gleich Wurzel aus a hoch zwei plus vier plus vier. Setze d gleich vier.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/f6f043662f992d7dbe58.mp3"
+    }
+   ]
+  },
+  {
+   "id": "c51a3b2b4f50f0879dd2",
+   "sprache": "de",
+   "text": "a = 1 – 12 : 3 = 4.",
+   "sprechtext": "a gleich eins, zwölf durch drei gleich vier.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/c51a3b2b4f50f0879dd2.mp3"
+    }
+   ]
+  },
+  {
    "id": "f9e1add4f7261c587f1c",
    "sprache": "de",
    "text": "Ein Zelt hat die Form einer quadratischen Pyramide mit A(1|1|0), B(5|1|0), C(5|5|0), D(1|5|0). Das Zelt ist 3 Längeneinheiten hoch.",
@@ -10738,6 +11202,406 @@
    ]
   },
   {
+   "id": "aa60646a859d97938cad",
+   "sprache": "de",
+   "text": "Eine Kuppel hat die Form einer Kugel um M(4|4|3) mit Radius 5. Der Boden ist die Ebene x₃ = 0.",
+   "sprechtext": "Eine Kuppel hat die Form einer Kugel um M vier, vier, drei mit Radius fünf. Der Boden ist die Ebene x drei gleich null.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/aa60646a859d97938cad.mp3"
+    }
+   ]
+  },
+  {
+   "id": "1f5ec0d43320490f0f80",
+   "sprache": "de",
+   "text": "Die Kugel schneidet den Boden in einem Kreis. Wo liegt sein Mittelpunkt F?",
+   "sprechtext": "Die Kugel schneidet den Boden in einem Kreis. Wo liegt sein Mittelpunkt F?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/1f5ec0d43320490f0f80.mp3"
+    }
+   ]
+  },
+  {
+   "id": "71bb37add0d64545fd04",
+   "sprache": "de",
+   "text": "F ist der Lotfußpunkt von M auf dem Boden: x₁ und x₂ von M, x₃ = 0.",
+   "sprechtext": "F ist der Lotfußpunkt von M auf dem Boden: x eins und x zwei von M, x drei gleich null.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/71bb37add0d64545fd04.mp3"
+    }
+   ]
+  },
+  {
+   "id": "689fe24c53b517abe388",
+   "sprache": "de",
+   "text": "Punktlandung bei (4|4|0)!",
+   "sprechtext": "Punktlandung bei vier, vier, null!",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/689fe24c53b517abe388.mp3"
+    }
+   ]
+  },
+  {
+   "id": "11a73f5ef25cb10b3b4d",
+   "sprache": "de",
+   "text": "Wie groß ist der Radius des Kreises, in dem die Kugel den Boden schneidet?",
+   "sprechtext": "Wie groß ist der Radius des Kreises, in dem die Kugel den Boden schneidet?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/11a73f5ef25cb10b3b4d.mp3"
+    }
+   ]
+  },
+  {
+   "id": "7863243efd1acac0c85f",
+   "sprache": "de",
+   "text": "Pythagoras im Dreieck M–F–Kreispunkt: ρ² = r² − d² mit d = Abstand von M zum Boden.",
+   "sprechtext": "Pythagoras im Dreieck M F, Kreispunkt: ρ hoch zwei gleich r hoch zwei minus d hoch zwei mit d gleich Abstand von M zum Boden.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/7863243efd1acac0c85f.mp3"
+    }
+   ]
+  },
+  {
+   "id": "04962dd40f4c54cf9b6b",
+   "sprache": "de",
+   "text": "4 Einheiten.",
+   "sprechtext": "vier Einheiten.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/04962dd40f4c54cf9b6b.mp3"
+    }
+   ]
+  },
+  {
+   "id": "39c808623cf1efa0b230",
+   "sprache": "de",
+   "text": "Im Punkt T(7|8|3) liegt eine Ebene tangential an der Kugel an. Sie hat die Gleichung 3x₁ + 4x₂ = c. Bestimme c.",
+   "sprechtext": "Im Punkt T sieben, acht, drei liegt eine Ebene tangential an der Kugel an. Sie hat die Gleichung drei x eins plus vier x zwei gleich c. Bestimme c.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/39c808623cf1efa0b230.mp3"
+    }
+   ]
+  },
+  {
+   "id": "e860b8727bae1ecb67b6",
+   "sprache": "de",
+   "text": "n⃗ = MT⃗ = (3|4|0) steht senkrecht auf der Berührebene. T einsetzen: c = n⃗ · T.",
+   "sprechtext": "n gleich MT gleich drei, vier, null steht senkrecht auf der Berührebene. T einsetzen: c gleich n mal T.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/e860b8727bae1ecb67b6.mp3"
+    }
+   ]
+  },
+  {
+   "id": "51a6a5f35190306061ba",
+   "sprache": "de",
+   "text": "c = 53 – die Ebene berührt die Kugel nur in T.",
+   "sprechtext": "c gleich dreiundfünfzig, die Ebene berührt die Kugel nur in T.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/51a6a5f35190306061ba.mp3"
+    }
+   ]
+  },
+  {
+   "id": "e0a69b445522328b8a94",
+   "sprache": "de",
+   "text": "Ein Strahler hängt im Punkt Q(7|4|3) in der Kuppel. Wie weit ist er von der Kuppelwand entfernt?",
+   "sprechtext": "Ein Strahler hängt im Punkt Q sieben, vier, drei in der Kuppel. Wie weit ist er von der Kuppelwand entfernt?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/e0a69b445522328b8a94.mp3"
+    }
+   ]
+  },
+  {
+   "id": "f07656201f36ed02aa85",
+   "sprache": "de",
+   "text": "Abstand zum Mittelpunkt ausrechnen und vom Radius abziehen.",
+   "sprechtext": "Abstand zum Mittelpunkt ausrechnen und vom Radius abziehen.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/f07656201f36ed02aa85.mp3"
+    }
+   ]
+  },
+  {
+   "id": "026a05c31ddb45c47dff",
+   "sprache": "de",
+   "text": "2 Einheiten.",
+   "sprechtext": "zwei Einheiten.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/026a05c31ddb45c47dff.mp3"
+    }
+   ]
+  },
+  {
+   "id": "5ee18a522f86204a25e0",
+   "sprache": "de",
+   "text": "Zwei Seile hängen im Raum: g: x⃗ = (1|1|2) + s · (1|0|0) und h: x⃗ = (2|3|6) + t · (0|1|0).",
+   "sprechtext": "Zwei Seile hängen im Raum: g: x gleich eins, eins, zwei plus s mal eins, null, null und h: x gleich zwei, drei, sechs plus t mal null, eins, null.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/5ee18a522f86204a25e0.mp3"
+    }
+   ]
+  },
+  {
+   "id": "1f80ece1baa3e712d8ed",
+   "sprache": "de",
+   "text": "Wie liegen die Seile zueinander? 0 = parallel, 1 = schneiden sich, 2 = windschief.",
+   "sprechtext": "Wie liegen die Seile zueinander? null gleich parallel, eins gleich schneiden sich, zwei gleich windschief.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/1f80ece1baa3e712d8ed.mp3"
+    }
+   ]
+  },
+  {
+   "id": "1416eac435faa08646a6",
+   "sprache": "de",
+   "text": "Sind die Richtungen Vielfache? Gibt es s und t mit g = h? Gleichsetzen: 1 + s = 2, 1 = 3 + t, 2 = 6.",
+   "sprechtext": "Sind die Richtungen Vielfache? Gibt es s und t mit g gleich h? Gleichsetzen: eins plus s gleich zwei, eins gleich drei plus t, zwei gleich sechs.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/1416eac435faa08646a6.mp3"
+    }
+   ]
+  },
+  {
+   "id": "5eeb35fef15d0eb040d0",
+   "sprache": "de",
+   "text": "2 – windschief: nicht parallel und ohne Schnittpunkt.",
+   "sprechtext": "zwei, windschief: nicht parallel und ohne Schnittpunkt.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/5eeb35fef15d0eb040d0.mp3"
+    }
+   ]
+  },
+  {
+   "id": "7e89f57f011bec3711ab",
+   "sprache": "de",
+   "text": "Unter welchem Winkel sind die Seile zueinander ausgerichtet (Winkel der Richtungen)?",
+   "sprechtext": "Unter welchem Winkel sind die Seile zueinander ausgerichtet, Winkel der Richtungen?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/7e89f57f011bec3711ab.mp3"
+    }
+   ]
+  },
+  {
+   "id": "ed67ea27591d7b5d6022",
+   "sprache": "de",
+   "text": "cos α = |u⃗ · v⃗| : (|u⃗| · |v⃗|).",
+   "sprechtext": "Kosinus Alpha gleich Betrag von u mal v, geteilt durch Klammer auf Betrag von u mal Betrag von v Klammer zu.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/ed67ea27591d7b5d6022.mp3"
+    }
+   ]
+  },
+  {
+   "id": "d20963a52cbc87099152",
+   "sprache": "de",
+   "text": "90° – die Seile sind senkrecht zueinander ausgerichtet.",
+   "sprechtext": "neunzig Grad, die Seile sind senkrecht zueinander ausgerichtet.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/d20963a52cbc87099152.mp3"
+    }
+   ]
+  },
+  {
+   "id": "2f68d295946dba9178c9",
+   "sprache": "de",
+   "text": "Wie groß ist der Abstand der beiden Seile?",
+   "sprechtext": "Wie groß ist der Abstand der beiden Seile?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/2f68d295946dba9178c9.mp3"
+    }
+   ]
+  },
+  {
+   "id": "ec33f9aa7f4a0199acac",
+   "sprache": "de",
+   "text": "n⃗ = u⃗ × v⃗, dann d = |(B − A) · n⃗| : |n⃗|.",
+   "sprechtext": "n gleich u Kreuz v, dann d gleich Betrag von Klammer auf B minus A Klammer zu mal n, geteilt durch Betrag von n.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/ec33f9aa7f4a0199acac.mp3"
+    }
+   ]
+  },
+  {
+   "id": "aa335406747ac8254dce",
+   "sprache": "de",
+   "text": "4 Meter – der Höhenunterschied.",
+   "sprechtext": "vier Meter, der Höhenunterschied.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/aa335406747ac8254dce.mp3"
+    }
+   ]
+  },
+  {
+   "id": "2ff54415a50d9eeb0cc9",
+   "sprache": "de",
+   "text": "An welchem Punkt von g kommt das Seil h am nächsten? (Gesucht ist der Punkt auf g.)",
+   "sprechtext": "An welchem Punkt von g kommt das Seil h am nächsten? Gesucht ist der Punkt auf g.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/2ff54415a50d9eeb0cc9.mp3"
+    }
+   ]
+  },
+  {
+   "id": "f08d3176903eb6185fcc",
+   "sprache": "de",
+   "text": "Der Verbindungsvektor g(s) − h(t) steht senkrecht auf beiden Richtungen: zwei Skalarprodukte gleich null.",
+   "sprechtext": "Der Verbindungsvektor g von s minus h von t steht senkrecht auf beiden Richtungen: zwei Skalarprodukte gleich null.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/f08d3176903eb6185fcc.mp3"
+    }
+   ]
+  },
+  {
    "id": "2eefa436d9d922a9b401",
    "sprache": "de",
    "text": "Hallo, ich bin Lux!",
@@ -11582,6 +12446,22 @@
      "art": "normal",
      "speed": 1.0,
      "datei": "audio/server/de/61837bff0cb4c962dc6e.mp3"
+    }
+   ]
+  },
+  {
+   "id": "78b7787f1d50b03d07ec",
+   "sprache": "de",
+   "text": "Ein Parameter a macht aus einer Gerade oder Ebene eine ganze Schar. Du suchst das a, bei dem die gewünschte Eigenschaft gilt.",
+   "sprechtext": "Ein Parameter a macht aus einer Gerade oder Ebene eine ganze Schar. Du suchst das a, bei dem die gewünschte Eigenschaft gilt.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/78b7787f1d50b03d07ec.mp3"
     }
    ]
   },
@@ -17394,38 +18274,6 @@
    ]
   },
   {
-   "id": "aac3f9ea5cb20d94ec0b",
-   "sprache": "de",
-   "text": "Die Zahl a ist größer. Rechne noch einmal nach.",
-   "sprechtext": "Die Zahl a ist größer. Rechne noch einmal nach.",
-   "rollen": [
-    "lux"
-   ],
-   "fassungen": [
-    {
-     "art": "normal",
-     "speed": 1.0,
-     "datei": "audio/server/de/aac3f9ea5cb20d94ec0b.mp3"
-    }
-   ]
-  },
-  {
-   "id": "77a8c40bbced04b2bfef",
-   "sprache": "de",
-   "text": "Die Zahl a ist größer. Rechne noch einmal nach. Tipp gefällig? 💡",
-   "sprechtext": "Die Zahl a ist größer. Rechne noch einmal nach. Tipp gefällig?",
-   "rollen": [
-    "lux"
-   ],
-   "fassungen": [
-    {
-     "art": "normal",
-     "speed": 1.0,
-     "datei": "audio/server/de/77a8c40bbced04b2bfef.mp3"
-    }
-   ]
-  },
-  {
    "id": "d41e5164a56020eb9406",
    "sprache": "de",
    "text": "Mit a = 1 ist n⃗ · d⃗ = 2 ≠ 0: g steigt aus der Scheibe heraus.",
@@ -17742,6 +18590,262 @@
      "art": "normal",
      "speed": 1.0,
      "datei": "audio/server/de/b9b64bfe82b4e967de68.mp3"
+    }
+   ]
+  },
+  {
+   "id": "bc65e094e0e96008c8eb",
+   "sprache": "de",
+   "text": "Mit a = 1 ist n⃗ · d⃗ = 2 + 2 = 4 ≠ 0: Der Strahl stößt durch die Scheibe.",
+   "sprechtext": "Mit a gleich eins ist n mal d gleich zwei plus zwei gleich vier ungleich null: Der Strahl stößt durch die Scheibe.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/bc65e094e0e96008c8eb.mp3"
+    }
+   ]
+  },
+  {
+   "id": "ca5e59162a80063ef04e",
+   "sprache": "de",
+   "text": "Mit a = 1 ist n⃗ · d⃗ = 2 + 2 = 4 ≠ 0: Der Strahl stößt durch die Scheibe. Tipp gefällig? 💡",
+   "sprechtext": "Mit a gleich eins ist n mal d gleich zwei plus zwei gleich vier ungleich null: Der Strahl stößt durch die Scheibe. Tipp gefällig?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/ca5e59162a80063ef04e.mp3"
+    }
+   ]
+  },
+  {
+   "id": "896245e18e863d0e017b",
+   "sprache": "de",
+   "text": "Mit a = 4 stimmt die erste Zeile erst bei t = 1, aber die zweite verlangt t = 2.",
+   "sprechtext": "Mit a gleich vier stimmt die erste Zeile erst bei t gleich eins, aber die zweite verlangt t gleich zwei.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/896245e18e863d0e017b.mp3"
+    }
+   ]
+  },
+  {
+   "id": "4cbc677e39457ecbcef1",
+   "sprache": "de",
+   "text": "Mit a = 4 stimmt die erste Zeile erst bei t = 1, aber die zweite verlangt t = 2. Tipp gefällig? 💡",
+   "sprechtext": "Mit a gleich vier stimmt die erste Zeile erst bei t gleich eins, aber die zweite verlangt t gleich zwei. Tipp gefällig?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/4cbc677e39457ecbcef1.mp3"
+    }
+   ]
+  },
+  {
+   "id": "02ca6db6d669f3387f71",
+   "sprache": "de",
+   "text": "Mit a = −3 wäre a + 2 − 5 = −6. Du musst a − 3 = 0 lösen, nicht a + 3 = 0.",
+   "sprechtext": "Mit a gleich minus drei wäre a plus zwei minus fünf gleich minus sechs. Du musst a minus drei gleich null lösen, nicht a plus drei gleich null.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/02ca6db6d669f3387f71.mp3"
+    }
+   ]
+  },
+  {
+   "id": "df6c49df45fff75ca18b",
+   "sprache": "de",
+   "text": "Mit a = −3 wäre a + 2 − 5 = −6. Du musst a − 3 = 0 lösen, nicht a + 3 = 0. Tipp gefällig? 💡",
+   "sprechtext": "Mit a gleich minus drei wäre a plus zwei minus fünf gleich minus sechs. Du musst a minus drei gleich null lösen, nicht a plus drei gleich null. Tipp gefällig?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/df6c49df45fff75ca18b.mp3"
+    }
+   ]
+  },
+  {
+   "id": "cf1bfeb3fe0bbdb2fe75",
+   "sprache": "de",
+   "text": "8 ist 2a. Teile noch durch 2: a = 4.",
+   "sprechtext": "acht ist zwei a. Teile noch durch zwei: a gleich vier.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/cf1bfeb3fe0bbdb2fe75.mp3"
+    }
+   ]
+  },
+  {
+   "id": "8f367cb48f022da54cfc",
+   "sprache": "de",
+   "text": "8 ist 2a. Teile noch durch 2: a = 4. Tipp gefällig? 💡",
+   "sprechtext": "acht ist zwei a. Teile noch durch zwei: a gleich vier. Tipp gefällig?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/8f367cb48f022da54cfc.mp3"
+    }
+   ]
+  },
+  {
+   "id": "ff4875a32b0cdbb8b37a",
+   "sprache": "de",
+   "text": "3 ist die rechte Seite von E_a. Gesucht ist die Zahl vor x₁, damit n⃗_a gleich (6|2|1) wird.",
+   "sprechtext": "drei ist die rechte Seite von Ea. Gesucht ist die Zahl vor x eins, damit na gleich sechs, zwei, eins wird.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/ff4875a32b0cdbb8b37a.mp3"
+    }
+   ]
+  },
+  {
+   "id": "bfa882e5ec69ae34d073",
+   "sprache": "de",
+   "text": "3 ist die rechte Seite von E_a. Gesucht ist die Zahl vor x₁, damit n⃗_a gleich (6|2|1) wird. Tipp gefällig? 💡",
+   "sprechtext": "drei ist die rechte Seite von Ea. Gesucht ist die Zahl vor x eins, damit na gleich sechs, zwei, eins wird. Tipp gefällig?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/bfa882e5ec69ae34d073.mp3"
+    }
+   ]
+  },
+  {
+   "id": "9713f7ef7e7d1dd4928d",
+   "sprache": "de",
+   "text": "Mit a = 1 ist das Skalarprodukt 3 − 1 + 2 = 4 ≠ 0.",
+   "sprechtext": "Mit a gleich eins ist das Skalarprodukt drei minus eins plus zwei gleich vier ungleich null.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/9713f7ef7e7d1dd4928d.mp3"
+    }
+   ]
+  },
+  {
+   "id": "697e4a3b3b19b11203a1",
+   "sprache": "de",
+   "text": "Mit a = 1 ist das Skalarprodukt 3 − 1 + 2 = 4 ≠ 0. Tipp gefällig? 💡",
+   "sprechtext": "Mit a gleich eins ist das Skalarprodukt drei minus eins plus zwei gleich vier ungleich null. Tipp gefällig?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/697e4a3b3b19b11203a1.mp3"
+    }
+   ]
+  },
+  {
+   "id": "1d045d9c73a851ab0706",
+   "sprache": "de",
+   "text": "Mit a = 2 ist n⃗ · d⃗ = 8 ≠ 0 – du hast das Vorzeichen verloren: 4 + 2a = 0.",
+   "sprechtext": "Mit a gleich zwei ist n mal d gleich acht ungleich null, du hast das Vorzeichen verloren: vier plus zwei a gleich null.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/1d045d9c73a851ab0706.mp3"
+    }
+   ]
+  },
+  {
+   "id": "8860ba6e24e78fe0097d",
+   "sprache": "de",
+   "text": "Mit a = 2 ist n⃗ · d⃗ = 8 ≠ 0 – du hast das Vorzeichen verloren: 4 + 2a = 0. Tipp gefällig? 💡",
+   "sprechtext": "Mit a gleich zwei ist n mal d gleich acht ungleich null, du hast das Vorzeichen verloren: vier plus zwei a gleich null. Tipp gefällig?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/8860ba6e24e78fe0097d.mp3"
+    }
+   ]
+  },
+  {
+   "id": "9a1a4e2faf5261fcad81",
+   "sprache": "de",
+   "text": "Bei a = 3 ist |n⃗| = √17 und d = 12 : √17 ≈ 2,9.",
+   "sprechtext": "Bei a gleich drei ist Betrag von n gleich Wurzel aus siebzehn und d gleich zwölf durch Wurzel aus siebzehn ungefähr zwei Komma neun.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/9a1a4e2faf5261fcad81.mp3"
+    }
+   ]
+  },
+  {
+   "id": "1644fe7f531f8426337f",
+   "sprache": "de",
+   "text": "Bei a = 3 ist |n⃗| = √17 und d = 12 : √17 ≈ 2,9. Tipp gefällig? 💡",
+   "sprechtext": "Bei a gleich drei ist Betrag von n gleich Wurzel aus siebzehn und d gleich zwölf durch Wurzel aus siebzehn ungefähr zwei Komma neun. Tipp gefällig?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/1644fe7f531f8426337f.mp3"
     }
    ]
   },
@@ -18446,6 +19550,134 @@
      "art": "normal",
      "speed": 1.0,
      "datei": "audio/server/de/65edde30cfd461c1c464.mp3"
+    }
+   ]
+  },
+  {
+   "id": "82293e42f021b30b4ff3",
+   "sprache": "de",
+   "text": "5 ist der Kugelradius. Der Bodenkreis ist kleiner: ρ² = 25 − 9.",
+   "sprechtext": "fünf ist der Kugelradius. Der Bodenkreis ist kleiner: ρ hoch zwei gleich fünfundzwanzig minus neun.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/82293e42f021b30b4ff3.mp3"
+    }
+   ]
+  },
+  {
+   "id": "1050945d975b994800a8",
+   "sprache": "de",
+   "text": "5 ist der Kugelradius. Der Bodenkreis ist kleiner: ρ² = 25 − 9. Tipp gefällig? 💡",
+   "sprechtext": "fünf ist der Kugelradius. Der Bodenkreis ist kleiner: ρ hoch zwei gleich fünfundzwanzig minus neun. Tipp gefällig?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/1050945d975b994800a8.mp3"
+    }
+   ]
+  },
+  {
+   "id": "5d1c5746746357057f5c",
+   "sprache": "de",
+   "text": "3 ist der Abstand zur Mitte. Bis zur Wand sind es 5 − 3.",
+   "sprechtext": "drei ist der Abstand zur Mitte. Bis zur Wand sind es fünf minus drei.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/5d1c5746746357057f5c.mp3"
+    }
+   ]
+  },
+  {
+   "id": "64eb367b3f2c048629d2",
+   "sprache": "de",
+   "text": "3 ist der Abstand zur Mitte. Bis zur Wand sind es 5 − 3. Tipp gefällig? 💡",
+   "sprechtext": "drei ist der Abstand zur Mitte. Bis zur Wand sind es fünf minus drei. Tipp gefällig?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/64eb367b3f2c048629d2.mp3"
+    }
+   ]
+  },
+  {
+   "id": "be4b19b761c4041add1a",
+   "sprache": "de",
+   "text": "Beim Gleichsetzen ergibt Zeile 3 den Widerspruch 2 = 6: Es gibt keinen Schnittpunkt.",
+   "sprechtext": "Beim Gleichsetzen ergibt Zeile drei den Widerspruch zwei gleich sechs: Es gibt keinen Schnittpunkt.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/be4b19b761c4041add1a.mp3"
+    }
+   ]
+  },
+  {
+   "id": "4d5caecfb0e784e59d66",
+   "sprache": "de",
+   "text": "Beim Gleichsetzen ergibt Zeile 3 den Widerspruch 2 = 6: Es gibt keinen Schnittpunkt. Tipp gefällig? 💡",
+   "sprechtext": "Beim Gleichsetzen ergibt Zeile drei den Widerspruch zwei gleich sechs: Es gibt keinen Schnittpunkt. Tipp gefällig?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/4d5caecfb0e784e59d66.mp3"
+    }
+   ]
+  },
+  {
+   "id": "1494aff6bcbdf41d8059",
+   "sprache": "de",
+   "text": "6 ist die Höhe von B. Der Abstand der Seile ist der Unterschied der Höhen: 6 − 2.",
+   "sprechtext": "sechs ist die Höhe von B. Der Abstand der Seile ist der Unterschied der Höhen: sechs minus zwei.",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/1494aff6bcbdf41d8059.mp3"
+    }
+   ]
+  },
+  {
+   "id": "cd913a504445570f6918",
+   "sprache": "de",
+   "text": "6 ist die Höhe von B. Der Abstand der Seile ist der Unterschied der Höhen: 6 − 2. Tipp gefällig? 💡",
+   "sprechtext": "sechs ist die Höhe von B. Der Abstand der Seile ist der Unterschied der Höhen: sechs minus zwei. Tipp gefällig?",
+   "rollen": [
+    "lux"
+   ],
+   "fassungen": [
+    {
+     "art": "normal",
+     "speed": 1.0,
+     "datei": "audio/server/de/cd913a504445570f6918.mp3"
     }
    ]
   }

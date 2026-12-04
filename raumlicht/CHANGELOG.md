@@ -2,6 +2,13 @@
 
 Jede Version steht hier mit ihrem Datum.
 
+## 2.18.47 – Geraden- und Ebenenscharen, zwei neue Abi-Prüfungen, „Ab 16 selbst“ beim Familien-Speicher (04.12.2026)
+- **Neues Kapitel 20 „Geraden- und Ebenenscharen“:** Ein Regler a macht aus einem Strahl oder einer Scheibe eine ganze Schar – du findest das a, bei dem es passt: parallel, senkrecht, durch einen Punkt, in der Scheibe, mit einem bestimmten Abstand. 8 Aufgaben mit Theorie-Karte, Formelkasten, Beispiel und einem Abi-Check. Die ersten 2 Aufgaben sind frei, der Rest gehört zu Raumlicht Pro (wie bei den anderen Kapiteln).
+- **Zwei neue Abi-Prüfungen** mit je vier Teilen und 12 Punkten: **Kuppel** (Kugel: Bodenkreis, Berührebene, Abstand zur Wand) und **Seilkreuzung** (Lage, Winkel und Abstand windschiefer Seile, engste Stelle). Damit gibt es jetzt 15 Prüfungsaufgaben; die erste ist frei.
+- Jede Aufgabe wurde im Test mit allen Werten von a durchprobiert: Genau ein Wert passt. Dazu zweite Rechenwege bei den Prüfungen.
+- **Familien-Speicher (nur Teststufe):** Neu erst die Frage „Bist du 16 oder älter?“. Ab 16 geht es selbst weiter, darunter wie bisher über das Eltern-Tor (Regel „Ab 16 allein“). Die Antwort wird nicht gespeichert; Käufe bleiben hinter dem Eltern-Tor für alle unter 18.
+- „Mehr dazu →“ bei den Kauf- und KI-Hinweisen führt jetzt direkt zu den Abschnitten „Kauf“ und „KI“ auf der Seite „Gut zu wissen“.
+
 ## 2.18.46 – Kürzere Hinweise, dafür „Mehr dazu →“ (03.12.2026)
 - **Weniger Text, derselbe Schutz:** Lange Hinweise in der App sind jetzt kurze Zeilen mit „Mehr dazu →“. Wer mehr wissen will, tippt darauf und liest den Rest auf der Website (Gut zu wissen, Datenschutz, Seite für Eltern).
 - **Geändert:** das Eltern-Tor („Nur für Erwachsene: Wer unter 18 ist, kauft nicht selbst.“), die Kauftexte bei Raumlicht Pro und beim KI-Abi-Pass (Preis und Laufzeit stehen weiter direkt dabei), der KI-Tutor-Hinweis (jetzt mit „und unseren KI-Anbieter“), die Hinweise beim Eltern-Handy-Koppeln, bei der Sicherung, bei der Zählung und bei den Nachhilfe-Hinweisen, der Klausur-Hinweis („Infos zur kostenlosen Probestunde →“) und die Einleitung des Familien-Speichers (nur Teststufe).

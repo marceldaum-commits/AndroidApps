@@ -260,13 +260,18 @@ fun AppRoot(
     var gateOpenedAt by remember { mutableStateOf(0L) }
     var gatePending by remember { mutableStateOf<(() -> Unit)?>(null) }
     val gate: (() -> Unit) -> Unit = { action -> if (gateFree || de.raumlicht.core.model.ElternTor.open(gateOpenedAt, de.raumlicht.app.ui.fx.nowMillis())) action() else gatePending = action }
+    // Familien-Speicher (V83 „Ab 16 allein“): erst die Altersfrage; ab 16 geht es direkt weiter, darunter über das Eltern-Tor. Die Antwort wird nicht gespeichert.
+    var agePending by remember { mutableStateOf<(() -> Unit)?>(null) }
+    var ageOkAt by remember { mutableStateOf(0L) }   // „Ich bin 16 oder älter“ gilt zehn Minuten, nur im Arbeitsspeicher; öffnet NICHT das Eltern-Tor für Käufe
+    val familieFrei: () -> Boolean = { gateFree || de.raumlicht.core.model.ElternTor.open(gateOpenedAt, de.raumlicht.app.ui.fx.nowMillis()) || de.raumlicht.core.model.ElternTor.open(ageOkAt, de.raumlicht.app.ui.fx.nowMillis()) }
+    val ageGate: (() -> Unit) -> Unit = { action -> if (familieFrei()) action() else agePending = action }
     LaunchedEffect(nav.top, famState?.fam) { val st = famState; if (nav.top == Routes.FAMILY && st != null && familie != null) familie.call(familie.server, "protokoll", st.fam, "", "", "") { r, x, _ -> if (r == "ok") famLog = de.raumlicht.core.model.Familie.protocol(x) else if (r == "weg") { famGone(); famText = ""; famOther = null; famStatus = de.raumlicht.core.model.Familie.GONE } } }
     // Vermerk „vom Kind gelöst“ ist beim Lösen nicht angekommen (offline): einmal beim Start nachholen, sonst das alte Löschen
     LaunchedEffect(Unit) { val e = eltern; val rel = e?.release; val (id, write, key) = de.raumlicht.core.model.Eltern.parsePending(prefs.pendingRelease) ?: return@LaunchedEffect
         if (e == null || rel == null) { prefs.pendingRelease = ""; return@LaunchedEffect }
         val url = e.server + id; prefs.pendingRelease = ""
         rel(url, write, key, de.raumlicht.core.model.Eltern.releaseNote(de.raumlicht.app.ui.fx.nowMillis())) { status -> if (status !in 200..299 && status != 409) e.remove(url, write) { } } }
-    LaunchedEffect(familieLink) { if (familieLink != null && familie != null) gate { nav.go(Routes.FAMILY) } }
+    LaunchedEffect(familieLink) { if (familieLink != null && familie != null) ageGate { nav.go(Routes.FAMILY) } }
     CompositionLocalProvider(LocalLuxSkin provides skin, LocalLuxLook provides look,
         de.raumlicht.app.ui.settings.LocalMix provides de.raumlicht.app.ui.settings.MixChoice(prefs.musicLevel.collectAsState().value, prefs::setMusicLevel, prefs.soundLevel.collectAsState().value, prefs::setSoundLevel),
         de.raumlicht.app.ui.settings.LocalSpeech provides de.raumlicht.app.ui.settings.SpeechChoice(prefs.speechRate.collectAsState().value, prefs::setSpeechRate),
@@ -278,7 +283,7 @@ fun AppRoot(
         de.raumlicht.app.ui.fx.LocalCount provides count,
         de.raumlicht.app.ui.settings.LocalElternTor provides gate,
         de.raumlicht.app.ui.settings.LocalOffers provides (if (offers) de.raumlicht.app.ui.settings.OffersChoice(countOn, prefs::setCountUsage, hintsOn, prefs::setTutorHints) else null),
-        de.raumlicht.app.ui.settings.LocalFamilieEntry provides (if (familie != null) de.raumlicht.app.ui.settings.FamilieEntryState({ gate { nav.go(Routes.FAMILY) } }, famState != null) else null),
+        de.raumlicht.app.ui.settings.LocalFamilieEntry provides (if (familie != null) de.raumlicht.app.ui.settings.FamilieEntryState({ ageGate { nav.go(Routes.FAMILY) } }, famState != null) else null),
         de.raumlicht.app.ui.settings.LocalElternEntry provides (if (eltern != null) de.raumlicht.app.ui.settings.ElternEntryState({ nav.go(Routes.PARENTS) }, pairing != null) else null),
         LocalMistakeSink provides { id, msg -> prefs.setDiary(DiaryEntry.add(prefs.diary.value, id, msg)) }) {
         // Erkennungsmelodie: einmal je Sitzung, bei der ersten Berührung (nie vorher) – leise, damit sie niemanden erschreckt
@@ -445,7 +450,7 @@ fun AppRoot(
                     onSendNow = { sendReport(true) }, onBack = back)
                 Routes.FAMILY -> if (familie == null) LaunchedEffect(Unit) { nav.back() }
                     // direkt angesteuert (z. B. „?ziel=familie“): erst durchs Eltern-Tor
-                    else if (!gateFree && !de.raumlicht.core.model.ElternTor.open(gateOpenedAt, de.raumlicht.app.ui.fx.nowMillis())) LaunchedEffect(Unit) { nav.restart(Routes.HOME); gate { nav.go(Routes.FAMILY) } }
+                    else if (!familieFrei()) LaunchedEffect(Unit) { nav.restart(Routes.HOME); ageGate { nav.go(Routes.FAMILY) } }
                     else de.raumlicht.app.ui.settings.FamilieScreen(famState, familie.base, familie.test, famStatus, famBusy, famJoin?.third, famOther?.third, familieLink.orEmpty(), famLog,
                     onDelete = { famState?.let { st -> famStatus = null; famCall("loeschen", st.fam) { r, _, _ -> if (r == "ok" || r == "weg") { famGone(); famText = ""; famOther = null; famStatus = de.raumlicht.core.model.Familie.DELETED } else famStatus = de.raumlicht.core.model.Familie.problem(r) } } },
                     onCreate = { name -> famStatus = null; val n = de.raumlicht.core.model.Familie.cleanName(name); famCall("neu", n) { r, x, y -> if (r == "ok") { val p = x.split('|')
@@ -467,6 +472,7 @@ fun AppRoot(
         } }
         // dezente Hinweise zur Stimme (lädt … / gerade nicht erreichbar)
         de.raumlicht.app.ui.fx.VoiceHints(androidx.compose.ui.Modifier.align(androidx.compose.ui.Alignment.TopCenter).systemBarsPadding())
+        agePending?.let { action -> de.raumlicht.app.ui.settings.FamilieAlterDialog(onYes = { ageOkAt = de.raumlicht.app.ui.fx.nowMillis(); agePending = null; action() }, onNo = { agePending = null; gatePending = action }, onCancel = { agePending = null }) }
         gatePending?.let { action -> de.raumlicht.app.ui.settings.ElternTorDialog(
             onSolved = { gateOpenedAt = de.raumlicht.app.ui.fx.nowMillis(); gatePending = null; count("elternbereich", null, null); action() }, onCancel = { gatePending = null }) }
         }

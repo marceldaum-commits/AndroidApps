@@ -9,6 +9,6 @@ object Soon {
     val topics = listOf(
         Topic("💡", "Schattenwurf", "Licht, Körper, Schatten – auf Boden und Wand"),
         Topic("✂️", "Körper schneiden", "Schnitt einer Ebene mit Würfel, Pyramide und Kugel"),
-        Topic("🎛️", "Geraden- und Ebenenscharen", "ein Parameter, viele Geraden: welche trifft den Punkt?"),
+        Topic("📐", "Winkel im Körper", "Kantenwinkel, Neigung der Seitenflächen, Winkel zwischen Diagonalen"),
     )
 }

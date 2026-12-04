@@ -352,7 +352,8 @@ class AppRootTest {
         start(); rule.runOnUiThread { prefs.family = "" }
         // Weg: Einstellungen → Eintrag → Eltern-Tor → Familien-Seite
         nav.go(Routes.SETTINGS); settle(); rule.onNodeWithTag("familie-eintrag").assertTextContains("für Eltern", substring = true).performClick(); settle()
-        assertNotEquals(Routes.FAMILY, nav.top); rule.onNodeWithTag("eltern-tor").assertExists(); torAuf(); assertEquals(Routes.FAMILY, nav.top)
+        assertNotEquals(Routes.FAMILY, nav.top); rule.onNodeWithTag("familie-alter-frage").assertTextEquals("Familie anlegen oder beitreten: Bist du 16 oder älter?"); rule.onNodeWithTag("familie-alter-nein").performClick(); settle()
+        rule.onNodeWithTag("eltern-tor").assertExists(); torAuf(); assertEquals(Routes.FAMILY, nav.top)
         rule.onNodeWithTag("familie-hinweis").assertTextContains("Technisch könnten wir damit eure Lernstände lesen; wir tun das nicht", substring = true); rule.onNodeWithTag("familie-datenschutz").assertTextContains("Mehr dazu in der Datenschutzerklärung (Abschnitt 10m)", substring = true)
         // nur ein Einwilligungstext; die Knöpfe selbst sind das Einverständnis – nichts vorausgewählt, der Sicherheitshinweis steht nicht im Pflichttext
         rule.onNodeWithTag("familie-anlegen").performScrollTo().assertTextEquals("Einverstanden – Familie anlegen"); rule.onNodeWithTag("familie-beitreten").performScrollTo().assertTextEquals("Einverstanden – Familie beitreten")
@@ -444,10 +445,14 @@ class AppRootTest {
         val fam = "A".repeat(22) + "." + "b".repeat(43) + "." + "C".repeat(22)
         familie = de.raumlicht.app.ui.settings.FamiliePlatform("https://server.test", "https://lernen.test", true, { _, _, _, _, _, _, done -> done("netz", "", "") }, { emptyMap() }, { })
         familieLink = "#familie=$fam"; start(); settle()
-        rule.onNodeWithTag("eltern-tor").assertExists(); assertNotEquals(Routes.FAMILY, nav.top)
+        rule.onNodeWithTag("familie-alter").assertExists(); assertNotEquals(Routes.FAMILY, nav.top)          // erst die Altersfrage (V83), noch nicht die Familien-Seite
+        rule.onNodeWithTag("familie-alter-nein").performClick(); settle(); rule.onNodeWithTag("eltern-tor").assertExists(); assertNotEquals(Routes.FAMILY, nav.top)          // unter 16: über das Eltern-Tor
         rule.onNodeWithTag("eltern-tor-abbrechen").performClick(); settle(); assertNotEquals(Routes.FAMILY, nav.top)
-        // auch direkt angesteuert (wie „?ziel=familie“) geht es nur durchs Tor
-        nav.restart(Routes.FAMILY); settle(); assertNotEquals(Routes.FAMILY, nav.top); rule.onNodeWithTag("eltern-tor").assertExists(); rule.onNodeWithTag("familie-text").assertDoesNotExist()
+        // auch direkt angesteuert (wie „?ziel=familie“) kommt erst die Altersfrage; „Abbrechen“ lässt alles zu
+        nav.restart(Routes.FAMILY); settle(); assertNotEquals(Routes.FAMILY, nav.top); rule.onNodeWithTag("familie-alter").assertExists(); rule.onNodeWithTag("familie-text").assertDoesNotExist()
+        rule.onNodeWithTag("familie-alter-abbrechen").performClick(); settle(); rule.onNodeWithTag("familie-alter").assertDoesNotExist(); assertNotEquals(Routes.FAMILY, nav.top)
+        // ab 16: „Ja“ geht ohne Eltern-Tor direkt weiter (die Antwort wird nicht gespeichert)
+        nav.restart(Routes.FAMILY); settle(); rule.onNodeWithTag("familie-alter-ja").performClick(); settle(); assertEquals(Routes.FAMILY, nav.top); rule.onNodeWithTag("eltern-tor").assertDoesNotExist()
     }
 
     /** „Analysis & Zufall erleben“: von der Startseite erreichbar, alle Erlebnis-Bereiche samt Rotationskörper-Labor, dazu die Verweise zum Üben im Mathe-Trainer. */

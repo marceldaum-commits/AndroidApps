@@ -64,6 +64,8 @@ object TheoryFormulas {
             m = "P(p₁|p₂|p₃) ist der Punkt; n₁, n₂, n₃ und c stammen aus E: n₁x₁ + n₂x₂ + n₃x₃ = c. Das ist die Hessesche Normalform, mit P eingesetzt."),
         "abstand-parallel" to f("Gerade ∥ Ebene: d = |n⃗ · A − c| : |n⃗|", "Ebene ∥ Ebene (gleiches n⃗): d = |c₂ − c₁| : |n⃗|",
             m = "A ist irgendein Punkt der Geraden (z. B. der Stützpunkt) – bei Parallelen ist der Abstand überall gleich. c₁ und c₂ sind die rechten Seiten der beiden Ebenengleichungen."),
+        "schar" to f("parallel: n⃗ · d⃗ = 0 (und A ∉ E)    senkrecht: a⃗ · b⃗ = 0    Punkt P auf g_a: A + t · d⃗_a = P", "Ebene durch P: n⃗_a · P = c    Abstand vom Ursprung: d = |c| : |n⃗_a|",
+            m = "a ist der Parameter der Schar. g_a: x⃗ = A + t · d⃗_a ist die Gerade, E_a: n⃗_a · x⃗ = c die Ebene (n⃗_a Normalenvektor); d⃗_a und n⃗_a enthalten a."),
         "koerper" to f("Dreieck: F = ½ · |AB⃗ × AC⃗|    Raumdiagonale: d = √(a² + b² + c²)", "Pyramide: V = ⅓ · G · h    Tetraeder: V = ⅙ · |(AB⃗ × AC⃗) · AD⃗|    Spat: V = |(AB⃗ × AD⃗) · AE⃗|",
             m = "A, B, C, D, E sind Ecken, AB⃗ = B − A. G ist die Grundfläche, h die Höhe; a, b, c sind die Kantenlängen eines Quaders."),
         "lage-ebene" to f("n⃗ · d⃗ ≠ 0: g schneidet E;  n⃗ · d⃗ = 0 und A ∈ E: g liegt in E;  n⃗ · d⃗ = 0 und A ∉ E: parallel", "n⃗₂ = k · n⃗₁ und c₂ = k · c₁: identisch;  nur n⃗₂ = k · n⃗₁: parallel",

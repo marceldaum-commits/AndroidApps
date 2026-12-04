@@ -56,7 +56,7 @@ Umgekehrt geht die App an einigen Stellen über die Pläne hinaus: Die Kugel ist
 | Lineare (Un-)Abhängigkeit, Linearkombination | BY 13 | teilweise (Kollinearität) → Nr. 16 |
 | Ebene in Parameterform aufstellen | BY 13; BW BF/LF; NW GK/LK; NI gA/eA; HE GK/LK; KMK | teilweise (Umwandlung in Koordinatenform: 18-1, 18-6) |
 | Lage Gerade–Ebene, Ebene–Ebene systematisch | BY 13; BW LF; NW LK; NI eA; HE GK/LK; KMK eA | teilweise (Durchstoßpunkt, parallel 19-4, Schnittgerade, Abstände) → Nr. 16 |
-| Lagebeziehungen mit Parameter; Geraden- und Ebenenscharen | HE GK/LK | teilweise (19-4, Übungs-Vorlagen mit Parameter) |
+| Lagebeziehungen mit Parameter; Geraden- und Ebenenscharen | HE GK/LK | ja (Kapitel 20, intern 30, seit 2.18.47; dazu 19-4 und Übungs-Vorlagen) |
 | Spurgeraden, Ebene im Schrägbild | BW BF/LF | teilweise (Spurpunkte, Achsenabschnittsform) |
 | Projektion, Schattenwurf | HE GK/LK; NI eA | teilweise (5-6, Abi „Zelt“) → Nr. 19 |
 | Matrizen: Übergangsprozesse, Abbildungen | HE (n. v.); NI nur Berufliches Gymnasium; KMK Alternative A1; BW/NW/BY nicht | nein → später |

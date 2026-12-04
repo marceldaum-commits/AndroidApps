@@ -2,6 +2,15 @@
 
 Neueste oben.
 
+## 04.12.2026 – 2.18.47: Inhalt – Geraden- und Ebenenscharen, zwei Abi-Prüfungen, „Ab 16 selbst“ beim Familien-Speicher
+
+- **Neues Kapitel** (angezeigt 20, intern 30, `TourThirteen.kt`): 8 Aufgaben zu Scharen mit Parameter a (parallel, durch Punkt, senkrecht, in der Ebene, Abstand), neue Theorie-Karte `schar` mit Formelkasten; LEHRPLAN-Zeile „Geraden-/Ebenenscharen“ erledigt; Kachel „Kommt bald“ ersetzt durch „Winkel im Körper“.
+- **Zwei neue Abi-Prüfungen** (`ExamsThirteen.kt`): Kuppel, Seilkreuzung – je 4 Teile à 12 BE; damit 15 Prüfungen (1 frei). 123 Aufgaben in 20 Kapiteln.
+- **Rechenprüfung:** `TourThirteenTest` probiert jedes a durch (genau ein Wert passt, auch live in der App je Aufgabe), `ExamsThirteenTest` mit zweiten Rechenwegen (Pythagoras, Hesse, Schnittkreis, Minimum des Abstands durch Probieren).
+- **V83 „Ab 16 allein“ (nur Teststufe, Familien-Speicher):** Vor Anlegen/Beitreten erst „Bist du 16 oder älter?“ (Selbstauskunft, nicht gespeichert); Ja → direkt weiter, Nein → Eltern-Tor. Die Altersfreigabe gilt zehn Minuten im Arbeitsspeicher und öffnet das Eltern-Tor für Käufe nicht. Käufe bleiben hinter dem Tor für alle unter 18.
+- Links „Mehr dazu →“ (Kauf, KI) zeigen auf die Anker `#kauf`/`#ki` von „Gut zu wissen“ (Recht V97 Nr. 5).
+- **Geprüft:** Logik- und Oberflächen-Tests, Lint, Web-Build, Browser-Prüfungen; Bildschirmfotos angesehen. **Rechtsbezug: ja (V83 Altersfrage Familien-Speicher; Anker V97)**, Inhalt nein.
+
 ## 03.12.2026 – 2.18.46: Hinweis-Diät (Recht V91a/V91h, Freigabe über die AppZentrale)
 
 - Umgesetzt nach der freigegebenen Liste (11 Stellen) mit den Änderungen aus V91h: Kauftext KI-Abi-Pass mit Laufzeit beim Preis, KI-Hinweis „… unseren Server und unseren KI-Anbieter“, Berichtsinhalt „zum Beispiel“ statt „nur“, Klausur-Hinweis „In N Tagen ist deine Klausur. Infos zur kostenlosen Probestunde →“. „Mehr dazu →“ (`MehrDazu`, Texte in `Hinweis`/`Pro.BUY_NOTE`/`Ki.BUY_NOTE`/`Eltern.*_SHORT`) führt bis zum Bestehen der Anker auf `/gut-zu-wissen/`, die Datenschutzerklärung bzw. die Seite für Eltern (Seitenanfang).

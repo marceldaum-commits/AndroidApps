@@ -39,6 +39,10 @@ object Familie {
     const val DELETE_WARNING = "Das löscht die Familie in ALLEN Lern-Apps: alle Lernstände aller Kinder auf unserem Server, die Notfall-Kopie und das Protokoll. " +
         "Gekaufte Codes werden wieder frei und lassen sich in einer neuen Familie erneut einlösen. Die Lernstände auf diesem Gerät bleiben erhalten."
     /** Steht bei „Familie anlegen“ – wer unter 16 ist, legt nicht selbst an (Recht V26) */
+    /** Altersfrage vor Familie anlegen/beitreten (Recht V83 „Ab 16 allein“, 01.12.2026): ab 16 selbst, darunter über das Eltern-Tor. Selbstauskunft, wird nicht gespeichert. */
+    const val AGE_ASK = "Familie anlegen oder beitreten: Bist du 16 oder älter?"
+    const val AGE_YES = "Ja, ich bin 16 oder älter"
+    const val AGE_NO = "Nein, meine Eltern helfen"
     const val UNDER_16 = "Unter 16? Dann legen bitte deine Eltern die Familie an."
     const val GONE = "Diese Familie gibt es nicht mehr. Lernstand bleibt auf diesem Gerät."
     const val DELETED = "Die Familie wurde gelöscht. Der Lernstand auf diesem Gerät bleibt."

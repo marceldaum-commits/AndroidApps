@@ -520,6 +520,16 @@ object Theory {
                 "Tetraeder: AB⃗ = (2|0|0), AC⃗ = (0|3|0), AD⃗ = (0|0|1): (AB⃗ × AC⃗) · AD⃗ = 6",
                 "V = ⅙ · 6 = 1"),
             "Beim Tetraeder das ⅙ nicht vergessen – das Spatprodukt allein ist das Volumen des Spats."),
+        c("schar", "🎛️", "Scharen mit Parameter", LAGE,
+            "Ein Parameter a macht aus einer Gerade oder Ebene eine ganze Schar. Du suchst das a, bei dem die gewünschte Eigenschaft gilt.",
+            listOf("Eigenschaft als Gleichung aufschreiben: parallel n⃗ · d⃗ = 0, senkrecht a⃗ · b⃗ = 0, Punkt drauf: einsetzen.",
+                "Die Gleichung enthält nur noch a. Nach a auflösen (bei a² beide Lösungen beachten).",
+                "Bedingung a > 0 oder Ähnliches am Ende prüfen und unpassende Lösungen streichen.",
+                "Probe: a einsetzen und die Eigenschaft nachrechnen – in allen Zeilen."),
+            listOf("g_a: x⃗ = (0|0|0) + t · (1|a|2), E: x₁ + x₂ + x₃ = 5",
+                "parallel: n⃗ · d⃗ = 1 + a + 2 = 3 + a = 0 → a = −3",
+                "Probe: Ursprung in E: 0 ≠ 5 → echt parallel"),
+            "Beim Ausrechnen von n⃗ · d⃗ die Vorzeichen mitnehmen – ein Minus in n⃗ oder d⃗ wird leicht verschluckt."),
     )
 
     private val analysis = listOf(
@@ -897,6 +907,9 @@ object Theory {
         "mittelpunkt" to "abi-pyramide-a", "koordinatenform" to "abi-pyramide-b", "volumen-pyramide" to "abi-pyramide-c", "abstand-punkt-ebene" to "abi-pyramide-d abi-spiegelsaal-b",
         "lotfusspunkt" to "abi-spiegelsaal-a", "spiegeln-ebene" to "abi-spiegelsaal-c", "reflexion" to "abi-spiegelsaal-d",
         "bewegung" to "abi-schiffe-a", "schnittpunkt-geraden" to "abi-schiffe-b", "kleinster-abstand" to "abi-schiffe-c abi-schiffe-d",
+        "schar" to "30-1 30-2 30-3 30-4 30-5 30-6 30-7 30-8",
+        "lotfusspunkt" to "abi-kuppel-a", "schnittkreis" to "abi-kuppel-b", "tangentialebene" to "abi-kuppel-c", "kugel" to "abi-kuppel-d",
+        "lage-geraden" to "abi-seilkreuz-a", "winkel-geraden" to "abi-seilkreuz-b", "abstand-windschief" to "abi-seilkreuz-c abi-seilkreuz-d",
         "koerper" to "29-1 29-2 29-3 29-4 29-5 29-6 29-7 29-8 abi-tetraeder-b abi-tetraeder-d abi-halle-c",
         "mittelpunkt" to "abi-tetraeder-a abi-halle-d", "koordinatenform" to "abi-tetraeder-c abi-halle-a", "winkel-ebenen" to "abi-halle-b",
         "lage-ebene" to "28-1 28-2 28-3 28-4 28-5 28-6 28-7",
@@ -945,7 +958,7 @@ object Theory {
         6 to "skalarprodukt", 7 to "winkel", 8 to "lot-gerade", 9 to "kugel", 10 to "flaeche-kreuzprodukt",
         11 to "bewegung", 12 to "rotation", 13 to "pfadregeln", 14 to "extrempunkte", 15 to "scheitelform",
         16 to "vierfeldertafel", 17 to "ableitung", 18 to "koordinatenform", 19 to "schnittgerade", 20 to "spiegeln-ebene",
-        21 to "schnittkreis", 26 to "hesse", 27 to "lgs", 28 to "lage-ebene", 29 to "koerper", 22 to "integral-flaeche", 23 to "erwartungswert", 24 to "binomial-kumuliert", 25 to "produktregel",
+        21 to "schnittkreis", 26 to "hesse", 27 to "lgs", 28 to "lage-ebene", 29 to "koerper", 30 to "schar", 22 to "integral-flaeche", 23 to "erwartungswert", 24 to "binomial-kumuliert", 25 to "produktregel",
     )
 
     /** Über welche Stufe die Karte gefunden wird: 1 = Aufgaben-ID, 2 = Titel, 3 = Kapitel, 4 = allgemeine Karte */
