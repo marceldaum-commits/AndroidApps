@@ -1,5 +1,10 @@
 # Änderungen – Quasselquest (Sprachen mit Ruby)
 
+## 0.5.9 – Latein: neuer Abschnitt „Auf dem Weg in die Stadt“ (04.12.2026)
+- Vier neue Latein-Einheiten im Lernpfad: **Iter** (wohin, wo, mit wem: ad, in, cum), **Nōs et vōs** (Verben für wir, ihr, sie), **Urbs Rōma** (Wörter der dritten Deklination wie rēx, mīles, cōnsul) und **Tempus** (heute, gestern, morgen, immer, oft).
+- Jede Einheit hat 8 Wörter, 4–6 Sätze, eine Regel, eine kleine Geschichte mit Fragen, 5 Befehle zum Mitmachen („Dā Mārcō pilam!“) und 3 Fehler-Aufgaben. Wie in Abschnitt 1 wird gelesen statt gesprochen.
+- Geprüft: Inhaltstest, dazu ein unabhängiges Lektorat (33 Funde, alle eingearbeitet: Längenzeichen, Formen, Regeln, Fehler-Aufgaben mit nur einer richtigen Korrektur).
+
 ## 0.5.8 – Kürzere Hinweise im Elternbereich (03.12.2026)
 - Die Hinweise im Elternbereich und in den Einstellungen sind kürzer geworden: eine Zeile, dazu „Mehr dazu →“ zur Datenschutzseite. Betroffen sind Mikrofon, Offline lernen, Daten, Zählung, Nachhilfe-Hinweis, Stimmen-Auswahl, Familien-Speicher (noch aus) und „Mein Schulbuch“.
 - Unverändert und immer sichtbar: die Kennzeichnung der KI-Stimmen, das Eltern-Tor, die Einwilligungstexte und der Hinweis „Bitte keine Namen oder Adressen als Wörter eintragen.“

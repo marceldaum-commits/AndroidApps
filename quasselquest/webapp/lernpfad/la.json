@@ -1924,12 +1924,12 @@
       ],
       [
        "ad (+ Akk.)",
-       "zu, nach … hin",
+       "zu … hin, an",
        "➡️"
       ],
       [
-       "in (+ Akk.)",
-       "hinein, nach … (wohin?)",
+       "in (+ Akk. / + Abl.)",
+       "in … hinein (wohin?) / in, auf (wo?)",
        "🚪"
       ],
       [
@@ -1939,9 +1939,9 @@
       ],
       [
        "ambulāre",
-       "spazieren gehen",
+       "(spazieren) gehen",
        "🚶",
-       "Eine Ambulanz fährt zu den Leuten hin."
+       "Ambulant heißt „beweglich, umhergehend“."
       ],
       [
        "venīre",
@@ -1973,7 +1973,7 @@
      ],
      "regel": {
       "titel": "Wo? – Wohin? – Mit wem?",
-      "text": "Kleine Wörter vor dem Nomen bestimmen den Fall: Wo? – in + Ablativ (in hortō: im Garten). Wohin? – in oder ad + Akkusativ (in hortum: in den Garten, ad forum: zum Forum). Mit wem? – cum + Ablativ (cum amīcō: mit einem Freund).",
+      "text": "Kleine Wörter vor dem Nomen bestimmen den Fall: Wo? – in + Ablativ (in hortō: im Garten; in viā: auf der Straße). Wohin? – ad oder in + Akkusativ (ad urbem: zur Stadt hin, in urbem: in die Stadt hinein). Mit wem? – cum + Ablativ (cum amīcō: mit einem Freund). Der Ablativ endet auf -ā (viā), -ō (hortō) und bei der dritten Deklination auf -e (urbe).",
       "beispiele": [
        [
         "in hortō",
@@ -1990,7 +1990,7 @@
       ]
      },
      "geschichte": {
-      "titel": "Iter Rōmam",
+      "titel": "Iter ad urbem",
       "zeilen": [
        [
         "aulus",
@@ -2004,7 +2004,7 @@
        ],
        [
         "iulia",
-        "Ego quoque ad urbem venio. Cum amīcā ambulō.",
+        "Ego quoque ad urbem veniō. Cum amīcā ambulō.",
         "Ich komme auch zur Stadt. Ich gehe mit einer Freundin spazieren."
        ],
        [
@@ -2137,12 +2137,13 @@
        "saltāre",
        "tanzen",
        "💃",
-       "Salto kommt von saltāre (springen)."
+       "saltāre ist verwandt mit salīre (springen) – daher der Salto."
       ],
       [
-       "ridēre",
+       "rīdēre",
        "lachen",
-       "😄"
+       "😄",
+       "Lächerlich heißt auch ridikül."
       ],
       [
        "labōrāre",
@@ -2180,7 +2181,7 @@
      ],
      "regel": {
       "titel": "Die Endungen: -ō -s -t -mus -tis -nt",
-      "text": "Die Personalendungen verraten, wer etwas tut: -ō = ich, -s = du, -t = er/sie/es, -mus = wir, -tis = ihr, -nt = sie (viele). Bei cantāre: cantō, cantās, cantat, cantāmus, cantātis, cantant. Darum braucht man nōs und vōs meistens gar nicht.",
+      "text": "Die Personalendungen verraten, wer etwas tut: -ō = ich, -s = du, -t = er/sie/es, -mus = wir, -tis = ihr, -nt = sie (viele). Bei cantāre: cantō, cantās, cantat, cantāmus, cantātis, cantant. Darum braucht man nōs und vōs meistens gar nicht. Achtung bei venīre und dormīre: Sie heißen veniō … veniunt und dormiō … dormiunt.",
       "beispiele": [
        [
         "cantāmus",
@@ -2274,7 +2275,7 @@
        "an": "marcus"
       },
       {
-       "sag": "Dā Iūliae trēs mālā!",
+       "sag": "Dā Iūliae trēs māla!",
        "de": "Gib Iulia drei Äpfel!",
        "ding": "🍎",
        "anzahl": 3,
@@ -2283,37 +2284,37 @@
      ],
      "fehler": [
       {
-       "falsch": "Nōs cantātis.",
-       "richtig": "Nōs cantāmus.",
+       "falsch": "Ego et Mārcus cantātis.",
+       "richtig": "Ego et Mārcus cantāmus.",
        "wort": "cantātis",
        "korrektur": "cantāmus",
        "choices": [
         "cantat",
         "cantant"
        ],
-       "tipp": "Zu nōs (wir) gehört die Endung -mus."
+       "tipp": "Ich und Marcus – das sind wir: Endung -mus."
       },
       {
-       "falsch": "Vōs saltāmus.",
-       "richtig": "Vōs saltātis.",
+       "falsch": "Tū et Mārcus saltāmus.",
+       "richtig": "Tū et Mārcus saltātis.",
        "wort": "saltāmus",
        "korrektur": "saltātis",
        "choices": [
         "saltat",
         "saltō"
        ],
-       "tipp": "Zu vōs (ihr) gehört die Endung -tis."
+       "tipp": "Du und Marcus – das seid ihr: Endung -tis."
       },
       {
-       "falsch": "Puerī clāmat.",
-       "richtig": "Puerī clāmant.",
+       "falsch": "Mārcus et Aulus clāmat.",
+       "richtig": "Mārcus et Aulus clāmant.",
        "wort": "clāmat",
        "korrektur": "clāmant",
        "choices": [
         "clāmāmus",
         "clāmās"
        ],
-       "tipp": "Mehrere Jungen – darum die Endung -nt."
+       "tipp": "Marcus und Aulus sind zwei – darum die Endung -nt."
       }
      ]
     },
@@ -2324,10 +2325,10 @@
      "ziel": "Ich kann Wörter der dritten Deklination erkennen und im Satz richtig übersetzen.",
      "woerter": [
       [
-       "urbs, urbis f.",
-       "Stadt",
-       "🏙️",
-       "Urban heißt „städtisch“."
+       "lēx, lēgis f.",
+       "Gesetz",
+       "⚖️",
+       "Legal und legitim kommen von lēx."
       ],
       [
        "rēx, rēgis m.",
@@ -2339,7 +2340,7 @@
        "cōnsul, -ulis m.",
        "Konsul",
        "🏛️",
-       "Zwei Konsuln führten die Römische Republik."
+       "In der Republik führten zwei Konsuln den Staat – Könige gab es nur am Anfang."
       ],
       [
        "mīles, -itis m.",
@@ -2351,7 +2352,7 @@
        "mōns, montis m.",
        "Berg",
        "⛰️",
-       "Ein Montblanc ist ein „weißer Berg“."
+       "Der Mont Blanc heißt „weißer Berg“."
       ],
       [
        "flūmen, -inis n.",
@@ -2362,7 +2363,7 @@
        "nox, noctis f.",
        "Nacht",
        "🌙",
-       "Nachtaktive Tiere heißen nocturn."
+       "nox und Nacht sind verwandt – hörst du es? Ein Notturno ist ein Nachtstück in der Musik."
       ],
       [
        "homō, -inis m.",
@@ -2391,11 +2392,21 @@
        "Hominēs in urbe ambulant.",
        "Die Menschen gehen in der Stadt spazieren.",
        "🏙️"
+      ],
+      [
+       "Mīles ad flūmen ambulat.",
+       "Der Soldat geht zum Fluss.",
+       "🌊"
+      ],
+      [
+       "Equus in monte est.",
+       "Das Pferd ist auf dem Berg.",
+       "⛰️"
       ]
      ],
      "regel": {
       "titel": "Dritte Deklination: der Akkusativ endet auf -em",
-      "text": "Viele Wörter bilden den Nominativ ganz unregelmäßig (rēx, mīles, urbs). Den Stamm siehst du erst im Genitiv, der im Wörterbuch dahinter steht: rēx, rēgis → Stamm rēg-. Der Akkusativ Singular endet dann auf -em: rēgem, mīlitem, cōnsulem. Der Plural endet auf -ēs: rēgēs.",
+      "text": "Bei vielen Wörtern sieht der Nominativ anders aus als die übrigen Formen. Den Stamm zeigt der Genitiv, der im Wörterbuch dahinter steht: rēx, rēgis → Stamm rēg-. Du kennst das schon: canis → canem, fēlēs → fēlem. Der Akkusativ Singular endet bei männlichen und weiblichen Wörtern auf -em: rēgem, mīlitem, cōnsulem. Wo? heißt in + -e: in urbe. Achtung bei sächlichen Wörtern (n.): Der Akkusativ ist gleich dem Nominativ (flūmen → flūmen). Der Plural der männlichen und weiblichen Wörter endet auf -ēs (rēgēs).",
       "beispiele": [
        [
         "Mīles rēgem spectat.",
@@ -2422,8 +2433,8 @@
        ],
        [
         "iulia",
-        "Cōnsul in urbe habitat.",
-        "Der Konsul wohnt in der Stadt."
+        "Cōnsul in forō est.",
+        "Der Konsul ist auf dem Forum."
        ],
        [
         "marcus",
@@ -2485,7 +2496,7 @@
        "an": "marcus"
       },
       {
-       "sag": "Dā Iūliae ūvās!",
+       "sag": "Dā Iūliae quīnque ūvās!",
        "de": "Gib Iulia Weintrauben!",
        "ding": "🍇",
        "anzahl": 5,
@@ -2494,15 +2505,15 @@
      ],
      "fehler": [
       {
-       "falsch": "Mīles rēx spectat.",
+       "falsch": "Mīles rēgis spectat.",
        "richtig": "Mīles rēgem spectat.",
-       "wort": "rēx",
+       "wort": "rēgis",
        "korrektur": "rēgem",
        "choices": [
-        "rēgis",
-        "rēgī"
+        "rēgī",
+        "rēge"
        ],
-       "tipp": "Wen schaut der Soldat an? – Akkusativ: rēgem."
+       "tipp": "spectāre fragt: wen? – Akkusativ: rēgem."
       },
       {
        "falsch": "Cōnsul in urbem habitat.",
@@ -2516,15 +2527,15 @@
        "tipp": "habitāre sagt, wo jemand wohnt – wo? heißt in + Ablativ: in urbe."
       },
       {
-       "falsch": "Hominēs in urbe ambulat.",
-       "richtig": "Hominēs in urbe ambulant.",
+       "falsch": "Duo hominēs in urbe ambulat.",
+       "richtig": "Duo hominēs in urbe ambulant.",
        "wort": "ambulat",
        "korrektur": "ambulant",
        "choices": [
         "ambulō",
         "ambulāmus"
        ],
-       "tipp": "Hominēs ist Plural, darum -nt."
+       "tipp": "Duo hominēs sind zwei – darum -nt."
       }
      ]
     },
@@ -2543,7 +2554,7 @@
        "hōra, -ae f.",
        "Stunde",
        "⏰",
-       "Eine Uhr zeigt die hōra: daher Horoskop und Hora."
+       "Unser Wort Uhr kommt von hōra!"
       ],
       [
        "hodiē",
@@ -2589,23 +2600,28 @@
        "🏡"
       ],
       [
-       "Crās Iūlia ad forum ambulat.",
-       "Morgen geht Iulia zum Forum.",
+       "Crās Mārcus ad forum ambulat.",
+       "Morgen geht Marcus zum Forum.",
        "🚶"
       ],
       [
        "Saepe in hortō sedēmus.",
        "Oft sitzen wir im Garten.",
        "🌳"
+      ],
+      [
+       "Hodiē diēs bonus est.",
+       "Heute ist ein guter Tag.",
+       "😊"
       ]
      ],
      "regel": {
       "titel": "Adverbien ändern sich nie",
-      "text": "Wörter wie hodiē, herī, crās, nunc, semper und saepe sind Adverbien. Sie haben keine Endungen und bleiben immer gleich. Sie stehen oft am Satzanfang und sagen, wann oder wie oft etwas geschieht.",
+      "text": "Wörter wie hodiē, herī, crās, nunc, semper und saepe sind Adverbien. Sie haben keine Endungen und bleiben immer gleich. Sie stehen oft am Satzanfang und sagen, wann oder wie oft etwas geschieht. Achtung: Mit crās steht im einfachen Latein auch das Präsens („Morgen gehe ich“). Eine eigene Zukunftsform lernst du später.",
       "beispiele": [
        [
-        "Hodiē ambulō, crās dormiō.",
-        "Heute gehe ich spazieren, morgen schlafe ich."
+        "Hodiē ambulō, nunc dormiō.",
+        "Heute gehe ich spazieren, jetzt schlafe ich."
        ],
        [
         "Semper rīdēmus.",
@@ -2618,7 +2634,7 @@
       "zeilen": [
        [
         "magister",
-        "Hodiē nōn laborāmus.",
+        "Hodiē nōn labōrāmus.",
         "Heute arbeiten wir nicht."
        ],
        [
@@ -2634,7 +2650,7 @@
        [
         "aulus",
         "Nunc cēna est.",
-        "Jetzt ist Essen."
+        "Jetzt gibt es Abendessen."
        ],
        [
         "ruby",
@@ -2700,26 +2716,26 @@
      ],
      "fehler": [
       {
-       "falsch": "Crās Iūlia ad forum ambulāmus.",
-       "richtig": "Crās Iūlia ad forum ambulat.",
+       "falsch": "Crās Mārcus ad forum ambulāmus.",
+       "richtig": "Crās Mārcus ad forum ambulat.",
        "wort": "ambulāmus",
        "korrektur": "ambulat",
        "choices": [
         "ambulant",
         "ambulō"
        ],
-       "tipp": "Iulia ist eine einzelne Person: Endung -t."
+       "tipp": "Marcus ist eine einzelne Person: Endung -t."
       },
       {
-       "falsch": "Nōs semper cantātis.",
-       "richtig": "Nōs semper cantāmus.",
+       "falsch": "Ego et Aulus semper cantātis.",
+       "richtig": "Ego et Aulus semper cantāmus.",
        "wort": "cantātis",
        "korrektur": "cantāmus",
        "choices": [
         "cantat",
         "cantant"
        ],
-       "tipp": "Zu nōs (wir) gehört die Endung -mus."
+       "tipp": "Ich und Aulus – das sind wir: Endung -mus."
       },
       {
        "falsch": "Nunc cēnae est.",
