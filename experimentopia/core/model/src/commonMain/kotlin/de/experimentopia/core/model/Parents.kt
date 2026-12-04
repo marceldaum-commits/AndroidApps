@@ -53,7 +53,7 @@ object ParentReport {
     fun slug(t: Topic) = when (t) {
         Topic.AUFTRIEB, Topic.HEBEL, Topic.MASCHINEN, Topic.NEWTON, Topic.FALL, Topic.SCHWINGUNG, Topic.ENERGIE, Topic.DRUCK -> "physik-mechanik"
         Topic.STROM, Topic.MAGNET, Topic.ELEKTROMAGNETISMUS, Topic.RADIOAKTIVITAET -> "physik-elektrizitaet"
-        Topic.WAERME -> "physik-waerme"
+        Topic.WAERME, Topic.WAERMEWEG -> "physik-waerme"
         Topic.LICHT, Topic.OPTIK -> "physik-optik"
         Topic.SCHALL -> "physik-akustik"
         Topic.TRENNEN -> "chemie-stoffe"

@@ -4,7 +4,7 @@ Viele Versuche kann man zu Hause nicht machen: Säure und Lauge mischen, Knallga
 ein Klavier mit dem Flaschenzug heben. In Experimentopia geht das – auf acht Inseln, mit **Blubb**, einem neugierigen Laborkolben,
 dessen Flüssigkeit mit seiner Laune die Farbe wechselt (Recherche: `../docs/RECHERCHE.md`).
 
-**Version 2.20.1 vom 03.12.2026** · WebApp (installierbar als App, auch offline) – https://lernen.mathenachhilfe-online.com/experimentopia/ (die alte Adresse experimentopia.mathenachhilfe-online.com leitet mit Lernstand dorthin um) · 256 Versuche in 25 Fachbereichen (Physik, Chemie, Biologie) · 46 Geräte im Freien Labor · 19 Reaktionsgleichungen · 13 Abzeichen
+**Version 2.21.0 vom 04.12.2026** · WebApp (installierbar als App, auch offline) – https://lernen.mathenachhilfe-online.com/experimentopia/ (die alte Adresse experimentopia.mathenachhilfe-online.com leitet mit Lernstand dorthin um) · 264 Versuche in 26 Fachbereichen (Physik, Chemie, Biologie) · 47 Geräte im Freien Labor · 19 Reaktionsgleichungen · 13 Abzeichen
 
 ## So forscht man in Experimentopia
 
@@ -168,6 +168,14 @@ Neues Thema auf der Blitzinsel mit 13 Versuchen und vier Laboren; alle Formeln s
 | Induktion | Generator | Trafo | Fernleitung |
 |---|---|---|---|
 | ![](screenshots/114_induktion.png) | ![](screenshots/115_generator.png) | ![](screenshots/116_trafo.png) | ![](screenshots/117_fernleitung.png) |
+
+## Wärme wandert (seit 2.21.0)
+
+Neues Thema auf der Insel Feuer & Eis mit 8 Versuchen (Kl. 5–9) und der Wärme-Werkstatt (Leitung, Strömung, Strahlung, Dämmung); alle Formeln stehen in `Waermetransport.kt` und sind in `WaermeTest` gegen Buchwerte geprüft. Die Stoffwerte sind gerundete Tabellenwerte.
+
+| Pfannengriff | Heißluftballon | Kollektor | Dämmung |
+|---|---|---|---|
+| ![](screenshots/170_waerme_pfannengriff.png) | ![](screenshots/171_waerme_ballon.png) | ![](screenshots/172_waerme_kollektor.png) | ![](screenshots/173_waerme_daemmung.png) |
 
 ## Radioaktivität (seit 2.20.0)
 

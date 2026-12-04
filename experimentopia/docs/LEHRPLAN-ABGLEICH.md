@@ -201,7 +201,8 @@ Fehlende Themen erscheinen in der App als „Kommt bald“ (ohne Datum, ohne Kau
 | 6c | Radioaktivität | ✅ gebaut in 2.20.0 (03.12.2026): 8 Versuche (r1–r8), Strahlungs-Labor (Halbwertszeit, Altersbestimmung, Abschirmung, Abstandsgesetz) |
 | 6b | Atombau & Periodensystem | ✅ gebaut in 2.19.0 (01.12.2026): 8 Versuche (a1–a8), Atom-Werkstatt (Atombau, Isotope, Ionen, Schalenmodell, Gruppen und Perioden der Elemente 1–20) |
 | 6a | Druck & Luftdruck | ✅ gebaut in 2.18.0 (27.11.2026): 8 Versuche (d1–d8), Druck-Werkstatt (Nagelbrett, Schweredruck, Hydraulik, Magdeburger Halbkugeln) |
-| 6 | Wärme wandert, Ladung, Echo | Kommt bald („Bewegung & Diagramme“ → KurvenFlug weg-zeit/beschleunigung, Wochenrunde 18.11.) |
+| 6d | Wärme wandert | ✅ gebaut in 2.21.0 (04.12.2026): 8 Versuche (b1–b8), Wärme-Werkstatt (Wärmeleitung, Strömung am Heißluftballon, Strahlung am Kollektor, Dämmung einer Wand) |
+| 6 | Ladung, Echo | Kommt bald („Bewegung & Diagramme“ → KurvenFlug weg-zeit/beschleunigung, Wochenrunde 18.11.) |
 | 7 | Feuerwehr-Labor, Metalle & Redox, Zitronen-Batterie, Erdöl & Kunststoffe | Kommt bald |
 | 8 | Sinne & Nerven, Abwehr-Burg, Evolution, DNA & Zellteilung | Kommt bald |
 | 9 | Radioaktivität, Weltall & Jahreszeiten | Kommt bald |

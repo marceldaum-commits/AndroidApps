@@ -219,6 +219,22 @@ object Theory {
             "Ärzte nutzen kurzlebige Strahler wie Technetium-99m (T = 6 Stunden) für Untersuchungen: Sie strahlen nur kurz. Atomkraftwerke schirmen mit meterdickem Beton ab.",
             listOf("Halbwertszeit" to "Zeit, nach der die Hälfte der radioaktiven Kerne zerfallen ist", "Gammastrahlung" to "sehr durchdringende Strahlung aus dem Atomkern", "Halbwertsdicke" to "Dicke, die die Strahlung halbiert", "Isotop" to "Atom mit anderer Neutronenzahl")),
 
+        TheoryCard(Topic.WAERMEWEG, "Wärme wandert immer vom Warmen zum Kalten – durch Stoffe (Leitung), mit strömender Luft oder Wasser (Strömung) und als Strahlung durch den leeren Raum.",
+            listOf(
+                p("🥄", "Wärmeleitung: Wärme wandert durch einen festen Stoff. Metalle leiten sie gut, Holz, Glas und Styropor schlecht."),
+                p("🎈", "Strömung (Konvektion): Warme Luft oder warmes Wasser ist leichter, steigt auf, und kalte sinkt ab. So wird ein Raum warm."),
+                p("☀️", "Strahlung: Die Sonne wärmt uns durch den leeren Weltraum. Dunkle Flächen nehmen viel Strahlung auf, helle werfen sie zurück."),
+                p("🏠", "Dämmung: Stoffe wie Styropor leiten Wärme sehr schlecht. Eine dicke Schicht hält die Wärme im Haus."),
+            ),
+            listOf(
+                p("🥄", "Wärmeleitung: P = λ · A · ΔT ÷ d (P Wärmestrom in W, λ Wärmeleitfähigkeit in W/(m·K), A Fläche in m², ΔT Temperaturunterschied in K, d Dicke in m). Beispiel Kupfer: λ = 400, A = 0,0004 m², ΔT = 150 K, d = 0,10 m: P = 400 · 0,0004 · 150 ÷ 0,10 = 240 W; Holz (λ = 0,15): 0,09 W."),
+                p("🏠", "Dämmung: R = d ÷ λ (in m²·K/W); bei mehreren Schichten addieren sich die Widerstände. P = A · ΔT ÷ R. Beispiel Ziegelwand 0,36 m (λ = 0,8) mit 6 cm Styropor (λ = 0,035): R = 0,45 + 1,714 = 2,164; P = 20 · 20 ÷ 2,164 ≈ 185 W (ohne Dämmung: 400 ÷ 0,45 ≈ 889 W)."),
+                p("🎈", "Luftdichte: ρ = p ÷ (R_s · T) (p = 101 325 Pa, R_s = 287,05 J/(kg·K), T in K = °C + 273,15). Beispiel 20 °C: ρ = 101 325 ÷ (287,05 · 293,15) ≈ 1,204 kg/m³; 70 °C: 1,029 kg/m³. Tragfähigkeit eines Ballons: m = (ρ_außen − ρ_innen) · V."),
+                p("☀️", "Strahlung: P = α · S · A (α Anteil, der aufgenommen wird, S Bestrahlungsstärke in W/m², A Fläche in m²). Beispiel: α = 0,95, S = 800 W/m², A = 1,4 m²: P = 0,95 · 800 · 1,4 = 1 064 W."),
+            ),
+            "Thermoskannen sind doppelt verspiegelt und haben dazwischen Vakuum: So sind Leitung, Strömung und Strahlung zugleich gebremst. Der Kühlschrank ist gedämmt, der Heizkörper steht unter dem Fenster.",
+            listOf("Wärmeleitung" to "Wärme wandert durch einen festen Stoff", "Strömung" to "Wärme wandert mit bewegter Luft oder Wasser (Konvektion)", "Strahlung" to "Wärme wandert als Licht und Infrarot, auch durch leeren Raum", "Dämmung" to "Schicht, die Wärme schlecht leitet")),
+
         TheoryCard(Topic.ELEKTROMAGNETISMUS, "Strom und Magnetismus gehören zusammen: Strom macht Magnetfelder – und bewegte Magnetfelder machen Strom.",
             listOf(
                 p("🧲", "Fließt Strom durch einen Draht, entsteht ein Magnetfeld. Wickelt man den Draht zu einer Spule, wird das Feld stark – und es verschwindet, wenn der Strom ausgeschaltet wird (Elektromagnet)."),

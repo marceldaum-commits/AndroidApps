@@ -810,3 +810,8 @@ Freischalt-Link `?pro=<Code>`, Vorbild `kurvenflug/pro/`. Sperren erst, wenn ihr
 - Tipp Klasse 9–10: in der Kinderansicht nur noch „Für Eltern: Infos zur kostenlosen Probestunde →“; der Link öffnet erst nach dem Eltern-Tor.
 - Unverändert: Pflichttext Familien-Speicher, Eltern-Tor, Preis, Kaufstelle, Kinder-Hilfesatz, Elternhinweis. Bildschirmfotos vorher: `screenshots/vorher-hinweis-diaet/`, nachher: `screenshots/` (78–81, 98).
 - Rechtsbezug: ja (V91a, V91g, V45d). Rückweg: 2.20.0 (fe71cb28).
+
+## 2.21.0 vom 04.12.2026 – Wärme wandert (nur Test)
+- Neues Thema „Wärme wandert“ (Insel Feuer & Eis, Kl. 5–9): 8 Versuche (b1–b8), Wärme-Werkstatt, Theorie-Karte; alle Antworten aus `Waermetransport.kt` berechnet, in `WaermeTest` nachgerechnet. 264 Versuche in 26 Fachbereichen, 47 Geräte. Direkt-Link `#thema=waermetransport`.
+- Gratis-Umfang: 88 von 264 Versuchen (vorher 86 von 256). Keine neuen Daten, keine neuen Netzaufrufe, keine KI.
+- Rechtsbezug: nein. Rückweg: 2.20.1 (c2f132cf).

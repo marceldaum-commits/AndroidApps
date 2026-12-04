@@ -1,5 +1,12 @@
 # Changelog – Experimentopia
 
+## 2.21.0 – Wärme wandert (04.12.2026)
+
+- ♨️ Neues Thema „Wärme wandert“ auf der Insel Feuer & Eis (Klasse 5–9): 8 Versuche. Warum wird der Löffelstiel heiß, der Holzgriff aber nicht? Wie hebt warme Luft einen Heißluftballon? Welche Farbe wird in der Sonne heiß? Wie dick muss die Dämmung am Haus sein?
+- 🛠️ Neues Gerät „Wärme-Werkstatt“ mit vier Spielarten (Leitung, Strömung, Strahlung, Dämmung). Im Freien Labor mit eigenen Werten und Wechsel der Spielart.
+- 📖 Neue Theorie-Karte mit Formeln, Einheiten und durchgerechneten Beispielen. Alle Antworten werden aus den Formeln berechnet und in Tests nachgerechnet. Die Stoffwerte sind gerundete Tabellenwerte.
+- 264 Versuche in 26 Fachbereichen, 47 Geräte im Freien Labor.
+
 ## 2.20.1 – Kürzere Hinweise (03.12.2026)
 
 - ✂️ Weniger Text, mehr Spiel: Die Hinweise zu Datenschutz, Zählung, Eltern-Handy und Forscher-Pass sind jetzt kurze Zeilen mit „Mehr dazu →“. Die ganze Erklärung steht in der Datenschutzerklärung.
