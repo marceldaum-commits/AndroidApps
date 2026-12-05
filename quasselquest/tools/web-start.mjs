@@ -74,7 +74,7 @@ async function playPackRound(page, packId, shot) {
     const o = await page.$('.opt[data-ok]:not([disabled])'); if (o) { await o.click(); await wait(1500); continue; }
     // Wimmelbild: alles entdecken, dann gesuchtes Wort antippen
     const wd = await page.$$('.wding:not(.gefunden)'); if (wd.length) { for (const d of wd) await d.click({ force: true }); await wait(300); }
-    const wz = await page.$('[data-w][data-ziel]'); if (wz) { const z = await wz.getAttribute('data-ziel'); await page.click(`.wding[data-i="${z}"]`, { force: true }); await wait(1500); continue; }
+    const wz = await page.$('[data-w][data-ziel]'); if (wz) { const z = await wz.getAttribute('data-ziel'); await page.$eval(`.wding[data-i="${z}"]`, (e) => e.click()); await wait(1500); continue;   // direkt am Element: ein Emoji darüber fängt den Mausklick sonst ab }
     // Mach, was ich sage: richtiges Ding antippen, dann richtige Person
     const td = await page.$('.tpr-ding[data-ok]:not([disabled])'); if (td) { await td.click(); await page.click('.tpr-person[data-ziel]'); await wait(400); continue; }
     // Ruby lernt von dir: falsches Wort antippen (Korrektur dann über .opt[data-ok])
